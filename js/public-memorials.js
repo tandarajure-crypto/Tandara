@@ -47,11 +47,6 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/mijomarijanov.jpg",
         "caption": "Mijo i Slavka",
         "captionEn": "Mijo i Slavka"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/grupa.jpg",
-        "caption": "Mijo Marijanov — gornji red, 2. osoba slijeva.",
-        "captionEn": "Mijo, son of Marijan — top row, 2nd person from the left."
       }
     ]
   },
@@ -155,11 +150,6 @@
     "branch": "antinagrana",
     "photos": [
       {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-04.jpg",
-        "caption": "Ivan Josipov s praunukom",
-        "captionEn": "Ivan Josipov with his great-grandson"
-      },
-      {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1-06.jpg",
         "caption": "",
         "captionEn": ""
@@ -188,11 +178,6 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/vanjintata.jpg",
         "caption": "Željko Matin",
         "captionEn": "Željko Matin"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/vanjinirod.jpg",
-        "caption": "Željko Matin i supruga",
-        "captionEn": "Željko Matin and his wife"
       }
     ]
   },
@@ -451,11 +436,6 @@
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/tomislavmatin.jpg",
         "caption": "Toma Matin",
         "captionEn": "Toma Matin"
-      },
-      {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/tominovjencanje.jpg",
-        "caption": "Božica, Mara i Toma",
-        "captionEn": "Božica, Mara and Toma"
       }
     ]
   },
@@ -482,7 +462,6 @@
     "death": "1989",
     "branch": "petrovagrana",
     "photos": [
-
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/petrovagrana/drbruno1.jpg",
         "caption": "Dr. Ante Bruno Tandara",
