@@ -90,8 +90,8 @@
     "photos": [
       {
         "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/krizan.jpg",
-        "caption": "Križan, Magdalena i Ljerka",
-        "captionEn": "Križan, Magdalena and Ljerka"
+        "caption": "Ivan Križanov",
+        "captionEn": "Ivan Križanov"
       }
     ]
   },
