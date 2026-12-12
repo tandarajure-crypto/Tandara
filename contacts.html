@@ -104,7 +104,7 @@
 
   <script
     defer
-    src="../tandara-common/js/contact-form.js?v=20260921-1"
+    src="../tandara-common/js/contact-form.js?v=20261212-simple"
   ></script>
 </head>
 
@@ -151,16 +151,8 @@
           family branch.
         </p>
 
-        <div class="form-required-notice" role="note">
-          <strong>Important:</strong><br>
-          Fields marked with an asterisk are required.
-          For additions or corrections to the genealogy,
-          please identify the person, branch and information
-          concerned as precisely as possible.
-          For a request to access the private archive, provide
-          the name of a person who can confirm your identity
-          or family relationship.
-        </div>
+        <div class="form-required-notice" role="note">Only your name, email, message and privacy confirmation are required. You may skip the other fields.</div>
+<p><a class="button-link" href="https://privat-tvz.pages.dev/__access-request?lang=en">Request access to the private archive</a></p>
 
 
         <div
@@ -246,7 +238,6 @@
                 id="name"
                 name="Full name"
                 type="text"
-                minlength="3"
                 maxlength="80"
                 required
               >
@@ -255,16 +246,14 @@
 
             <div>
               <label for="location">
-                City / place and country *
+                City / place and country
               </label>
 
               <input
                 id="location"
                 name="City / place and country"
                 type="text"
-                minlength="2"
                 maxlength="100"
-                required
               >
             </div>
 
@@ -297,9 +286,7 @@
                 id="branch"
                 name="Family branch"
               >
-                <option value="Not known">
-                  Not known
-                </option>
+                <option value="">Not known / skip</option>
 
                 <option value="Jure branch">
                   Jure branch
@@ -329,22 +316,13 @@
           <div>
 
             <label for="request-type">
-              Type of request *
+              Type of request
             </label>
 
             <select
               id="request-type"
               name="Type of enquiry"
-              required
             >
-              <option
-                value=""
-                selected
-                disabled
-              >
-                Select one option *
-              </option>
-
               <option value="General message or collaboration">
                 General message or collaboration
               </option>
@@ -357,9 +335,7 @@
                 Photograph or document
               </option>
 
-              <option value="Request for access to the private archive" disabled>
-                Request for access to the private archive
-              </option>
+              
 
               <option value="Request to remove or change information">
                 Request to remove or change information
@@ -369,49 +345,15 @@
                 Other
               </option>
               </select>
-              <p class="form-note">
-                You can also send an access request directly through the
-                <a href="https://privat-tvz.pages.dev/__access-request?lang=en">protected form</a>.
-              </p>
+              
 
           </div>
 
 
-          <div>
-
-            <label for="identity-confirmation">
-              Person who can confirm identity or family relationship
-            </label>
-
-            <input
-              id="identity-confirmation"
-              name="Person who can confirm identity or family relationship"
-              type="text"
-              minlength="3"
-              maxlength="150"
-              placeholder="Required for a private archive access request"
-            >
-
-          </div>
+          
 
 
-          <div>
-
-            <label for="relationship">
-              Connection with the Tandara family *
-            </label>
-
-            <input
-              id="relationship"
-              name="Connection to the Tandara family"
-              type="text"
-              minlength="3"
-              maxlength="250"
-              placeholder="e.g. I bear the surname Tandara, I am a descendant of the Tandara family, I am researching the family..."
-              required
-            >
-
-          </div>
+          
 
 
           <div>
@@ -423,7 +365,6 @@
             <textarea
               id="message"
               name="Message"
-              minlength="10"
               maxlength="3000"
               required
             ></textarea>
@@ -431,10 +372,10 @@
           </div>
 
 
-          <fieldset class="required-choice">
+          <fieldset class="required-choice" data-publish-message>
 
             <legend>
-              Do you allow your message to be published publicly? *
+              Do you allow your message to be published publicly?
             </legend>
 
             <label class="checkbox-line">
@@ -442,7 +383,6 @@
                 type="radio"
                 name="Permission to publish message"
                 value="YES"
-                required
               >
 
               <span>
@@ -455,8 +395,7 @@
               <input
                 type="radio"
                 name="Permission to publish message"
-                value="NO"
-                required
+                value="NO" checked
               >
 
               <span>
@@ -469,11 +408,11 @@
           </fieldset>
 
 
-          <fieldset class="required-choice">
+          <fieldset class="required-choice" data-publish-details>
 
             <legend>
               If the message is published, do you allow
-              your name and location to be shown? *
+              your name and location to be shown?
             </legend>
 
             <label class="checkbox-line">
@@ -481,7 +420,6 @@
                 type="radio"
                 name="Permission to publish name and location"
                 value="YES"
-                required
               >
 
               <span>
@@ -495,8 +433,7 @@
               <input
                 type="radio"
                 name="Permission to publish name and location"
-                value="NO"
-                required
+                value="NO" checked
               >
 
               <span>
@@ -517,17 +454,7 @@
               required
             >
 
-            <span>
-              I confirm that I have read the
-              <a href="privacy.html">
-                Privacy Policy
-              </a>
-              and agree that the information submitted may
-              be used to reply to my request, verify information
-              and supplement the Tandara Digital Family Archive
-              and, where applicable, process a request for access
-              to the private archive.
-            </span>
+            <span>I have read the <a href="privacy.html">Privacy Policy</a> and agree to the processing of my information for a reply.</span>
 
           </label>
 
