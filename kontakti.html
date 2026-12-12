@@ -100,7 +100,7 @@ class="archive-contact-form"
 action="https://formsubmit.co/a31f95f1043ce34cae4053620a6a3db6"
 method="POST"
 accept-charset="UTF-8"
->
+ enctype="multipart/form-data">
 
 <input
 type="hidden"
@@ -551,10 +551,11 @@ required
 
 
 
-<p class="form-note">
-Fotografije i dokumente možete poslati naknadno kao
-privitak u nastavku e-mail komunikacije.
-</p>
+<div class="contact-attachments" style="border:1px solid #75899c;border-radius:8px;padding:1rem;margin:1rem 0">
+<p style="margin:0 0 .75rem">Kliknite na spajalicu i odaberite fotografije, dokumente ili kratke videoklipove. Privitci nisu obvezni. Ukupno do 8 MB.</p>
+<button type="button" id="contact-attach" style="display:inline-flex;align-items:center;gap:.55rem;min-height:44px;padding:.65rem 1rem;border:1px solid #75899c;border-radius:8px;background:#edf5ff;color:#153e70;font:inherit;cursor:pointer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.4 11.6l-9.2 9.2a6 6 0 0 1-8.5-8.5l10-10a4 4 0 0 1 5.7 5.7l-10 10a2 2 0 0 1-2.8-2.8l9.2-9.2"/></svg>Dodaj datoteku</button>
+<div id="contact-file-inputs"></div><ul id="contact-file-list" aria-live="polite"></ul><p id="contact-file-error" role="alert" style="color:#a12020"></p>
+</div>
 
 <button type="submit">
 Pošalji poruku
@@ -608,7 +609,7 @@ ispravci ili dopune već objavljenih podataka.
 <section id="sto-poslati">
 <h2>Što navesti u poruci</h2>
 <p>U poruci ukratko opišite razlog javljanja. Ako želite dopuniti ili ispraviti rodoslovlje, navedite osobu ili zapis na koji se podatak odnosi, ako Vam je poznat. Ime, mjesto, državu i e-mail ne morate ponavljati u poruci jer ste ih već unijeli u obrazac.</p>
-<p>Granu roda možete preskočiti ako je ne poznajete. Fotografije i dokumente možete poslati naknadno kao privitke u e-mail komunikaciji.</p>
+<p>Granu roda možete preskočiti ako je ne poznajete. Fotografije i dokumente možete dodati spajalicom ispod poruke.</p>
 </section>
 
 
@@ -626,5 +627,9 @@ ispravci ili dopune već objavljenih podataka.
 </article>
 </main>
 
+<script>
+(()=>{const root=document.getElementById('contact-file-inputs'),button=document.getElementById('contact-attach'),list=document.getElementById('contact-file-list'),error=document.getElementById('contact-file-error');if(!root||!button)return;let seq=0;const limit=8*1000*1000,accept='.jpg,.jpeg,.png,.gif,.webp,.bmp,.tif,.tiff,.heic,.heif,.pdf,.doc,.docx,.odt,.rtf,.txt,.xls,.xlsx,.ppt,.pptx,.mp4,.mov,.webm,.m4v,.avi,.csv';const allowed=/\.(jpe?g|png|gif|webp|bmp|tiff?|heic|heif|pdf|docx?|odt|rtf|txt|xlsx?|pptx?|mp4|mov|webm|m4v|avi|csv)$/i;function render(){list.replaceChildren();for(const input of root.querySelectorAll('input')){if(!input.files.length)continue;const li=document.createElement('li'),b=document.createElement('button');li.append(document.createTextNode(input.files[0].name+' ('+Math.max(1,Math.round(input.files[0].size/1024))+' KB) '));b.type='button';b.textContent="Ukloni";b.addEventListener('click',()=>{input.remove();error.textContent='';render();});li.append(b);list.append(li);}}
+button.addEventListener('click',()=>{for(const i of root.querySelectorAll('input'))if(!i.files.length)i.remove();const input=document.createElement('input');input.type='file';input.name='attachment_'+(++seq);input.accept=accept;input.hidden=true;root.append(input);input.addEventListener('change',()=>{error.textContent='';if(!input.files.length){input.remove();return;}if(!allowed.test(input.files[0].name)){error.textContent="Ova vrsta datoteke nije podržana. Odaberite sliku, dokument ili video.";input.remove();return;}const total=[...root.querySelectorAll('input')].reduce((n,i)=>n+(i.files[0]?.size||0),0);if(total>limit){error.textContent="Privitci premašuju 8 MB. Uklonite neke datoteke pa pokušajte ponovno.";input.remove();return;}render();});input.click();});})();
+</script>
 </body>
 </html>
