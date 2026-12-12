@@ -29,7 +29,7 @@
 <link rel="stylesheet" href="../tandara-common/css/contact-form.css?v=20260917-1">
 
 <script defer src="../tandara-common/js/site-shell.js?v=20261126-de-diagram-1"></script>
-<script defer src="../tandara-common/js/contact-form.js?v=20260921-1"></script>
+<script defer src="../tandara-common/js/contact-form.js?v=20261212-simple"></script>
 </head>
 
 <body translate="no" class="de notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="kontakti.html" data-page-en="contacts.html" data-page-de="kontakti-de.html" data-page="kontakti">
@@ -61,10 +61,8 @@ Hier können Sie auch falsche oder veraltete Angaben melden und deren Prüfung, 
 Sie können Ihre Nachricht direkt über das Formular senden. Bitte machen Sie ausreichend Angaben, damit Ihre Anfrage der passenden Person, Familie oder dem richtigen Familienzweig zugeordnet werden kann.
 </p>
 
-<div class="form-required-notice" role="note">
-<strong>Wichtiger Hinweis:</strong><br>
-Mit einem Sternchen markierte Felder sind Pflichtfelder. Bei Ergänzungen oder Berichtigungen der Genealogie geben Sie bitte die Person, den Familienzweig und die betreffende Angabe so genau wie möglich an. Bei einem Antrag auf Zugang zum privaten Archiv müssen Sie eine Person nennen, die Ihre Identität oder Verwandtschaft bestätigen kann.
-</div>
+<div class="form-required-notice" role="note">Nur Name, E-Mail-Adresse, Nachricht und die Bestätigung des Datenschutzes sind erforderlich. Alle anderen Angaben sind freiwillig.</div>
+<p><a class="button-link" href="https://privat-tvz.pages.dev/__access-request?lang=de">Zugang zum privaten Archiv beantragen</a></p>
 
 <div
 id="form-success"
@@ -145,7 +143,6 @@ Vor- und Nachname *
 id="ime"
 name="Vor- und Nachname"
 type="text"
-minlength="3"
 maxlength="80"
 required
 >
@@ -153,16 +150,14 @@ required
 
 <div>
 <label for="mjesto">
-Wohnort und Land *
+Wohnort und Land
 </label>
 
 <input
 id="mjesto"
 name="Wohnort und Land"
 type="text"
-minlength="2"
 maxlength="100"
-required
 >
 </div>
 
@@ -193,9 +188,7 @@ Familienzweig, falls bekannt
 id="grana"
 name="Familienzweig"
 >
-<option value="Nicht bekannt">
-Nicht bekannt
-</option>
+<option value="">Nicht bekannt / überspringen</option>
 
 <option value="Jure-Zweig">
 Jure-Zweig
@@ -224,22 +217,13 @@ Sonstiges / muss überprüft werden
 <div>
 
 <label for="vrsta-upita">
-Art der Anfrage *
+Art der Anfrage
 </label>
 
 <select
 id="vrsta-upita"
 name="Art der Anfrage"
-required
 >
-
-<option
-value=""
-selected
-disabled
->
-Bitte wählen Sie eine Möglichkeit aus *
-</option>
 
 <option value="Allgemeine Nachricht oder Zusammenarbeit">
 Allgemeine Nachricht oder Zusammenarbeit
@@ -253,9 +237,7 @@ Ergänzung oder Berichtigung der Genealogie
 Foto oder Dokument
 </option>
 
-<option value="Antrag auf Zugang zum privaten Archiv" disabled>
-Antrag auf Zugang zum privaten Archiv
-</option>
+
 
 <option value="Antrag auf Löschung oder Änderung von Angaben">
 Antrag auf Löschung oder Änderung von Angaben
@@ -267,47 +249,13 @@ Sonstiges
 
 </select>
 
-<p class="form-note">
-Den Antrag auf privaten Zugang können Sie auch direkt über das 
-<a href="https://privat-tvz.pages.dev/__access-request?lang=hr">geschützte Formular</a>.
-</p>
+
 
 </div>
 
-<div>
 
-<label for="povezanost">
-Bezug zur Familie Tandara *
-</label>
 
-<input
-id="povezanost"
-name="Bezug zur Familie Tandara"
-type="text"
-minlength="3"
-maxlength="250"
-placeholder="z. B. Ich trage den Nachnamen Tandara, stamme aus der Familie Tandara oder erforsche die Familiengeschichte ..."
-required
->
 
-</div>
-
-<div>
-
-<label for="potvrda-identiteta">
-Person, die Ihre Identität oder Verwandtschaft bestätigen kann
-</label>
-
-<input
-id="potvrda-identiteta"
-name="Person, die Identität oder Verwandtschaft bestätigen kann"
-type="text"
-minlength="3"
-maxlength="150"
-placeholder="Für einen Antrag auf Zugang zum privaten Archiv erforderlich"
->
-
-</div>
 
 <div>
 
@@ -318,17 +266,16 @@ Nachricht *
 <textarea
 id="poruka"
 name="Nachricht"
-minlength="10"
 maxlength="3000"
 required
 ></textarea>
 
 </div>
 
-<fieldset class="required-choice">
+<fieldset class="required-choice" data-publish-message>
 
 <legend>
-Möchten Sie die öffentliche Veröffentlichung Ihrer Nachricht erlauben? *
+Möchten Sie die öffentliche Veröffentlichung Ihrer Nachricht erlauben?
 </legend>
 
 <label class="checkbox-line">
@@ -336,7 +283,6 @@ Möchten Sie die öffentliche Veröffentlichung Ihrer Nachricht erlauben? *
 type="radio"
 name="Zustimmung zur Veröffentlichung der Nachricht"
 value="JA"
-required
 >
 
 <span>
@@ -348,8 +294,7 @@ JA – Ich erlaube, dass meine Nachricht nach Prüfung und Freigabe im Gästebuc
 <input
 type="radio"
 name="Zustimmung zur Veröffentlichung der Nachricht"
-value="NEIN"
-required
+value="NEIN" checked
 >
 
 <span>
@@ -359,10 +304,10 @@ NEIN – Die Nachricht ist nur für den Austausch mit dem Autor bestimmt und dar
 
 </fieldset>
 
-<fieldset class="required-choice">
+<fieldset class="required-choice" data-publish-details>
 
 <legend>
-Falls die Nachricht veröffentlicht wird: Stimmen Sie auch der Veröffentlichung Ihres Namens und Wohnorts zu? *
+Falls die Nachricht veröffentlicht wird: Stimmen Sie auch der Veröffentlichung Ihres Namens und Wohnorts zu?
 </legend>
 
 <label class="checkbox-line">
@@ -370,7 +315,6 @@ Falls die Nachricht veröffentlicht wird: Stimmen Sie auch der Veröffentlichung
 type="radio"
 name="Zustimmung zur Veröffentlichung von Name und Wohnort"
 value="JA"
-required
 >
 
 <span>
@@ -382,8 +326,7 @@ JA – Ich erlaube, dass mein Name und Wohnort zusammen mit der Nachricht veröf
 <input
 type="radio"
 name="Zustimmung zur Veröffentlichung von Name und Wohnort"
-value="NEIN"
-required
+value="NEIN" checked
 >
 
 <span>
@@ -402,13 +345,7 @@ value="JA"
 required
 >
 
-<span>
-Ich bestätige, dass ich die
-<a href="privatnost-de.html">
-Datenschutzerklärung
-</a>
- gelesen habe und damit einverstanden bin, dass die übermittelten Angaben für die Antwort, die Prüfung und die Ergänzung des Digitalen Familienarchivs der Familie Tandara sowie gegebenenfalls für die Bearbeitung eines Antrags auf Zugang zum privaten Archiv verwendet werden.
-</span>
+<span>Ich habe die <a href="privatnost-de.html">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Beantwortung meiner Anfrage zu.</span>
 
 </label>
 
