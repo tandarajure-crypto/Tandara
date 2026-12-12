@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="../tandara-common/css/contact-form.css?v=20260917-1">
 
 <script defer src="../tandara-common/js/site-shell.js?v=20261126-de-diagram-1"></script>
-<script defer src="../tandara-common/js/contact-form.js?v=20260921-1"></script>
+<script defer src="../tandara-common/js/contact-form.js?v=20261212-simple"></script>
 </head>
 
 <body translate="no" class="hr notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="kontakti.html" data-page-en="contacts.html" data-page-de="kontakti-de.html" data-page="kontakti">
@@ -67,14 +67,8 @@ Molimo unesite dovoljno podataka da se Vaš upit može
 povezati s odgovarajućom osobom, obitelji ili granom roda.
 </p>
 
-<div class="form-required-notice" role="note">
-<strong>Važna napomena:</strong><br>
-Polja označena zvjezdicom obavezna su.
-Za dopunu ili ispravak rodoslovlja navedite što točnije
-osobu, granu i podatak na koji se poruka odnosi.
-Za zahtjev za pristup privatnom arhivu obavezno navedite
-osobu koja može potvrditi Vaš identitet ili srodstvo.
-</div>
+<div class="form-required-notice" role="note">Obvezni su samo ime i prezime, e-mail, poruka i potvrda privatnosti. Ostale podatke možete preskočiti.</div>
+<p><a class="button-link" href="https://privat-tvz.pages.dev/__access-request?lang=hr">Zatražite pristup privatnom arhivu</a></p>
 
 <div
 id="form-success"
@@ -156,7 +150,6 @@ Ime i prezime *
 id="ime"
 name="Ime i prezime"
 type="text"
-minlength="3"
 maxlength="80"
 required
 >
@@ -164,16 +157,14 @@ required
 
 <div>
 <label for="mjesto">
-Mjesto i država *
+Mjesto i država
 </label>
 
 <input
 id="mjesto"
 name="Mjesto i država"
 type="text"
-minlength="2"
 maxlength="100"
-required
 >
 </div>
 
@@ -204,9 +195,7 @@ Grana roda, ako je poznata
 id="grana"
 name="Grana roda"
 >
-<option value="Nije poznato">
-Nije poznato
-</option>
+<option value="">Ne znam / preskoči</option>
 
 <option value="Jurina grana">
 Jurina grana
@@ -235,22 +224,13 @@ Drugo / potrebno provjeriti
 <div>
 
 <label for="vrsta-upita">
-Vrsta upita *
+Vrsta upita
 </label>
 
 <select
 id="vrsta-upita"
 name="Vrsta upita"
-required
 >
-
-<option
-value=""
-selected
-disabled
->
-Odaberite jednu mogućnost *
-</option>
 
 <option value="Opća poruka ili suradnja">
 Opća poruka ili suradnja
@@ -264,9 +244,7 @@ Dopuna ili ispravak rodoslovlja
 Fotografija ili dokument
 </option>
 
-<option value="Zahtjev za pristup privatnom arhivu" disabled>
-Zahtjev za pristup privatnom arhivu
-</option>
+
 
 <option value="Zahtjev za uklanjanje ili izmjenu podataka">
 Zahtjev za uklanjanje ili izmjenu podataka
@@ -278,47 +256,13 @@ Drugo
 
 </select>
 
-<p class="form-note">
-Zahtjev za privatni pristup možete poslati i izravno putem
-<a href="https://privat-tvz.pages.dev/__access-request?lang=hr">zaštićenog obrasca</a>.
-</p>
+
 
 </div>
 
-<div>
 
-<label for="povezanost">
-Povezanost s rodom Tandara *
-</label>
 
-<input
-id="povezanost"
-name="Povezanost s rodom Tandara"
-type="text"
-minlength="3"
-maxlength="250"
-placeholder="npr. nosim prezime Tandara, potomak sam roda Tandara, istražujem obitelj..."
-required
->
 
-</div>
-
-<div>
-
-<label for="potvrda-identiteta">
-Osoba koja može potvrditi identitet ili srodstvo
-</label>
-
-<input
-id="potvrda-identiteta"
-name="Osoba koja može potvrditi identitet ili srodstvo"
-type="text"
-minlength="3"
-maxlength="150"
-placeholder="Obvezno za zahtjev za pristup privatnom arhivu"
->
-
-</div>
 
 <div>
 
@@ -329,17 +273,16 @@ Poruka *
 <textarea
 id="poruka"
 name="Poruka"
-minlength="10"
 maxlength="3000"
 required
 ></textarea>
 
 </div>
 
-<fieldset class="required-choice">
+<fieldset class="required-choice" data-publish-message>
 
 <legend>
-Želite li dopustiti javnu objavu poruke? *
+Želite li dopustiti javnu objavu poruke?
 </legend>
 
 <label class="checkbox-line">
@@ -347,7 +290,6 @@ required
 type="radio"
 name="Dopuštenje za objavu poruke"
 value="DA"
-required
 >
 
 <span>
@@ -360,8 +302,7 @@ i odobrenja, može objaviti u Knjizi poruka.
 <input
 type="radio"
 name="Dopuštenje za objavu poruke"
-value="NE"
-required
+value="NE" checked
 >
 
 <span>
@@ -372,11 +313,11 @@ i nije za javnu objavu.
 
 </fieldset>
 
-<fieldset class="required-choice">
+<fieldset class="required-choice" data-publish-details>
 
 <legend>
 Ako se poruka objavi, dopuštate li objavu
-imena i mjesta? *
+imena i mjesta?
 </legend>
 
 <label class="checkbox-line">
@@ -384,7 +325,6 @@ imena i mjesta? *
 type="radio"
 name="Dopuštenje za objavu imena i mjesta"
 value="DA"
-required
 >
 
 <span>
@@ -397,8 +337,7 @@ E-mail adresa se ne objavljuje.
 <input
 type="radio"
 name="Dopuštenje za objavu imena i mjesta"
-value="NE"
-required
+value="NE" checked
 >
 
 <span>
@@ -417,16 +356,7 @@ value="DA"
 required
 >
 
-<span>
-Potvrđujem da sam pročitao/la
-<a href="privatnost.html">
-Politiku privatnosti
-</a>
-i suglasan/na sam da se poslani podaci koriste
-za odgovor, provjeru i dopunu Digitalnog arhiva
-roda Tandara te, kada je primjenjivo, za obradu
-zahtjeva za pristup privatnom arhivu.
-</span>
+<span>Upoznat/a sam s <a href="privatnost.html">Politikom privatnosti</a> i suglasan/na sam s obradom podataka radi odgovora.</span>
 
 </label>
 
