@@ -29,13 +29,28 @@
 
 <script defer src="../tandara-common/js/site-shell.js?v=20261126-de-diagram-1"></script>
 <script defer src="../tandara-common/js/contact-form.js?v=20261212-validation"></script>
+<style>
+.contact-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.25rem 0 2rem}
+.contact-paths a.contact-path{display:block;padding:1.2rem;border:2px solid;border-radius:10px;text-decoration:none;line-height:1.5;transition:box-shadow .15s}
+.contact-paths a.contact-path-message{background:#edf5ff;color:#153e70;border-color:#376da8}
+.contact-paths a.contact-path-access{background:#edf7ef;color:#18552f;border-color:#38804d}
+.contact-paths a.contact-path .path-title{display:block;font-weight:750;font-size:1.2rem;text-decoration:underline;text-underline-offset:.2em;margin-bottom:.6rem}
+.contact-paths a.contact-path .path-description{display:block;font-size:1rem;font-weight:400}
+.contact-paths a.contact-path:hover,.contact-paths a.contact-path:focus-visible{box-shadow:0 0 0 3px currentColor;outline:2px solid transparent}
+@media(max-width:650px){.contact-paths{grid-template-columns:1fr}}
+</style>
 </head>
 
 <body translate="no" class="hr notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="kontakti.html" data-page-en="contacts.html" data-page-de="kontakti-de.html" data-page="kontakti">
 <main class="content-page" data-site-content>
 <article class="content-card">
 
-<h1>Kontakt i suradnja</h1>
+<h1>Kontakt i suradnja – odaberite način komunikacije</h1>
+<p>Odaberite jednu od dvije mogućnosti. Za isti upit nije potrebno ispunjavati oba obrasca.</p>
+<div class="contact-paths">
+<a class="contact-path contact-path-message" href="#kontakt-obrazac"><span class="path-title">Pošaljite poruku autoru →</span><span class="path-description">Za pitanja, prijedloge, rodoslovne dopune i ispravke. Poruka se šalje autoru e-mailom i ne predstavlja zahtjev za privatni pristup.</span></a>
+<a class="contact-path contact-path-access" href="https://privat-tvz.pages.dev/__access-request?lang=hr"><span class="path-title">Zatražite pristup privatnom arhivu →</span><span class="path-description">Za nove korisnike koji žele pregledavati privatni obiteljski arhiv. Zahtjev se evidentira za odobrenje vlasnika.</span></a>
+</div>
 
 <section id="uvod">
 
@@ -68,7 +83,7 @@ povezati s odgovarajućom osobom, obitelji ili granom roda.
 </p>
 
 <div class="form-required-notice" role="note">Obvezni su ime i prezime, mjesto, država, e-mail, potvrda privatnosti i poruka. Ostale podatke možete preskočiti.</div>
-<p><a class="button-link" href="https://privat-tvz.pages.dev/__access-request?lang=hr">Zatražite pristup privatnom arhivu</a></p>
+
 
 <div
 id="form-success"
