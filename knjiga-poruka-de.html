@@ -21,12 +21,12 @@
   >
 
   <title>
-    Gästebuch | TANDARA-FAMILIENNAME
+    Nachrichten, Grüße und Mitteilungen | TANDARA-FAMILIENNAME
   </title>
 
   <meta
     name="description"
-    content="Nachrichten, Zeugnisse und Familiengeschichten für das digitale Familienarchiv der Familie Tandara."
+    content="Eine illustrierte Chronik der Familie Tandara: aktuelle und frühere Nachrichten, Grüße und Mitteilungen."
   >
 
   <link
@@ -65,12 +65,12 @@
 
   <meta
     property="og:title"
-    content="Gästebuch | TANDARA-FAMILIENNAME"
+    content="Nachrichten, Grüße und Mitteilungen | TANDARA-FAMILIENNAME"
   >
 
   <meta
     property="og:description"
-    content="Nachrichten, Zeugnisse und Familiengeschichten für das digitale Familienarchiv der Familie Tandara."
+    content="Eine illustrierte Chronik der Familie Tandara: aktuelle und frühere Nachrichten, Grüße und Mitteilungen."
   >
 
   <meta
@@ -102,6 +102,8 @@
     defer
     src="../tandara-common/js/site-shell.js?v=20261126-de-diagram-1"
   ></script>
+<style>.message-index{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}.message-index a{border:1px solid #c9b79b;border-radius:6px;padding:.4rem .7rem}.message-section{margin:2rem 0;scroll-margin-top:1rem}.message-entry{border:1px solid #c9b79b;border-radius:8px;padding:1rem;margin:1rem 0}.message-entry img{display:block;width:100%;max-width:760px;height:auto;margin:1rem auto}.message-entry h3{margin-top:0}.message-entry time{font-size:.9em}.message-section details{padding:.75rem;border-bottom:1px solid #c9b79b}.message-section summary{cursor:pointer;font-weight:bold}</style>
+<script defer src="js/poruke-arhiva.js?v=1"></script>
 </head>
 
 
@@ -109,70 +111,13 @@
 
   <main class="content-page" data-site-content>
 
-    <article class="content-card">
-
-      <h1>Gästebuch</h1>
-
-
-      <section id="intro">
-
-        <h2>Zweck des Gästebuchs</h2>
-
-        <p>
-Das Gästebuch bewahrt die persönliche Stimme der Mitglieder der Familie Tandara sowie von Forschenden, die eine Erinnerung, einen Dank, ein kurzes Zeugnis oder eine Familiengeschichte hinterlassen möchten. Es ergänzt die Genealogie, ersetzt jedoch keine überprüften Personenstands- und Archivunterlagen.
-</p>
-
-      </section>
-
-
-      <section id="permission">
-
-        <h2>Veröffentlichung nur mit Zustimmung</h2>
-
-        <p>
-Eine Nachricht wird nur mit ausdrücklicher Zustimmung ihres Verfassers veröffentlicht. Angaben, die zum Verständnis der Nachricht nicht erforderlich sind, werden nicht veröffentlicht; die Regeln zum Schutz personenbezogener Daten werden in der <a href="privatnost-de.html">Datenschutzerklärung</a> ausführlicher erläutert.
-</p>
-
-      </section>
-
-
-      <section id="sample">
-
-        <h2>Wie werden veröffentlichte Nachrichten aussehen?</h2>
-
-        <p>
-          <strong>
-            Beispieleintrag · Kroatien / Bosnien und Herzegowina
-          </strong>
-        </p>
-
-        <p>
-„An dieser Stelle wird nach Prüfung und mit Zustimmung des Verfassers eine Nachricht eines Mitglieds der Familie Tandara oder eines Forschenden zur Familiengeschichte veröffentlicht.“
-</p>
-
-        <p>
-          <strong>Mit Zustimmung des Verfassers veröffentlicht.</strong>
-        </p>
-
-      </section>
-
-
-      <section id="send">
-
-        <h2>Von der Nachricht zur Archivspur</h2>
-
-        <p>
-Ein persönliches Zeugnis kann ein wertvoller Anhaltspunkt für weitere Nachforschungen sein. Eine genealogische Angabe aus einer Nachricht wird jedoch erst nach Prüfung und dem Abgleich mit anderen Quellen in das Familienarchiv aufgenommen.
-</p>
-
-        <p>
-<a href="kontakti-de.html">Kontakt und Zusammenarbeit</a> dient dazu, eine Nachricht oder ein Dokument zu senden oder einen Vorschlag für eine Veröffentlichung im Gästebuch einzureichen.
-</p>
-
-      </section>
-
-
-    </article>
+    <article class="content-card" data-message-archive><h1>Nachrichten, Grüße und Mitteilungen</h1><p>Eine illustrierte Chronik der Familie Tandara: aktuelle und frühere Nachrichten, Grüße und Mitteilungen.</p><nav class="message-index" aria-label="Nachrichten, Grüße und Mitteilungen"><a href="#section-current">Aktuelle Nachrichten und Mitteilungen</a><a href="#section-category-religious">Christliche Feiertage</a><a href="#section-category-national">Kroatische Staatsfeiertage und Gedenktage</a><a href="#section-category-birthday">Geburtstagsgrüße</a><a href="#section-category-family">Familienfeiern und Jubiläen</a><a href="#section-category-memory">Gedenkbotschaften</a><a href="#section-past">Archiv nach Jahren</a></nav><section class="message-section" id="section-current"><h2>Aktuelle Nachrichten und Mitteilungen</h2><div id="current-messages" data-message-list><p>In diesem Bereich gibt es noch keine Einträge.</p></div></section>
+<section class="message-section" id="section-category-religious"><h2>Christliche Feiertage</h2><div id="category-religious" data-message-list><p>In diesem Bereich gibt es noch keine Einträge.</p></div></section>
+<section class="message-section" id="section-category-national"><h2>Kroatische Staatsfeiertage und Gedenktage</h2><div id="category-national" data-message-list><p>In diesem Bereich gibt es noch keine Einträge.</p></div></section>
+<section class="message-section" id="section-category-birthday"><h2>Geburtstagsgrüße</h2><div id="category-birthday" data-message-list><p>In diesem Bereich gibt es noch keine Einträge.</p></div></section>
+<section class="message-section" id="section-category-family"><h2>Familienfeiern und Jubiläen</h2><div id="category-family" data-message-list><p>In diesem Bereich gibt es noch keine Einträge.</p></div></section>
+<section class="message-section" id="section-category-memory"><h2>Gedenkbotschaften</h2><div id="category-memory" data-message-list><p>In diesem Bereich gibt es noch keine Einträge.</p></div></section>
+<section class="message-section" id="section-past"><h2>Archiv nach Jahren</h2><div id="past-messages" data-message-list><p>In diesem Bereich gibt es noch keine Einträge.</p></div></section><section class="message-section"><h2>Möchten Sie uns eine Nachricht senden?</h2><p><a href="kontakti-de.html">Kontakt und Zusammenarbeit</a></p><p>Persönliche Grüße werden nur mit Zustimmung öffentlich veröffentlicht. Andere bleiben im geschützten Familienarchiv. <a href="privatnost-de.html">Datenschutzerklärung</a>.</p></section><script type="application/json" id="message-labels">{"empty":"In diesem Bereich gibt es noch keine Einträge.","permanent":"Dauerhaft aktuelle Mitteilung","unknown":"Jahr unbekannt","error":"Mitteilungen konnten nicht geladen werden."}</script></article>
 
   </main>
 
