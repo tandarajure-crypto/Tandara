@@ -480,7 +480,9 @@ Art der Anfrage
 <select
 id="vrsta-upita"
 name="Art der Anfrage"
->
+ required>
+<option value="" selected disabled>Wählen Sie die Art der Anfrage</option>
+<option value="__private_access__" disabled>Zugang zum privaten Archiv beantragen – separates Formular öffnen</option>
 
 <option value="Allgemeine Nachricht oder Zusammenarbeit">
 Allgemeine Nachricht oder Zusammenarbeit
@@ -505,6 +507,33 @@ Sonstiges
 </option>
 
 </select>
+<p class="form-note">Nutzen Sie für den privaten Archivzugang das separate Formular; eine Kontaktnachricht ist kein Freigabeantrag. <a class="button-link" href="https://privat-tvz.pages.dev/__access-request?lang=de">Zugangsantrag öffnen →</a></p>
+<script>
+(() => {
+  const select = document.getElementById("vrsta-upita");
+  const form = select.form;
+  const accessOption = select.querySelector('option[value="__private_access__"]');
+  const openAccess = () => window.location.assign("https://privat-tvz.pages.dev/__access-request?lang=de");
+  accessOption.disabled = false;
+  select.addEventListener("change", () => {
+    if (select.value === "__private_access__") {
+      select.value = "";
+      openAccess();
+    }
+  });
+  form.addEventListener("submit", (event) => {
+    if (select.value === "__private_access__") {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      openAccess();
+    } else if (!select.value) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      select.reportValidity();
+    }
+  }, true);
+})();
+</script>
 
 
 
