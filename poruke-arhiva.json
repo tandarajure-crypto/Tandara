@@ -28,6 +28,33 @@
         "de": "Botschaft von Jure Tandara: ein Geschenk von 500 Euro für jede Familie mit dem Namen Tandara, die ihr fünftes Kind bekommt."
       },
       "author": "Jure Tandara"
+    },
+    {
+      "id": "materice-20261213",
+      "category": "religious",
+      "publishedAt": "2026-12-13T00:00:00+01:00",
+      "validUntil": "2026-12-14T00:00:00+01:00",
+      "permanent": false,
+      "title": {
+        "hr": "Sretne i blagoslovljene Materice!",
+        "en": "Happy and blessed Materice!",
+        "de": "Gesegnete und frohe Materice!"
+      },
+      "message": {
+        "hr": "Faljen Isus, gazdarice! Čestitam vam Materice! Svim majkama, bakama i gazdaricama želim sretne i blagoslovljene Materice. Čuvajmo običaje svojih predaka i radost obiteljskoga zajedništva.",
+        "en": "Praised be Jesus! Happy Materice! To all mothers, grandmothers and women of the household, I wish a joyful and blessed Materice, the traditional celebration of mothers on the third Sunday of Advent. May we preserve our ancestors’ customs and the joy of family togetherness.",
+        "de": "Gelobt sei Jesus Christus! Frohe Materice! Allen Müttern, Großmüttern und Hausfrauen wünsche ich gesegnete und frohe Materice, den traditionellen Ehrentag der Mütter am dritten Adventssonntag. Bewahren wir die Bräuche unserer Vorfahren und die Freude am familiären Zusammenhalt."
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/materice.png",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/materice.png",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/materice.png"
+      },
+      "imageAlt": {
+        "hr": "Ilustracija običaja Materica: baka daruje unuku jabuku i orahe.",
+        "en": "Illustration of the Materice custom: a grandmother gives her grandson an apple and walnuts.",
+        "de": "Illustration des Materice-Brauchs: Eine Großmutter schenkt ihrem Enkel einen Apfel und Walnüsse."
+      }
     }
   ]
 }
