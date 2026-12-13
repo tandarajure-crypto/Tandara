@@ -486,7 +486,9 @@ Vrsta upita
 <select
 id="vrsta-upita"
 name="Vrsta upita"
->
+ required>
+<option value="" selected disabled>Odaberite vrstu upita</option>
+<option value="__private_access__" disabled>Zahtjev za pristup privatnom arhivu – otvori poseban obrazac</option>
 
 <option value="Opća poruka ili suradnja">
 Opća poruka ili suradnja
@@ -511,6 +513,33 @@ Drugo
 </option>
 
 </select>
+<p class="form-note">Za pristup privatnom arhivu koristite poseban obrazac; kontaktna poruka nije zahtjev za odobrenje. <a class="button-link" href="https://privat-tvz.pages.dev/__access-request?lang=hr">Otvori obrazac za pristup →</a></p>
+<script>
+(() => {
+  const select = document.getElementById("vrsta-upita");
+  const form = select.form;
+  const accessOption = select.querySelector('option[value="__private_access__"]');
+  const openAccess = () => window.location.assign("https://privat-tvz.pages.dev/__access-request?lang=hr");
+  accessOption.disabled = false;
+  select.addEventListener("change", () => {
+    if (select.value === "__private_access__") {
+      select.value = "";
+      openAccess();
+    }
+  });
+  form.addEventListener("submit", (event) => {
+    if (select.value === "__private_access__") {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      openAccess();
+    } else if (!select.value) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      select.reportValidity();
+    }
+  }, true);
+})();
+</script>
 
 
 
