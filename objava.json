@@ -1,31 +1,34 @@
 {
   "enabled": true,
-  "id": "roda-obitelji-20261025-do-kraja-zivota",
-  "startsAt": null,
-  "endsAt": null,
+  "id": "materice-20261213",
+  "startsAt": "2026-12-13T00:00:00+01:00",
+  "endsAt": "2026-12-14T00:00:00+01:00",
   "title": {
-    "hr": "Dar mladim obiteljima Tandara",
-    "en": "A gift for our young Tandara families",
-    "de": "Ein Geschenk für unsere jungen Familien Tandara"
+    "hr": "Sretne i blagoslovljene Materice!",
+    "en": "Happy and blessed Materice!",
+    "de": "Gesegnete und frohe Materice!"
   },
   "message": {
-    "hr": "",
-    "en": ""
+    "hr": "Faljen Isus, gazdarice! Čestitam vam Materice! Svim majkama, bakama i gazdaricama želim sretne i blagoslovljene Materice. Čuvajmo običaje svojih predaka i radost obiteljskoga zajedništva.",
+    "en": "Praised be Jesus! Happy Materice! To all mothers, grandmothers and women of the household, I wish a joyful and blessed Materice, the traditional celebration of mothers on the third Sunday of Advent. May we preserve our ancestors’ customs and the joy of family togetherness.",
+    "de": "Gelobt sei Jesus Christus! Frohe Materice! Allen Müttern, Großmüttern und Hausfrauen wünsche ich gesegnete und frohe Materice, den traditionellen Ehrentag der Mütter am dritten Adventssonntag. Bewahren wir die Bräuche unserer Vorfahren und die Freude am familiären Zusammenhalt."
   },
   "image": {
-    "hr": "../tandara-common/slike/common-foto/roda.hr.jpg",
-    "en": "../tandara-common/slike/common-foto/roda.en.jpg",
-    "de": "../tandara-common/slike/common-foto/roda.de.jpg"
+    "hr": "../tandara-common/slike/poruke/materice.png",
+    "en": "../tandara-common/slike/poruke/materice.png",
+    "de": "../tandara-common/slike/poruke/materice.png"
   },
   "imageAlt": {
-    "hr": "Poruka Jure Tandare: dar od 500 eura obitelji prezimena Tandara koja dobije peto dijete.",
-    "en": "Message from Jure Tandara: a gift of €500 to a family bearing the Tandara name that     welcomes its fifth child.",
-        "de": "Botschaft von Jure Tandara: ein Geschenk von 500 Euro für jede Familie mit dem Namen Tandara, die ihr fünftes Kind bekommt."
+    "hr": "Ilustracija običaja Materica: baka daruje unuku jabuku i orahe.",
+    "en": "Illustration of the Materice custom: a grandmother gives her grandson an apple and walnuts.",
+    "de": "Illustration des Materice-Brauchs: Eine Großmutter schenkt ihrem Enkel einen Apfel und Walnüsse."
   },
   "link": "",
   "linkLabel": {
     "hr": "",
-    "en": ""
+    "en": "",
+    "de": ""
   },
-  "imageOnly": true
+  "imageOnly": false,
+  "allowMissingImage": true
 }
