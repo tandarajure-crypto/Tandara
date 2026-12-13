@@ -577,7 +577,9 @@ Your message has been sent successfully. Thank you for contacting us! The archiv
             <select
               id="request-type"
               name="Type of enquiry"
-            >
+             required>
+<option value="" selected disabled>Select the type of enquiry</option>
+<option value="__private_access__" disabled>Request access to the private archive – open separate form</option>
               <option value="General message or collaboration">
                 General message or collaboration
               </option>
@@ -600,6 +602,33 @@ Your message has been sent successfully. Thank you for contacting us! The archiv
                 Other
               </option>
               </select>
+<p class="form-note">For private archive access, use the separate form; a contact message is not an approval request. <a class="button-link" href="https://privat-tvz.pages.dev/__access-request?lang=en">Open access request form →</a></p>
+<script>
+(() => {
+  const select = document.getElementById("request-type");
+  const form = select.form;
+  const accessOption = select.querySelector('option[value="__private_access__"]');
+  const openAccess = () => window.location.assign("https://privat-tvz.pages.dev/__access-request?lang=en");
+  accessOption.disabled = false;
+  select.addEventListener("change", () => {
+    if (select.value === "__private_access__") {
+      select.value = "";
+      openAccess();
+    }
+  });
+  form.addEventListener("submit", (event) => {
+    if (select.value === "__private_access__") {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      openAccess();
+    } else if (!select.value) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      select.reportValidity();
+    }
+  }, true);
+})();
+</script>
               
 
           </div>
