@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "id": "materice-20261213",
+  "id": "materice-20261213-v2",
   "startsAt": "2026-12-13T00:00:00+01:00",
   "endsAt": "2026-12-14T00:00:00+01:00",
   "title": {
@@ -14,9 +14,9 @@
     "de": "Gelobt sei Jesus Christus! Frohe Materice! Allen Müttern, Großmüttern und Hausfrauen wünsche ich gesegnete und frohe Materice, den traditionellen Ehrentag der Mütter am dritten Adventssonntag. Bewahren wir die Bräuche unserer Vorfahren und die Freude am familiären Zusammenhalt."
   },
   "image": {
-    "hr": "../tandara-common/slike/poruke/materice.png",
-    "en": "../tandara-common/slike/poruke/materice.png",
-    "de": "../tandara-common/slike/poruke/materice.png"
+    "hr": "../tandara-common/poruke/materice.png",
+    "en": "../tandara-common/poruke/materice.png",
+    "de": "../tandara-common/poruke/materice.png"
   },
   "imageAlt": {
     "hr": "Ilustracija običaja Materica: baka daruje unuku jabuku i orahe.",
