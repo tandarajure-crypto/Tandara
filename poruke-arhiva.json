@@ -55,6 +55,75 @@
         "en": "Illustration of the Materice custom: a grandmother gives her grandson an apple and walnuts.",
         "de": "Illustration des Materice-Brauchs: Eine Großmutter schenkt ihrem Enkel einen Apfel und Walnüsse."
       }
+    },
+    {
+      "id": "prva-nedilja-dosasca-20261129",
+      "category": "religious",
+      "publishedAt": "2026-11-29T00:00:00+01:00",
+      "validUntil": "2026-11-30T00:00:00+01:00",
+      "permanent": false,
+      "title": {
+        "hr": "Prva nedjelja došašća – Postilica",
+        "en": "First Sunday of Advent – candle of hope",
+        "de": "Erster Adventssonntag – Kerze der Hoffnung"
+      },
+      "message": {
+        "hr": "Neka svjetlo prve adventske svijeće unese nadu, mir i Božji blagoslov u svaki dom obitelji Tandara.",
+        "en": "May the light of the first Advent candle bring hope, peace and God's blessing to every Tandara home.",
+        "de": "Möge das Licht der ersten Adventskerze Hoffnung, Frieden und Gottes Segen in jedes Zuhause der Familie Tandara bringen."
+      },
+      "image": "https://tandarajure-crypto.github.io/tandara-common/poruke/prvanediljadosasca.png",
+      "imageAlt": {
+        "hr": "Prva nedjelja došašća – Postilica",
+        "en": "First Sunday of Advent – candle of hope",
+        "de": "Erster Adventssonntag – Kerze der Hoffnung"
+      }
+    },
+    {
+      "id": "ditinci-20261206",
+      "category": "religious",
+      "publishedAt": "2026-12-06T00:00:00+01:00",
+      "validUntil": "2026-12-07T00:00:00+01:00",
+      "permanent": false,
+      "title": {
+        "hr": "Sritni i blagoslovljeni Ditinci!",
+        "en": "Happy and blessed Ditinci – children's celebration!",
+        "de": "Frohe und gesegnete Ditinci – Fest der Kinder!"
+      },
+      "message": {
+        "hr": "Neka u kući mir i radost uvik čuvaju dicu.",
+        "en": "May peace and joy always protect the children in every home.",
+        "de": "Mögen Frieden und Freude die Kinder in jedem Zuhause stets beschützen."
+      },
+      "image": "https://tandarajure-crypto.github.io/tandara-common/poruke/ditinci.png",
+      "imageAlt": {
+        "hr": "Sritni i blagoslovljeni Ditinci!",
+        "en": "Happy and blessed Ditinci – children's celebration!",
+        "de": "Frohe und gesegnete Ditinci – Fest der Kinder!"
+      }
+    },
+    {
+      "id": "ocici-20261220",
+      "category": "religious",
+      "publishedAt": "2026-12-20T00:00:00+01:00",
+      "validUntil": "2026-12-21T00:00:00+01:00",
+      "permanent": false,
+      "title": {
+        "hr": "Sritni i blagoslovljeni Očići!",
+        "en": "Happy and blessed Očići – fathers' celebration!",
+        "de": "Frohe und gesegnete Očići – Fest der Väter!"
+      },
+      "message": {
+        "hr": "Nek u kući ljubav vlada, nek se svako dite smije.",
+        "en": "May love reign in every home and every child smile.",
+        "de": "Möge Liebe in jedem Zuhause herrschen und jedes Kind lächeln."
+      },
+      "image": "https://tandarajure-crypto.github.io/tandara-common/poruke/ocici.png",
+      "imageAlt": {
+        "hr": "Sritni i blagoslovljeni Očići!",
+        "en": "Happy and blessed Očići – fathers' celebration!",
+        "de": "Frohe und gesegnete Očići – Fest der Väter!"
+      }
     }
   ]
 }
