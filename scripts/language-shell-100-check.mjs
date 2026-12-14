@@ -30,7 +30,7 @@ const germanLabels = {
   origin:'Herkunft des Familiennamens',
   genealogy:'Familienstammbaum',
   migration:'Migration und Verbreitung',
-  life:'Leben durch drei Jahrhunderte',
+  life:'Leben im Wandel von fünf Jahrhunderten',
   facts:'Wissenswertes',
   contact:'Kontakt und Zusammenarbeit',
   guestbook:'Gästebuch',
