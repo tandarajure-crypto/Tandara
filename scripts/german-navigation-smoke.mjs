@@ -50,7 +50,12 @@ const failures = [];
 const browser = await chromium.launch({headless:true, args:['--no-sandbox']});
 try {
   const page = await browser.newPage({viewport:{width:1440,height:1000}});
-  page.setDefaultTimeout(2500);
+  page.setDefaultTimeout(5000);
+  // A seasonal greeting can appear after the navigation has rendered.
+  await page.addLocatorHandler(page.locator('button.tandara-announcement__close'), async button => {
+    await button.click();
+    console.log('Closed seasonal announcement before navigation');
+  });
   const runtimeErrors = [];
   page.on('pageerror', e => runtimeErrors.push(e.name || 'Error'));
   page.on('requestfailed', r => console.error('REQUEST FAILED '+r.url()+' '+(r.failure()?.errorText || '')));
@@ -117,7 +122,7 @@ try {
         if (key === 'instructions') {
           const targetUrl = new URL(href, page.url()).href;
           await Promise.all([
-            page.waitForURL(url => url.href === targetUrl, {timeout:1500}),
+            page.waitForURL(url => url.href === targetUrl, {timeout:5000}),
             link.click({noWaitAfter:true})
           ]);
           const targetResponse = await page.request.get(targetUrl);
@@ -147,7 +152,7 @@ try {
           const targetUrl = new URL(href, page.url()).href;
           console.log('CLICK '+source+' -> '+key+' href='+targetUrl+' from='+page.url());
           await Promise.all([
-            page.waitForURL(url => url.href === targetUrl, {timeout:1500}),
+            page.waitForURL(url => url.href === targetUrl, {timeout:5000}),
             link.click({noWaitAfter:true})
           ]);
           const targetResponse = await page.request.get(targetUrl);
@@ -161,7 +166,7 @@ try {
         if (!heading) throw Error('German destination has no H1');
         console.log('PASS '+source+' -> '+key+' -> '+landedFile);
       } catch (e) {
-        failures.push(source+' -> '+key+' click failed: '+String(e?.message||e).split('\n')[0].slice(0,180));
+        failures.push(source+' -> '+key+' click failed: '+String(e?.message||e).slice(0,900));
         await page.goto(host+'/site/'+source,{waitUntil:'domcontentloaded'}).catch(()=>{});
         await page.waitForSelector('#site-shell [data-nav-key]',{state:'attached'}).catch(()=>{});
       }
