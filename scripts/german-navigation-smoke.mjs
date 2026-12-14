@@ -37,7 +37,7 @@ const labels = {
   origin: 'Herkunft des Familiennamens',
   genealogy: 'Familienstammbaum',
   migration: 'Migration und Verbreitung',
-  life: 'Leben durch drei Jahrhunderte',
+  life: 'Leben im Wandel von fünf Jahrhunderten',
   facts: 'Wissenswertes',
   contact: 'Kontakt und Zusammenarbeit',
   guestbook: 'Gästebuch',
@@ -56,8 +56,8 @@ try {
   page.on('requestfailed', r => console.error('REQUEST FAILED '+r.url()+' '+(r.failure()?.errorText || '')));
   await page.route('**/*', async route => {
     const u = new URL(route.request().url());
-    if (u.hostname === 'tandarajure-crypto.github.io' && u.pathname === '/tandara-common/Pdf/WEB-tandara.anleitung.pdf') {
-      const pdfPath = resolve(root, 'tandara-common', 'Pdf/WEB-tandara.anleitung.pdf');
+    if (u.hostname === 'tandarajure-crypto.github.io' && u.pathname === '/tandara-common/Pdf/upute-de.pdf') {
+      const pdfPath = resolve(root, 'tandara-common', 'Pdf/upute-de.pdf');
       try {
         const body = await readFile(pdfPath);
         return route.fulfill({status:200, body, contentType:'application/pdf'});
@@ -96,6 +96,10 @@ try {
 
     for (const key of expectedKeys) {
       try {
+        if (page.url() !== host+'/site/'+source) {
+          await page.goto(host+'/site/'+source,{waitUntil:'domcontentloaded'});
+          await page.waitForSelector('#site-shell [data-nav-key]',{state:'attached'});
+        }
         const link = page.locator('#site-shell [data-nav-key="'+key+'"]');
         const href = await link.getAttribute('href');
         const visibleLabel = (await link.innerText()).trim();
@@ -120,7 +124,7 @@ try {
           if (targetResponse.status() !== 200) throw Error('German guide page HTTP '+targetResponse.status());
           const pdfFrame = page.locator('iframe.instructions-pdf-frame');
           const pdfSrc = await pdfFrame.getAttribute('src');
-          if (!pdfSrc || !pdfSrc.includes('WEB-tandara.anleitung.pdf')) {
+          if (!pdfSrc || !pdfSrc.includes('upute-de.pdf')) {
             throw Error('German guide page does not embed the German PDF');
           }
           const pdfUrl = new URL(pdfSrc, page.url()).href;
