@@ -247,23 +247,8 @@
 
         <h2>7. Contact Form and Access Requests</h2>
 
-        <p>
-          For other enquiries, the contact form uses the external
-          <strong>FormSubmit</strong> service to deliver
-          messages to the project author's e-mail address.
-        </p>
-
-        <p>
-          When JavaScript is enabled, requests for access to the
-          private archive are sent to the private system on
-          Cloudflare instead of FormSubmit. Without JavaScript,
-          the request can be submitted through the linked protected
-          form; the private-access option in the public form is then
-          unavailable. The form also uses basic protection
-          against automated unwanted messages and temporarily
-          records the last submission time in the browser to
-          limit repeated submissions.
-        </p>
+        <p>The contact form uses Cloudflare to process messages and attachments and Brevo to email the archive owner. Senders with a different email address from the recipient receive a brief confirmation without the message or attachments.</p>
+        <p>To prevent spam and duplicate messages, the system temporarily records the time, status and hashes of the IP address, email address and content. Records older than one hour are deleted when the next submission is processed. Private access requests use a separate protected form.</p>
 
       </section>
 

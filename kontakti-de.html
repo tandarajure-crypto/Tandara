@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="../tandara-common/css/contact-form.css?v=20260917-1">
 
 <script defer src="../tandara-common/js/site-shell.js?v=20261126-de-diagram-1"></script>
-<script defer src="../tandara-common/js/contact-form.js?v=20261212-progress"></script>
+<script defer src="js/public-contact.js?v=20261215-1"></script>
 <style>
 .contact-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.25rem 0 2rem}
 .contact-paths a.contact-path{display:block;padding:1.2rem;border:2px solid;border-radius:10px;text-decoration:none;line-height:1.5;transition:box-shadow .15s}
@@ -87,59 +87,14 @@ class="form-success"
 hidden
 role="status"
 aria-live="polite"
->
-Ihre Nachricht wurde erfolgreich gesendet. Vielen Dank für Ihre Kontaktaufnahme! Der Archivinhaber wird Ihre Nachricht prüfen und bei Bedarf an die angegebene E-Mail-Adresse antworten. Prüfen Sie auch Ihren Spam-Ordner.
-</div>
+></div>
 
 <form
 class="archive-contact-form"
-action="https://formsubmit.co/a31f95f1043ce34cae4053620a6a3db6"
+action="https://privat-tvz.pages.dev/__public-contact"
 method="POST"
 accept-charset="UTF-8"
  enctype="multipart/form-data">
-
-<input
-type="hidden"
-name="_subject"
-value="[TANDARA] Kontaktanfrage über die Webseite"
->
-
-<input
-type="hidden"
-name="_next"
-value="https://tandarajure-crypto.github.io/Tandara/kontakti-de.html?sent=1#kontakt-obrazac"
->
-
-<input
-type="hidden"
-name="_url"
-value="https://tandarajure-crypto.github.io/Tandara/kontakti-de.html"
->
-
-<input
-type="hidden"
-name="_template"
-value="table"
->
-
-<input
-type="hidden"
-name="_captcha"
-value="true"
->
-
-<input
-type="hidden"
-name="_blacklist"
-value="&lt;script,&lt;/script,javascript:,vbscript:,data:text/html,onerror=,onload=,onclick=,guest post,SEO service,backlink,casino,viagra,crypto investment,loan offer"
->
-
-<input
-type="hidden"
-name="_autoresponse"
-value="Guten Tag, vielen Dank für Ihre Nachricht an das Digitale Familienarchiv der Familie Tandara. Ihre Nachricht ist bei uns eingegangen. Wir werden Ihnen so bald wie möglich antworten. Freundliche Grüße, Digitales Familienarchiv der Familie Tandara."
->
-
 <input
 class="contact-honeypot"
 type="text"
@@ -480,10 +435,10 @@ Art der Anfrage
 id="vrsta-upita"
 name="Art der Anfrage"
  required>
-<option value="" selected disabled>Wählen Sie die Art der Anfrage</option>
+<option value="" disabled>Wählen Sie die Art der Anfrage</option>
 <option value="__private_access__" disabled>Zugang zum privaten Archiv beantragen – separates Formular öffnen</option>
 
-<option value="Allgemeine Nachricht oder Zusammenarbeit">
+<option value="Allgemeine Nachricht oder Zusammenarbeit" selected>
 Allgemeine Nachricht oder Zusammenarbeit
 </option>
 
@@ -577,12 +532,13 @@ required
 
 
 <div class="contact-attachments" style="border:1px solid #75899c;border-radius:8px;padding:1rem;margin:1rem 0">
-<p style="margin:0 0 .75rem">Klicken Sie auf die Büroklammer und wählen Sie die Fotos, Dokumente oder kurzen Videos aus, die Sie senden möchten. Insgesamt bis zu 8 MB.</p>
+<p style="margin:0 0 .75rem">Klicken Sie auf die Büroklammer und wählen Sie die Fotos, Dokumente oder kurzen Videos aus, die Sie senden möchten. Bis zu 10 Dateien, insgesamt höchstens 8 MB.</p>
 <button type="button" id="contact-attach" style="display:inline-flex;align-items:center;gap:.55rem;min-height:44px;padding:.65rem 1rem;border:1px solid #d95f00;border-radius:8px;background:#ff7a00;color:#ffffff;font:inherit;font-weight:700;cursor:pointer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.4 11.6l-9.2 9.2a6 6 0 0 1-8.5-8.5l10-10a4 4 0 0 1 5.7 5.7l-10 10a2 2 0 0 1-2.8-2.8l9.2-9.2"/></svg>Datei anhängen</button>
 <div id="contact-file-inputs"></div><ul id="contact-file-list" aria-live="polite"></ul><p id="contact-file-error" role="alert" style="color:#a12020"></p>
 </div>
 
-<button type="submit">
+<noscript><p>Bitte aktivieren Sie JavaScript, um die Nachricht zu senden.</p></noscript>
+<button type="submit" disabled>
 Nachricht senden
 </button>
 

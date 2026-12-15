@@ -199,14 +199,8 @@
 
         <h2>7. Kontaktformular und Zugriffsanträge</h2>
 
-        <p>
-          Für andere Anfragen nutzt das Kontaktformular den externen Dienst
-          <strong>FormSubmit</strong> zur Zustellung der Nachricht an die E-Mail-Adresse des Projektverantwortlichen.
-        </p>
-
-        <p>
-          Ein Antrag auf Zugang zum privaten Archiv wird, sofern JavaScript im Browser aktiviert ist, an das private System auf Cloudflare gesendet und nicht über FormSubmit. Ohne JavaScript wird der Antrag direkt über das verknüpfte geschützte Formular eingereicht; die Option für einen privaten Antrag im öffentlichen Formular ist dann nicht verfügbar. Das Formular verwendet außerdem grundlegende Schutzmaßnahmen gegen automatisierte unerwünschte Nachrichten und speichert vorübergehend im Browser den Zeitpunkt der letzten Übermittlung, um die Häufigkeit von Nachrichten zu begrenzen.
-        </p>
+        <p>Cloudflare verarbeitet Nachrichten und Anhänge des Kontaktformulars. Brevo versendet sie per E-Mail an den Archivinhaber. Bei abweichender Absenderadresse erhält der Absender eine kurze Bestätigung ohne Nachrichtentext und Anhänge.</p>
+        <p>Zum Schutz vor Spam und doppeltem Versand werden Zeitpunkt, Status und Hashwerte der IP-Adresse, der E-Mail-Adresse und des Inhalts vorübergehend gespeichert. Einträge, die älter als eine Stunde sind, werden bei der nächsten Verarbeitung gelöscht. Für den Zugang zum privaten Archiv gibt es ein separates geschütztes Formular.</p>
 
       </section>
 

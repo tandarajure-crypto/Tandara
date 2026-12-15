@@ -84,7 +84,7 @@
 
   <script
     defer
-    src="../tandara-common/js/contact-form.js?v=20261212-progress"
+    src="js/public-contact.js?v=20261215-1"
   ></script>
 <style>
 .contact-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.25rem 0 2rem}
@@ -159,61 +159,16 @@
           hidden
           role="status"
           aria-live="polite"
-        >
-Your message has been sent successfully. Thank you for contacting us! The archive owner will review your message and reply to the email address provided if necessary. Please also check your spam folder.
-</div>
+        ></div>
 
 
         <form
           class="archive-contact-form"
-          action="https://formsubmit.co/a31f95f1043ce34cae4053620a6a3db6"
+          action="https://privat-tvz.pages.dev/__public-contact"
           method="POST"
           accept-charset="UTF-8"
          enctype="multipart/form-data">
-
-          <input
-            type="hidden"
-            name="_subject"
-            value="[TANDARA] Contact message from the website"
-          >
-
-          <input
-            type="hidden"
-            name="_next"
-            value="https://tandarajure-crypto.github.io/Tandara/contacts.html?sent=1#contact-form"
-          >
-
-          <input
-            type="hidden"
-            name="_url"
-            value="https://tandarajure-crypto.github.io/Tandara/contacts.html"
-          >
-
-          <input
-            type="hidden"
-            name="_template"
-            value="table"
-          >
-
-          <input
-            type="hidden"
-            name="_captcha"
-            value="true"
-          >
-
-          <input
-            type="hidden"
-            name="_blacklist"
-            value="&lt;script,&lt;/script,javascript:,vbscript:,data:text/html,onerror=,onload=,onclick=,guest post,SEO service,backlink,casino,viagra,crypto investment,loan offer"
-          >
-
-          <input
-            type="hidden"
-            name="_autoresponse"
-            value="Thank you for contacting the Tandara Digital Family Archive. Your message has been received successfully. We will reply as soon as possible. Kind regards, Tandara Digital Family Archive."
-          >
-
-          <input
+<input
             class="contact-honeypot"
             type="text"
             name="_honey"
@@ -558,9 +513,9 @@ Your message has been sent successfully. Thank you for contacting us! The archiv
               id="request-type"
               name="Type of enquiry"
              required>
-<option value="" selected disabled>Select the type of enquiry</option>
+<option value="" disabled>Select the type of enquiry</option>
 <option value="__private_access__" disabled>Request access to the private archive – open separate form</option>
-              <option value="General message or collaboration">
+              <option value="General message or collaboration" selected>
                 General message or collaboration
               </option>
 
@@ -659,13 +614,14 @@ Your message has been sent successfully. Thank you for contacting us! The archiv
 
 
           <div class="contact-attachments" style="border:1px solid #75899c;border-radius:8px;padding:1rem;margin:1rem 0">
-<p style="margin:0 0 .75rem">Click the paperclip to choose the photos, documents or short video clips you wish to send. Up to 8 MB in total.</p>
+<p style="margin:0 0 .75rem">Click the paperclip to choose the photos, documents or short video clips you wish to send. Up to 10 files, 8 MB in total.</p>
 <button type="button" id="contact-attach" style="display:inline-flex;align-items:center;gap:.55rem;min-height:44px;padding:.65rem 1rem;border:1px solid #d95f00;border-radius:8px;background:#ff7a00;color:#ffffff;font:inherit;font-weight:700;cursor:pointer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.4 11.6l-9.2 9.2a6 6 0 0 1-8.5-8.5l10-10a4 4 0 0 1 5.7 5.7l-10 10a2 2 0 0 1-2.8-2.8l9.2-9.2"/></svg>Attach file</button>
 <div id="contact-file-inputs"></div><ul id="contact-file-list" aria-live="polite"></ul><p id="contact-file-error" role="alert" style="color:#a12020"></p>
 </div>
 
 
-          <button type="submit">
+          <noscript><p>Please enable JavaScript to send your message.</p></noscript>
+<button type="submit" disabled>
             Send Message
           </button>
 
