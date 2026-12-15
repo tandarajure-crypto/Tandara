@@ -1184,6 +1184,7 @@
       const spouse = nodes[spouseCode] || {};
       const childCodes = children.filter(childCode => {
         const child = nodes[childCode] || primary[childCode] || {};
+        if (child.protected && Number.isInteger(child.marriageIndex)) return child.marriageIndex === index + 1;
         return [child.mother, child.motherEn].some(mother =>
           [spouse.label, spouse.labelEn].some(name => samePersonName(mother, name))
         );
@@ -1206,6 +1207,7 @@
 
   function marriageLabel(index) {
     if (!index) return '';
+    if (LANG === 'de') return index + '. Ehe';
     if (LANG === 'en') {
       if (index === 1) return '1st marriage';
       if (index === 2) return '2nd marriage';
