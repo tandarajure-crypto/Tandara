@@ -1118,9 +1118,14 @@
       img.decoding = 'async';
       img.src = url.href;
       link.append(img);
-      const caption = document.createElement('figcaption');
-      caption.textContent = String(photoCaption || detailsName.textContent);
-      figure.append(link, caption);
+      figure.append(link);
+      const dinkoPortrait = rec.code === '4.1.1.4.4.1.2' &&
+        /\/matinagrana\/dinko(?:-marijanov1?|2)\.jpg$/i.test(url.pathname);
+      if (!dinkoPortrait) {
+        const caption = document.createElement('figcaption');
+        caption.textContent = String(photoCaption || detailsName.textContent);
+        figure.append(caption);
+      }
       detailsImage.append(figure);
     }
     detailsImage.hidden = !detailsImage.childElementCount;
