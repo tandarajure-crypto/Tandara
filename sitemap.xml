@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/antinagrana-en.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/antinagrana.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/autor-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/autor-en.html</loc>
@@ -16,16 +22,31 @@
     <loc>https://tandarajure-crypto.github.io/Tandara/contacts.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/filipovagrana-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/filipovagrana-en.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/filipovagrana.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/grb-de.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/grb-en.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/grb-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/index-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/index-en.html</loc>
   </url>
   <url>
-    <loc>https://tandarajure-crypto.github.io/Tandara/</loc>
+    <loc>https://tandarajure-crypto.github.io/Tandara/jurinagrana-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/jurinagrana-en.html</loc>
@@ -34,16 +55,28 @@
     <loc>https://tandarajure-crypto.github.io/Tandara/jurinagrana.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/knjiga-poruka-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/knjiga-poruka.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/kontakti-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/kontakti.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/matinagrana-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/matinagrana-en.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/matinagrana.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/migracije-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/migracije-en.html</loc>
@@ -55,7 +88,7 @@
     <loc>https://tandarajure-crypto.github.io/Tandara/petrovagrana-en.html</loc>
   </url>
   <url>
-    <loc>https://tandarajure-crypto.github.io/Tandara/petrovagrana.html</loc>
+    <loc>https://tandarajure-crypto.github.io/Tandara/podrijetlo-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/podrijetlo-en.html</loc>
@@ -67,7 +100,13 @@
     <loc>https://tandarajure-crypto.github.io/Tandara/privacy.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/privatnost-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/privatnost.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/rodoslovlje-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/rodoslovlje-en.html</loc>
@@ -76,60 +115,132 @@
     <loc>https://tandarajure-crypto.github.io/Tandara/rodoslovlje-hr.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/upute-de.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/upute-en.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/upute.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/visitors-messages.html</loc>
   </url>
   <url>
-    <loc>https://tandarajure-crypto.github.io/Tandara/zanimljivosti-en.html</loc>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-00-de.html</loc>
   </url>
-  <url>
-    <loc>https://tandarajure-crypto.github.io/Tandara/zanimljivosti.html</loc>
-  </url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-00-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-01-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-02-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-03-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-04-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-05-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-06-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-07-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-08-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-09-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-10-hr.html</loc></url>
-  <url><loc>https://tandarajure-crypto.github.io/Tandara/zivot-11-hr.html</loc></url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-00-en.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-00-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-01-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-01-en.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-01-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-02-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-02-en.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-02-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-03-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-03-en.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-03-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-04-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-04-en.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-04-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-05-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-05-en.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-05-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-06-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-06-en.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-06-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-07-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-07-en.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-07-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-08-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-08-en.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-08-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-09-de.html</loc>
   </url>
   <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-09-en.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-09-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-10-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-10-en.html</loc>
   </url>
   <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-10-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-11-de.html</loc>
+  </url>
+  <url>
     <loc>https://tandarajure-crypto.github.io/Tandara/zivot-11-en.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-11-hr.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-de.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot-en.html</loc>
+  </url>
+  <url>
+    <loc>https://tandarajure-crypto.github.io/Tandara/zivot.html</loc>
   </url>
 </urlset>
