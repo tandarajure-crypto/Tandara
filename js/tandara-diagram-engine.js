@@ -49,6 +49,15 @@
       "captionEn": "Ante",
       "captionDe": "Ante",
       "altDe": "Ante"
+    },
+    {
+      "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/ante-marijanov2.jpg",
+      "alt": "Ante Marijanov",
+      "caption": "Ante Marijanov",
+      "altEn": "Ante, son of Marijan",
+      "captionEn": "Ante, son of Marijan",
+      "altDe": "Ante, Sohn von Marijan",
+      "captionDe": "Ante, Sohn von Marijan"
     }
   ],
   "4.1.1.4.4.1.2": [
