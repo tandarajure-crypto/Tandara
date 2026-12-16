@@ -664,7 +664,7 @@
 
   // Keep the protected public records even after the optional memorial supplement.
   if (document.body.dataset.page === "box2b") {
-    const protectedCodes = ["2.3.4.1.1.4.2.2","2.3.4.1.1.4.2-K1","2.3.4.1.3.1.3","2.3.4.1.3.2.5","2.3.4.1.3.2-K1","2.3.4.1.3.2-K3","2.3.4.1.3.2.2.1.1","2.3.4.1.3.3-K2"];
+    const protectedCodes = ["2.3.4.1.1.4.2.2","2.3.4.1.1.4.2-K1","2.3.4.1.3.1.3","2.3.4.1.3.2.5","2.3.4.1.3.2-K1","2.3.4.1.3.2-K3","2.3.4.1.3.3-K2"];
     for (const group of [DATA.nodes, DATA.primary]) for (const code of protectedCodes) {
       const rec = group?.[code];
       if (!rec) continue;
