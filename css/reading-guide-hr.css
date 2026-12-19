@@ -14,3 +14,21 @@
 .reading-guide table { border-collapse: collapse; width: 100%; }
 .reading-guide th, .reading-guide td { text-align: left; vertical-align: top; border-bottom: 1px solid #c5b393; padding: .45rem; }
 .guide-scroll { overflow-x: auto; }
+
+/* Croatian census table for Ričice */
+table.ricice-stats {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 630px;
+  margin: 1rem 0;
+  color: #382b1c;
+}
+table.ricice-stats th, table.ricice-stats td {
+  border: 1px solid #947956;
+  padding: .55rem .75rem;
+  text-align: left;
+  vertical-align: top;
+}
+table.ricice-stats th { background: #d7bd94; font-weight: 700; }
+table.ricice-stats td { background: #f5e6ca; }
+table.ricice-stats tbody tr:nth-child(even) td { background: #eddbbb; }
