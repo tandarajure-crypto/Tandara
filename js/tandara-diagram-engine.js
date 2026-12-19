@@ -678,8 +678,8 @@
     opened:"Otvorena", closed:"Zatvorena", branch:"grana", enterSearch:"Upišite barem jedan podatak za pretragu.",
     noResults:"Nema rezultata za zadane podatke.", found:"Pronađeno", fullOn:"Cijeli ekran uključen.",
     fullDenied:"Preglednik nije dopustio cijeli ekran.", openFamily:"Otvori obitelj", closeFamily:"Zatvori obitelj",
-    openSubbranch:"Otvori podgranu", privateDates:"Godine su dostupne samo na privatnoj web-stranici.",
-    privateParents:"Obiteljski podaci dostupni su samo na privatnoj web-stranici.", marriageWord:"brak"
+    openSubbranch:"Otvori podgranu", privateDates:"Godine su dostupne samo na privatnoj mrežnoj stranici.",
+    privateParents:"Obiteljski podaci dostupni su samo na privatnoj mrežnoj stranici.", marriageWord:"brak"
   };
 
   function localized(rec, key) {
