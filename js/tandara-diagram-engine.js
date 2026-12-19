@@ -60,26 +60,6 @@
       "captionDe": "Ante, Sohn von Marijan"
     }
   ],
-  "4.1.1.4.4.1.2": [
-    {
-      "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/dinko-marijanov.jpg",
-      "alt": "Dinko Marijanov",
-      "caption": "Dinko Marijanov",
-      "altEn": "Dinko",
-      "captionEn": "Dinko",
-      "captionDe": "Dinko",
-      "altDe": "Dinko"
-    },
-    {
-      "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/dinko-marijanov1.jpg",
-      "alt": "Dinko Marijanov",
-      "caption": "Dinko Marijanov",
-      "altEn": "Dinko",
-      "captionEn": "Dinko",
-      "captionDe": "Dinko",
-      "altDe": "Dinko"
-    }
-  ],
   "4.1.1.4.4.4": [
     {
       "src": "https://tandarajure-crypto.github.io/tandara-common/slike/matinagrana/cvitanantin.jpg",
@@ -245,24 +225,6 @@
       "captionEn": ""
     }
   ],
-  "3.1.1.2.8.1.1.1": [
-    {
-      "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-01.jpg",
-      "alt": "Jure Ivanov",
-      "caption": "Jure Ivanov",
-      "altEn": "Jure, son of Ivan",
-      "captionEn": "Jure, son of Ivan",
-      "captionDe": "Jure, Sohn von Ivan",
-      "altDe": "Jure, Sohn von Ivan"
-    },
-    {
-      "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.1.1-04.jpg",
-      "altEn": "Jure, son of Ivan skiing",
-      "captionEn": "Jure, son of Ivan skiing",
-      "captionDe": "Jure, Sohn von Ivan beim Skifahren",
-      "altDe": "Jure, Sohn von Ivan beim Skifahren"
-    }
-  ],
   "3.1.1.2.8.1.2": [
     {
       "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/JJ.2-01.jpg",
@@ -305,17 +267,6 @@
       "captionEn": "Ivan Marijanov"
     }
   ],
-  "3.1.2.5.4.2.3": [
-    {
-      "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/ante-mirkov.jpg",
-      "alt": "Ante Mirkov",
-      "caption": "Ante Mirkov",
-      "altEn": "Ante, son of Mirko",
-      "captionEn": "Ante, son of Mirko",
-      "captionDe": "Ante, Sohn von Mirko",
-      "altDe": "Ante, Sohn von Mirko"
-    }
-  ],
   "3.3.1.1.3.1.3": [
     {
       "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/marijanmatin.jpg",
@@ -323,17 +274,6 @@
       "caption": "Marijan Matin",
       "altEn": "Marijan Matin",
       "captionEn": "Marijan Matin"
-    }
-  ],
-  "3.3.1.2.1.4.1.1-K1": [
-    {
-      "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/sabina.jpg",
-      "alt": "Sabina Ivičina – Sabina Tandara Knezović",
-      "caption": "Sabina Ivičina",
-      "altEn": "Sabina, daughter of Ivica – Sabina Tandara Knezović",
-      "captionEn": "Sabina, daughter of Ivica",
-      "captionDe": "Sabina, Tochter von Ivica",
-      "altDe": "Sabina, Tochter von Ivica"
     }
   ],
   "3.3.1.2.1.4.5.1": [
