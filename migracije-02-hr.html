@@ -39,6 +39,8 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 .migration-table-wrap{overflow-x:auto;max-width:100%}
 .migration-place{padding-block:.65rem 1rem;border-bottom:1px solid #e6ddd0}.migration-place .migration-photo-slot{max-width:320px;margin:1.1rem auto}.migration-place .migration-photo-empty{aspect-ratio:16/10}.place-status{font-size:.94em;color:#625b50}.migration-back{text-align:right}.migration-area{margin-block:2rem}.place-stats{max-width:630px}</style>
 <link rel="stylesheet" href="css/reading-guide-hr.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
 </head>
 
 <body translate="no" class="hr notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="migracije-02-hr.html" data-page-en="migracije-en.html" data-page-de="migracije-de.html" data-page="migracije">
@@ -59,8 +61,8 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 <section><h2 id="podrucje-primorje">Kvarner i Primorje</h2><p>Rijeka, Punat i Stinica pripadaju različitim lokalnim zapisima. Datum prvog dolaska treba utvrditi za svaku granu.</p></section>
 <section><h2 id="podrucje-zadar">Zadarsko područje</h2><p>Zadarsko područje uključuje tragove iz Gornjeg Karina. Pojava prezimena ne utvrđuje sama po sebi put preseljenja.</p></section>
 <section><h2 id="brojnost-hr">Brojnost i karta rasprostranjenosti</h2><p>Brojnost treba čitati uz godinu i obuhvat izvora. Pregled nije potpun popis stanovništva.</p></section>
-<span id="osm2-hr-title"></span>
-<span id="tandara-croatia-map"></span>
+
+
 <p><a href="migracije-hr.html#rasprostranjenost-kroz-vrijeme">Povijesni slijed i karta</a></p><section class="reading-guide"><h2>Mjesta u izvornom pregledu</h2><ul><li id="hr-ricice">2.1.1. Ričice</li><li id="hr-imotski">2.1.2. Imotski</li><li id="hr-zagreb-grad">2.2.1. Zagreb</li><li id="hr-sesvete">2.2.2. Sesvete</li><li id="hr-dugo-selo">2.2.3. Dugo Selo</li><li id="hr-kozinscak">2.2.4. Kozinščak kod Dugog Sela</li><li id="hr-samobor">2.2.5. Samobor – rodoslovni trag</li><li id="hr-split-grad">2.3.1. Split</li><li id="hr-stobrec">2.3.2. Stobreč</li><li id="hr-kamen">2.3.3. Kamen kod Splita</li><li id="hr-podstrana">2.3.4. Podstrana</li><li id="hr-kastel-stari">2.3.5. Kaštel Stari</li><li id="hr-hvar">2.3.6. Otok Hvar</li><li id="hr-bjelovar-grad">2.4.1. Bjelovar</li><li id="hr-predavac">2.4.2. Predavac</li><li id="hr-klokocevac">2.4.3. Klokočevac</li><li id="hr-prgomelj">2.4.4. Prgomelj kod Bjelovara</li><li id="hr-martinec">2.4.5. Martinec kod Čazme</li><li id="hr-sredice">2.4.6. Sredice kod Bjelovara</li><li id="hr-djakovo-grad">2.5.1. Đakovo</li><li id="hr-strizivojna">2.5.2. Strizivojna</li><li id="hr-vrpolje">2.5.3. Vrpolje</li><li id="hr-kutjevo">2.6.1. Kutjevo</li><li id="hr-bektez">2.6.2. Bektež kod Kutjeva</li><li id="hr-slavonski-brod">2.7.1. Slavonski Brod</li><li id="hr-slatina">2.7.2. Slatina</li><li id="hr-vinkovci">2.7.3. Vinkovci</li><li id="hr-vukovar">2.7.4. Vukovar</li><li id="hr-borovo-naselje">2.7.5. Borovo Naselje</li><li id="hr-nustar">2.7.6. Nuštar</li><li id="hr-drnje">2.8.1. Drnje</li><li id="hr-krizevci">2.8.2. Križevci</li><li id="hr-ivanec">2.8.3. Ivanec</li><li id="hr-sisak">2.9.1. Sisak</li><li id="hr-rijeka">2.10.1. Rijeka</li><li id="hr-punat">2.10.2. Punat</li><li id="hr-stinica">2.10.3. Stinica kod Senja</li><li id="hr-gornji-karin">2.11.1. Gornji Karin kod Obrovca</li></ul></section>
 <section class="reading-guide"><h2>Brojnost u izvornom pregledu</h2><p>Tablice prenose podatke iz polazne stranice. Razlikujte godinu, područje i vrstu izvora. Brojevi iz različitih izvora mogu imati različit obuhvat.</p><div class="guide-scroll"><table class="migration-table"><thead><tr><th scope="col">Godina ili izvor</th><th scope="col">Obitelji / domaćinstva</th><th scope="col">Osobe</th><th scope="col">Vrsta podatka</th></tr></thead><tbody><tr><td>1948.</td><td>21</td><td>107</td><td>Povijesni popis, 9 mjesta</td></tr><tr><td>2008.</td><td>104</td><td>317</td><td>Povijesni pregled, 32 mjesta</td></tr><tr><td>2021. – DZS</td><td>—</td><td><strong>286</strong></td><td>Službeni popis, osobe s prezimenom</td></tr><tr><td>Acta Croatica (godina nije navedena)</td><td>oko 100 domaćinstava</td><td>oko 300</td><td>Približna procjena</td></tr><tr><td>2026. – Digitalni arhiv</td><td>više od 105</td><td>više od 330</td><td>Ranija radna procjena projekta; potrebno uskladiti obuhvat i provjeriti broj nositelja prezimena</td></tr></tbody></table></div>
 <div class="guide-scroll"><table class="migration-table">
@@ -109,6 +111,7 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 </tbody>
 </table></div>
 </section>
+<section class="migration-map-section" aria-labelledby="osm2-hr-title"><h2 id="osm2-hr-title">OpenStreetMap – Rasprostranjenost u Hrvatskoj</h2><p>Oznake prikazuju približna mjesta ili područja iz arhivskog pregleda. Ne prikazuju kućne adrese ni pojedinačne obitelji.</p><div id="tandara-croatia-map" class="migration-map" role="region" aria-label="Rasprostranjenost u Hrvatskoj"></div><p><a href="migracije-hr.html#osm3-hr-title">Svjetska karta migracija</a></p></section>
 <section><h2>Izvori i dodatno čitanje</h2><ul><li><a href="https://web.dzs.hr/app/imena21/default.aspx">DZS – imena i prezimena</a></li><li><a href="https://actacroatica.com/hr/surname/Tandara/">Acta Croatica</a></li></ul></section>
 
 <nav class="life-chapter-nav" aria-label="Navigacija poglavlja"><a href="migracije-01-hr.html">‹ Prethodno poglavlje</a><a href="migracije-hr.html">Sadržaj</a><a href="migracije-03-hr.html">Sljedeće poglavlje ›</a></nav>
@@ -121,5 +124,183 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 
 
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script>window.TandaraMigrationConfig = {
+  "maps": [
+    {
+      "key": "chapter-02",
+      "id": "tandara-croatia-map",
+      "center": [
+        45.25,
+        16.65
+      ],
+      "zoom": 7,
+      "markers": [
+        [
+          45.4,
+          17.93,
+          "<b>Bektež kod Kutjeva</b>"
+        ],
+        [
+          45.9,
+          16.85,
+          "<b>Bjelovar</b>"
+        ],
+        [
+          46.21,
+          16.92,
+          "<b>Drnje</b>"
+        ],
+        [
+          45.81,
+          16.24,
+          "<b>Dugo Selo</b>"
+        ],
+        [
+          45.31,
+          18.41,
+          "<b>Đakovo</b>"
+        ],
+        [
+          44.14,
+          15.63,
+          "<b>Gornji Karin kod Obrovca</b>"
+        ],
+        [
+          43.45,
+          17.22,
+          "<b>Imotski</b>"
+        ],
+        [
+          46.22,
+          16.12,
+          "<b>Ivanec</b>"
+        ],
+        [
+          43.51,
+          16.51,
+          "<b>Kamen kod Splita</b>"
+        ],
+        [
+          43.55,
+          16.35,
+          "<b>Kaštel Stari</b>"
+        ],
+        [
+          45.92,
+          16.79,
+          "<b>Klokočevac</b>"
+        ],
+        [
+          45.81,
+          16.26,
+          "<b>Kozinščak kod Dugog Sela</b>"
+        ],
+        [
+          46.02,
+          16.54,
+          "<b>Križevci</b>"
+        ],
+        [
+          45.43,
+          17.88,
+          "<b>Kutjevo</b>"
+        ],
+        [
+          45.33,
+          18.84,
+          "<b>Nuštar</b>"
+        ],
+        [
+          43.49,
+          16.55,
+          "<b>Podstrana</b>"
+        ],
+        [
+          45.94,
+          16.78,
+          "<b>Predavac</b>"
+        ],
+        [
+          45.02,
+          14.63,
+          "<b>Punat</b>"
+        ],
+        [
+          43.51,
+          17.11,
+          "<b>Ričice</b>"
+        ],
+        [
+          45.33,
+          14.44,
+          "<b>Rijeka</b>"
+        ],
+        [
+          45.83,
+          16.12,
+          "<b>Sesvete</b>"
+        ],
+        [
+          45.49,
+          16.38,
+          "<b>Sisak</b>"
+        ],
+        [
+          45.7,
+          17.7,
+          "<b>Slatina</b>"
+        ],
+        [
+          45.16,
+          18.02,
+          "<b>Slavonski Brod</b>"
+        ],
+        [
+          43.51,
+          16.44,
+          "<b>Split</b>"
+        ],
+        [
+          44.72,
+          14.9,
+          "<b>Stinica kod Senja</b>"
+        ],
+        [
+          43.5,
+          16.52,
+          "<b>Stobreč</b>"
+        ],
+        [
+          45.23,
+          18.43,
+          "<b>Strizivojna</b>"
+        ],
+        [
+          45.29,
+          18.8,
+          "<b>Vinkovci</b>"
+        ],
+        [
+          45.21,
+          18.41,
+          "<b>Vrpolje</b>"
+        ],
+        [
+          45.35,
+          19.0,
+          "<b>Vukovar</b>"
+        ],
+        [
+          45.82,
+          15.98,
+          "<b>Zagreb</b>"
+        ]
+      ]
+    }
+  ]
+};</script>
+<script src="../tandara-common/js/migration-map.js?v=20260917-1"></script>
 </body>
 </html>

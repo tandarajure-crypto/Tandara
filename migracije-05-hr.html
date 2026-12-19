@@ -39,6 +39,8 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 .migration-table-wrap{overflow-x:auto;max-width:100%}
 .migration-place{padding-block:.65rem 1rem;border-bottom:1px solid #e6ddd0}.migration-place .migration-photo-slot{max-width:320px;margin:1.1rem auto}.migration-place .migration-photo-empty{aspect-ratio:16/10}.place-status{font-size:.94em;color:#625b50}.migration-back{text-align:right}.migration-area{margin-block:2rem}.place-stats{max-width:630px}</style>
 <link rel="stylesheet" href="css/reading-guide-hr.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
 </head>
 
 <body translate="no" class="hr notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="migracije-05-hr.html" data-page-en="migracije-en.html" data-page-de="migracije-de.html" data-page="migracije">
@@ -52,9 +54,10 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 <section><h2 id="izvan-eu-srbija">Srbija</h2><p>Za Srbiju se uspoređuju stariji zapisi i noviji obiteljski tragovi. Veze među njima traže potvrdu.</p></section>
 <section><h2 id="izvan-eu-ostalo">Ostale europske države izvan EU</h2><p>Za slijed preseljenja pogledajte povijesni pregled. Sama pojava prezimena na nekom području ne potvrđuje zajedničku lozu.</p></section>
 <section><h2 id="izvan-eu-brojnost">Brojnost i karta rasprostranjenosti</h2><p>Brojnost treba čitati uz godinu i obuhvat izvora. Pregled nije potpun popis stanovništva.</p></section>
-<span id="tandara-izvan-eu-map"></span>
+
 <p><a href="migracije-hr.html#rasprostranjenost-kroz-vrijeme">Povijesni slijed i karta</a></p><section class="reading-guide"><h2>Brojnost u izvornom pregledu</h2><p>Tablice prenose podatke iz polazne stranice. Razlikujte godinu, područje i vrstu izvora. Brojevi iz različitih izvora mogu imati različit obuhvat.</p><div class="guide-scroll"><table class="migration-table"><thead><tr><th scope="col">Država / područje</th><th scope="col">Forebears (2014.)</th><th scope="col">Suvremeni službeni broj</th></tr></thead><tbody><tr><td>Švicarska</td><td>2</td><td>Nije neposredno potvrđen</td></tr><tr><td>Engleska</td><td>2</td><td>Nije utvrđen; ONS ne izrađuje takve redovite statistike</td></tr><tr><td>Srbija</td><td>Nije navedena</td><td>Nije utvrđen; dostupna statistika najčešćih prezimena</td></tr></tbody></table></div>
 </section>
+<section class="migration-map-section" aria-labelledby="osm-izvan-eu-title"><h2 id="osm-izvan-eu-title">OpenStreetMap – Europske države izvan EU-a</h2><p>Oznake prikazuju približna mjesta ili područja iz arhivskog pregleda. Ne prikazuju kućne adrese ni pojedinačne obitelji.</p><div id="tandara-izvan-eu-map" class="migration-map" role="region" aria-label="Europske države izvan EU-a"></div><p><a href="migracije-hr.html#osm3-hr-title">Svjetska karta migracija</a></p></section>
 <section><h2>Izvori i dodatno čitanje</h2><ul><li><a href="https://statistik.admin.ch/en/asset/36752508">Švicarski savezni statistički ured</a></li><li><a href="https://www.ons.gov.uk/aboutus/transparencyandgovernance/freedomofinformationfoi/surnamesintheuk">ONS – prezimena u Ujedinjenom Kraljevstvu</a></li><li><a href="https://forebears.io/surnames/tandara">Forebears</a></li></ul></section>
 
 <nav class="life-chapter-nav" aria-label="Navigacija poglavlja"><a href="migracije-04-hr.html">‹ Prethodno poglavlje</a><a href="migracije-hr.html">Sadržaj</a><a href="migracije-06-hr.html">Sljedeće poglavlje ›</a></nav>
@@ -67,5 +70,38 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 
 
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script>window.TandaraMigrationConfig = {
+  "maps": [
+    {
+      "key": "chapter-05",
+      "id": "tandara-izvan-eu-map",
+      "center": [
+        48,
+        11
+      ],
+      "zoom": 5,
+      "markers": [
+        [
+          46.8,
+          8.2,
+          "<b>Švicarska — područje države</b>"
+        ],
+        [
+          51.51,
+          -0.13,
+          "<b>London, Engleska (Ujedinjeno Kraljevstvo)</b>"
+        ],
+        [
+          44.82,
+          20.46,
+          "<b>Beograd — Srbija (povijesna lokacija)</b>"
+        ]
+      ]
+    }
+  ]
+};</script>
+<script src="../tandara-common/js/migration-map.js?v=20260917-1"></script>
 </body>
 </html>

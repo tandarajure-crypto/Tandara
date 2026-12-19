@@ -39,6 +39,8 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 .migration-table-wrap{overflow-x:auto;max-width:100%}
 .migration-place{padding-block:.65rem 1rem;border-bottom:1px solid #e6ddd0}.migration-place .migration-photo-slot{max-width:320px;margin:1.1rem auto}.migration-place .migration-photo-empty{aspect-ratio:16/10}.place-status{font-size:.94em;color:#625b50}.migration-back{text-align:right}.migration-area{margin-block:2rem}.place-stats{max-width:630px}</style>
 <link rel="stylesheet" href="css/reading-guide-hr.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
 </head>
 
 <body translate="no" class="hr notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="migracije-04-hr.html" data-page-en="migracije-en.html" data-page-de="migracije-de.html" data-page="migracije">
@@ -53,9 +55,10 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 <section><h2 id="eu-poljska">Poljska</h2><p>Za Poljsku je izdvojen trag u Częstochowi. Rodoslovnu vezu treba potkrijepiti izvorima.</p></section>
 <section><h2 id="eu-ostalo">Ostale države Europske unije</h2><p>Pregled obuhvaća i Mađarsku. Usporedba prezimena u drugoj državi sama po sebi ne potvrđuje zajedničko podrijetlo.</p></section>
 <section><h2 id="eu-brojnost">Brojnost i karta rasprostranjenosti</h2><p>Brojnost treba čitati uz godinu i obuhvat izvora. Pregled nije potpun popis stanovništva.</p></section>
-<span id="tandara-eu-map"></span>
+
 <p><a href="migracije-hr.html#rasprostranjenost-kroz-vrijeme">Povijesni slijed i karta</a></p><section class="reading-guide"><h2>Brojnost u izvornom pregledu</h2><p>Tablice prenose podatke iz polazne stranice. Razlikujte godinu, područje i vrstu izvora. Brojevi iz različitih izvora mogu imati različit obuhvat.</p><div class="guide-scroll"><table class="migration-table"><thead><tr><th scope="col">Država</th><th scope="col">Forebears (2014.)</th><th scope="col">Drugi dostupni podaci</th></tr></thead><tbody><tr><td>Njemačka</td><td>5</td><td>Nije pronađen pouzdan službeni broj</td></tr><tr><td>Austrija</td><td>1</td><td>Nije pronađen pouzdan službeni broj</td></tr><tr><td>Slovenija</td><td>6</td><td>5 (sekundarni portal)</td></tr><tr><td>Poljska</td><td>nije navedena</td><td>2 (sekundarni portal prema PESEL-u, 20. 1. 2026.)</td></tr></tbody></table></div>
 </section>
+<section class="migration-map-section" aria-labelledby="osm-eu-title"><h2 id="osm-eu-title">OpenStreetMap – Rasprostranjenost u ostalim državama EU-a</h2><p>Oznake prikazuju približna mjesta ili područja iz arhivskog pregleda. Ne prikazuju kućne adrese ni pojedinačne obitelji.</p><div id="tandara-eu-map" class="migration-map" role="region" aria-label="Rasprostranjenost u ostalim državama EU-a"></div><p><a href="migracije-hr.html#osm3-hr-title">Svjetska karta migracija</a></p></section>
 <section><h2>Izvori i dodatno čitanje</h2><ul><li><a href="https://www.stat.si/imenarojstva">Statistički ured Slovenije</a></li><li><a href="https://dane.gov.pl/pl/dataset/1681%2Cnazwiska-osob-zyjacych-wystepujace-w-rejestrze-pesel/resource/1148808/chart?page=1">Poljski otvoreni podaci</a></li><li><a href="https://forebears.io/surnames/tandara">Forebears</a></li></ul></section>
 
 <nav class="life-chapter-nav" aria-label="Navigacija poglavlja"><a href="migracije-03-hr.html">‹ Prethodno poglavlje</a><a href="migracije-hr.html">Sadržaj</a><a href="migracije-05-hr.html">Sljedeće poglavlje ›</a></nav>
@@ -68,5 +71,68 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 
 
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script>window.TandaraMigrationConfig = {
+  "maps": [
+    {
+      "key": "chapter-04",
+      "id": "tandara-eu-map",
+      "center": [
+        49,
+        13
+      ],
+      "zoom": 5,
+      "markers": [
+        [
+          46.36,
+          15.11,
+          "<b>Velenje — Slovenija</b>"
+        ],
+        [
+          48.14,
+          11.58,
+          "<b>München — Njemačka</b>"
+        ],
+        [
+          52.52,
+          13.4,
+          "<b>Berlin — Njemačka</b>"
+        ],
+        [
+          52.03,
+          8.53,
+          "<b>Bielefeld — Njemačka</b>"
+        ],
+        [
+          51.2,
+          10.4,
+          "<b>Njemačka — područje države</b>"
+        ],
+        [
+          48.21,
+          16.37,
+          "<b>Beč — Austrija</b>"
+        ],
+        [
+          47.6,
+          14.1,
+          "<b>Austrija — područje države</b>"
+        ],
+        [
+          50.8,
+          19.12,
+          "<b>Częstochowa — Poljska</b>"
+        ],
+        [
+          47.45,
+          19.14,
+          "<b>Budimpešta — Mađarska</b>"
+        ]
+      ]
+    }
+  ]
+};</script>
+<script src="../tandara-common/js/migration-map.js?v=20260917-1"></script>
 </body>
 </html>

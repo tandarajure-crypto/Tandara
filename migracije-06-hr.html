@@ -39,6 +39,8 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 .migration-table-wrap{overflow-x:auto;max-width:100%}
 .migration-place{padding-block:.65rem 1rem;border-bottom:1px solid #e6ddd0}.migration-place .migration-photo-slot{max-width:320px;margin:1.1rem auto}.migration-place .migration-photo-empty{aspect-ratio:16/10}.place-status{font-size:.94em;color:#625b50}.migration-back{text-align:right}.migration-area{margin-block:2rem}.place-stats{max-width:630px}</style>
 <link rel="stylesheet" href="css/reading-guide-hr.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
 </head>
 
 <body translate="no" class="hr notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="migracije-06-hr.html" data-page-en="migracije-en.html" data-page-de="migracije-de.html" data-page="migracije">
@@ -53,9 +55,10 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 <section><h2 id="kontinenti-afrika">Afrika</h2><p>Pojavu istog prezimena u Africi treba provjeriti zasebno prije povezivanja s hrvatskim rodom.</p></section>
 <section><h2 id="kontinenti-azija">Azija</h2><p>Istoimeni zapisi u Aziji mogu imati drugo podrijetlo. Za zaključak su potrebni rodoslovni izvori.</p></section>
 <section><h2 id="kontinenti-brojnost">Brojnost i karta rasprostranjenosti</h2><p>Brojnost treba čitati uz godinu i obuhvat izvora. Pregled nije potpun popis stanovništva.</p></section>
-<span id="tandara-kontinenti-map"></span>
+
 <p><a href="migracije-hr.html#rasprostranjenost-kroz-vrijeme">Povijesni slijed i karta</a></p><section class="reading-guide"><h2>Brojnost u izvornom pregledu</h2><p>Tablice prenose podatke iz polazne stranice. Razlikujte godinu, područje i vrstu izvora. Brojevi iz različitih izvora mogu imati različit obuhvat.</p><div class="guide-scroll"><table class="migration-table"><thead><tr><th scope="col">Država / područje</th><th scope="col">Forebears (2014.)</th><th scope="col">Napomena / drugi podatak</th></tr></thead><tbody><tr><td>SAD</td><td>35</td><td>Nije utvrđen suvremeni službeni broj</td></tr><tr><td>Kanada</td><td>21</td><td>Nije utvrđen suvremeni službeni broj</td></tr><tr><td>Brazil</td><td>3</td><td>69 – sekundarni portal prema IBGE-u, Popis 2022.</td></tr><tr><td>Australija</td><td>nije navedena</td><td>Nepotvrđeni obiteljski trag, ne statistika prezimena</td></tr><tr><td>Zimbabve</td><td>243</td><td>Podrijetlo nije utvrđeno</td></tr><tr><td>DR Kongo, Kenija, Nigerija</td><td>po 1</td><td>Podrijetlo nije utvrđeno</td></tr><tr><td>Indija</td><td>136</td><td>Podrijetlo nije utvrđeno</td></tr><tr><td>Indonezija</td><td>2</td><td>Podrijetlo nije utvrđeno</td></tr><tr><td>Pakistan</td><td>1</td><td>Podrijetlo nije utvrđeno</td></tr></tbody></table></div>
 </section>
+<section class="migration-map-section" aria-labelledby="osm-kontinenti-title"><h2 id="osm-kontinenti-title">OpenStreetMap – Prekomorska odredišta</h2><p>Oznake prikazuju približna mjesta ili područja iz arhivskog pregleda. Ne prikazuju kućne adrese ni pojedinačne obitelji.</p><div id="tandara-kontinenti-map" class="migration-map" role="region" aria-label="Prekomorska odredišta"></div><p><a href="migracije-hr.html#osm3-hr-title">Svjetska karta migracija</a></p></section>
 <section><h2>Izvori i dodatno čitanje</h2><ul><li><a href="https://www.bac-lac.gc.ca/eng/discover/immigration/immigration-records/passenger-lists/Pages/introduction.aspx?wbdisable=true">Library and Archives Canada – useljenički zapisi</a></li><li><a href="https://www.archives.gov/research/immigration/passenger-arrival.html">National Archives – useljenički zapisi</a></li><li><a href="https://forebears.io/surnames/tandara">Forebears</a></li></ul></section>
 
 <nav class="life-chapter-nav" aria-label="Navigacija poglavlja"><a href="migracije-05-hr.html">‹ Prethodno poglavlje</a><a href="migracije-hr.html">Sadržaj</a></nav>
@@ -68,5 +71,38 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 
 
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script>window.TandaraMigrationConfig = {
+  "maps": [
+    {
+      "key": "chapter-06",
+      "id": "tandara-kontinenti-map",
+      "center": [
+        15,
+        0
+      ],
+      "zoom": 2,
+      "markers": [
+        [
+          56,
+          -106,
+          "<b>Kanada</b>"
+        ],
+        [
+          39,
+          -98,
+          "<b>Sjedinjene Američke Države</b>"
+        ],
+        [
+          -25,
+          134,
+          "<b>Australija – nepotvrđen trag</b>"
+        ]
+      ]
+    }
+  ]
+};</script>
+<script src="../tandara-common/js/migration-map.js?v=20260917-1"></script>
 </body>
 </html>

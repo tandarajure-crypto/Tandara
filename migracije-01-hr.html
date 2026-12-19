@@ -39,6 +39,8 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 .migration-table-wrap{overflow-x:auto;max-width:100%}
 </style>
 <link rel="stylesheet" href="css/reading-guide-hr.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
 </head>
 
 <body translate="no" class="hr notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="migracije-01-hr.html" data-page-en="migracije-en.html" data-page-de="migracije-de.html" data-page="migracije">
@@ -54,7 +56,7 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 <section><h2 id="hrvatska">1.5. Drugi krajevi Hrvatske</h2><p>Pregledi iz 1948. i 2008. prikazuju raspored obitelji u Hrvatskoj. Obuhvat i izvore treba čitati uz svaku tablicu.</p><p><a href="migracije-02-hr.html#brojnost-hr">Brojnost i izvori</a></p></section>
 <section><h2 id="europske-drzave">1.6. Iseljavanje u europske države</h2><p>U obiteljskim zapisima spominju se odlazak na rad i preseljenja u europske zemlje. Vrijeme i razlog pojedinog preseljenja navode se samo kada su poznati.</p><p><a href="migracije-04-hr.html">Europska unija</a></p></section>
 <section><h2 id="prekomorske-migracije">1.7. Iseljavanje na druge kontinente</h2><p>Prekomorski tragovi imaju različitu razinu potvrđenosti. Za neke su poznata odredišta, a vrijeme dolaska još se istražuje.</p><p><a href="migracije-06-hr.html">Ostali kontinenti</a></p></section>
-<span id="osm1-hr-title"></span><span id="ricice-prikazi-title"></span><p id="tandare-kanada"><a href="migracije-06-hr.html#kontinenti-kanada">Kanada</a></p><p id="tandare-usa"><a href="migracije-06-hr.html#kontinenti-sad">Sjedinjene Američke Države</a></p><p id="tandare-australija"><a href="migracije-06-hr.html#kontinenti-australija">Australija i Oceanija</a></p><section class="reading-guide"><h2>Brojnost u izvornom pregledu</h2><p>Tablice prenose podatke iz polazne stranice. Razlikujte godinu, područje i vrstu izvora. Brojevi iz različitih izvora mogu imati različit obuhvat.</p><div class="guide-scroll"><table class="migration-table">
+<span id="ricice-prikazi-title"></span><p id="tandare-kanada"><a href="migracije-06-hr.html#kontinenti-kanada">Kanada</a></p><p id="tandare-usa"><a href="migracije-06-hr.html#kontinenti-sad">Sjedinjene Američke Države</a></p><p id="tandare-australija"><a href="migracije-06-hr.html#kontinenti-australija">Australija i Oceanija</a></p><section class="reading-guide"><h2>Brojnost u izvornom pregledu</h2><p>Tablice prenose podatke iz polazne stranice. Razlikujte godinu, područje i vrstu izvora. Brojevi iz različitih izvora mogu imati različit obuhvat.</p><div class="guide-scroll"><table class="migration-table">
 <thead>
 <tr>
 <th scope="col">Mjesto</th>
@@ -77,6 +79,7 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 </tbody>
 </table></div>
 </section>
+<section class="migration-map-section" aria-labelledby="osm1-hr-title"><h2 id="osm1-hr-title">OpenStreetMap – Ričice, Zavelim i Livno</h2><p>Oznake prikazuju približna mjesta ili područja iz arhivskog pregleda. Ne prikazuju kućne adrese ni pojedinačne obitelji.</p><div id="ricice-map" class="migration-map" role="region" aria-label="Ričice, Zavelim i Livno"></div><p><a href="migracije-hr.html#osm3-hr-title">Svjetska karta migracija</a></p></section>
 <section><h2>Izvori i dodatno čitanje</h2><ul><li><a href="https://www.ricice.hr/tandara.html">Ričice – lokalni pregled</a></li><li><a href="https://bastina.anubih.ba/server/api/core/bitstreams/347b7213-1e37-4b91-8873-9dd8f7b7d9c7/content">Baština ANUBiH</a></li></ul></section>
 
 <nav class="life-chapter-nav" aria-label="Navigacija poglavlja"><a href="migracije-hr.html">‹ Prethodno poglavlje</a><a href="migracije-hr.html">Sadržaj</a><a href="migracije-02-hr.html">Sljedeće poglavlje ›</a></nav>
@@ -89,5 +92,38 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 
 
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script>window.TandaraMigrationConfig = {
+  "maps": [
+    {
+      "key": "chapter-01",
+      "id": "ricice-map",
+      "center": [
+        43.55,
+        17.15
+      ],
+      "zoom": 9,
+      "markers": [
+        [
+          43.45,
+          17.17,
+          "<b>Ričice</b>"
+        ],
+        [
+          43.54,
+          17.13,
+          "<b>Zavelim</b>"
+        ],
+        [
+          43.83,
+          17.0,
+          "<b>Livno</b>"
+        ]
+      ]
+    }
+  ]
+};</script>
+<script src="../tandara-common/js/migration-map.js?v=20260917-1"></script>
 </body>
 </html>
