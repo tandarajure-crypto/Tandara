@@ -1,0 +1,16 @@
+.reading-guide { margin: 1.3rem 0 2rem; line-height: 1.55; }
+.reading-guide h2 { margin: 0 0 .55rem; }
+.reading-guide p { margin: .45rem 0 .85rem; }
+.reading-guide .guide-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,210px),1fr)); gap: .75rem; }
+.reading-guide .guide-card { border: 1px solid #c5b393; border-radius: 8px; padding: .8rem 1rem; background: #f8efdf; color: #382d21; }
+.reading-guide .guide-card a { font-weight: 700; }
+.reading-guide .guide-card small { display: block; margin-top: .35rem; }
+.reading-guide details { border: 1px solid #c5b393; border-radius: 8px; margin: .8rem 0; padding: .65rem .9rem; }
+.reading-guide summary { cursor: pointer; font-weight: 700; }
+.reading-guide li { margin: .35rem 0; }
+.reading-guide .guide-note, .guide-note { border-left: 3px solid #a68b53; padding: .55rem .85rem; margin: .9rem 0; }
+.guide-links { margin: 1rem 0; padding: .65rem .85rem; border: 1px solid #c5b393; border-radius: 7px; line-height: 1.5; }
+.guide-links a { font-weight: 600; }
+.reading-guide table { border-collapse: collapse; width: 100%; }
+.reading-guide th, .reading-guide td { text-align: left; vertical-align: top; border-bottom: 1px solid #c5b393; padding: .45rem; }
+.guide-scroll { overflow-x: auto; }
