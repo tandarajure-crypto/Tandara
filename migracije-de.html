@@ -36,7 +36,7 @@
 href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
 integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
 crossorigin="anonymous"><style>
-.journey{max-width:54rem;margin:auto}
+.journey{margin:auto}
 .journey section+section{margin-top:2.6rem;border-top:1px solid #ac925d85;padding-top:1rem}
 .journey h2,.journey h3{text-align:left;line-height:1.28;text-wrap:balance}
 .journey h3{margin:1.7rem 0 .6rem}
@@ -61,15 +61,25 @@ crossorigin="anonymous"><style>
 .journey [id]{scroll-margin-top:5rem}
 .journey tr:target{background:#bc914320}
 @media(max-width:600px){.journey .landscapes{grid-template-columns:1fr}.journey table :is(th,td){padding:.43rem .24rem;font-size:.86rem;overflow-wrap:anywhere}.journey .towns table{table-layout:fixed;font-size:.91rem}.journey .towns th[rowspan]{width:32%}.journey .towns thead th{padding-inline:1px;font-size:.75rem}.journey section+section{margin-top:1.6rem}}
-.journey .bih-grid table :is(th,td){padding:.55rem .32rem;white-space:nowrap;overflow-wrap:normal}
-.journey .bih-grid table :is(td,th:not(:first-child)){text-align:center}
-@media(max-width:780px){
+.journey{max-width:none}
+.journey>section:not(#bih){max-width:54rem;margin-inline:auto}
+.journey #bih{width:100%;max-width:none;container-type:inline-size}
+.journey .bih-grid{width:100%;max-width:none}
+.journey .bih-grid table{display:table;width:100%;table-layout:fixed;overflow:visible}
+.journey .bih-grid table :is(th,td){padding:.78rem .36rem;vertical-align:middle;white-space:nowrap;overflow-wrap:normal}
+.journey .bih-grid thead th:first-child{width:23%}
+.journey .bih-grid table :is(th,td):first-child{padding-left:.8rem;white-space:normal}
+.journey .bih-grid table :is(td,th:not(:first-child)){text-align:center;border-left:1px solid #a48f6b88}
+.journey .bih-grid thead th+th{border-left-color:#ffffff75}
+.journey .bih-grid tbody td:nth-child(even){background:#9478490b}
+@container(max-width:850px){
 .journey .bih-grid table,.journey .bih-grid tbody{display:block;width:100%}
 .journey .bih-grid thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .journey .bih-grid tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:1rem}
-.journey .bih-grid tbody th{grid-column:1/-1;color:white;background:#324e4b;text-align:left;padding-left:.6rem}
-.journey .bih-grid tbody td::before{content:attr(data-year);display:block;font-weight:600;font-size:.92em;margin-bottom:.2em}
+.journey .bih-grid tbody th{grid-column:1/-1;color:white;background:#324e4b;text-align:left}
+.journey .bih-grid tbody td::before{content:attr(data-year);display:block;font-weight:600;font-size:.95em;margin-bottom:.3em}
 }
+@container(max-width:365px){.journey .bih-grid tbody tr{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head>
 
 <body translate="no" class="de notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="migracije-hr.html" data-page-en="migracije-en.html" data-page-de="migracije-de.html" data-page="migracije">
