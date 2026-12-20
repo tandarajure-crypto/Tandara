@@ -10,6 +10,14 @@ fetch("poruke-arhiva.json", {cache: "no-store"})
     const archive = document.getElementById("past-messages");
     const upcoming = document.getElementById("upcoming-messages");
     const holidays = [];
+    const sections = new Map();
+    for (const category of ["national", "birthday"]) {
+      const section = document.getElementById("category-" + category);
+      if (section) {
+        section.replaceChildren();
+        sections.set(category, section);
+      }
+    }
     current.replaceChildren();
     archive.replaceChildren();
     const years = new Map();
@@ -24,7 +32,7 @@ fetch("poruke-arhiva.json", {cache: "no-store"})
         continue;
       }
       if (entry.permanent || !entry.validUntil || Date.parse(entry.validUntil) > now) {
-        current.append(card(entry));
+        (sections.get(entry.category) || current).append(card(entry));
         continue;
       }
       const year = entry.publishedAt ? yearFormat.format(new Date(entry.publishedAt)) : t.unknown;
@@ -44,6 +52,9 @@ fetch("poruke-arhiva.json", {cache: "no-store"})
         if (element.hidden) element.style.display = "none";
         else element.style.removeProperty("display");
       }
+    }
+    for (const section of sections.values()) {
+      if (!section.childElementCount) section.append(el("p", t.empty));
     }
     if (!current.childElementCount) current.append(el("p", t.empty));
     if (!years.size) archive.append(el("p", t.empty));
