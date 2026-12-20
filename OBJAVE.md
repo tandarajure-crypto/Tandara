@@ -1,26 +1,12 @@
-# Skočna objava za obitelji Tandara
+# Čestitke i poruke
 
-Postavke su u `objava.json`. Hrvatska stranica bira `image.hr`, a engleska
-`image.en`. Slike su u `tandara-common/slike/common-foto/`:
+Slike za sve prijašnje, aktualne i buduće objave spremaj u mapu `poruke/` u repozitoriju `tandara-common`. Javni i privatni web koriste istu sliku. Prije povezivanja provjeri da je slika objavljena na GitHub Pages.
 
-- `roda.hr.jpg` za hrvatski.
-- `roda.en.jpg` za engleski.
+Za svaku poruku u repozitorijima `Tandara` i `PRIVAT` ažuriraj odgovarajuće zapise.
 
-`imageOnly: true` prikazuje cijeli plakat bez dodatnog naslova i okvira.
-Nacrtani križić u gornjem desnom kutu ima stvarni gumb za zatvaranje.
-Klik ili Escape zatvaraju prozor i omogućuju rad sa stranicom.
-Zatvaranje se pamti za `id` tijekom sesije iste kartice, na oba jezika.
-Za novu objavu promijeni `id`; on također osvježava predmemoriju slike.
+- U `poruke-arhiva.json` dodaj jedan zapis u `entries`. Datumi `publishedAt` i `validUntil` određuju kad će se čestitka prikazati u Knjizi poruka i prijeći u arhivu. Buduće čestitke kategorije `religious` prikazuju se među nadolazećim kršćanskim blagdanima.
+- U `objava.json` postavi skočnu poruku. Buduće poruke dodaj u `upcoming`. Svaka ima vlastiti `id`, `startsAt` i `endsAt`. Vrijeme završetka nije uključeno u prikaz. Koristi zagrebačko vrijeme s odgovarajućim pomakom.
+- Za `image.hr`, `image.en` i `image.de` koristi punu adresu slike. Primjer je `https://tandarajure-crypto.github.io/tandara-common/poruke/roda.hr.jpg`. Ako sve tri verzije koriste istu sliku, ponovi istu adresu u sva tri polja.
+- Upiši naslov i kratak opis slike u `title` i `imageAlt` na sva tri jezika. Ako je tekst već na slici, ostavi polja `message` prazna i postavi `imageOnly` na `true` za skočnu poruku.
 
-`enabled: false` isključuje prikaz pri sljedećem učitavanju. `startsAt: null`
-i `endsAt: null` znače prikaz odmah, bez krajnjeg roka. Za rok koristi ISO datum
-s vremenskom zonom, npr. `2026-12-27T00:00:00+01:00`. Kraj nije uključen:
-navedeni primjer uključuje cijeli 26. prosinca. Otvoren popup zatvara se
-na isteku, bez osvježavanja stranice (u uspavanoj kartici pri povratku).
-Budući početak primjenjuje se pri sljedećem učitavanju stranice.
-
-Za uobičajenu objavu sa zasebnim naslovom i tekstom postavi `imageOnly: false`,
-upiši `title` i `message` na oba jezika. `image` može i dalje biti jedna putanja,
-npr. `../tandara-common/slike/common-foto/roda.hr.jpg`, ili objekt s putanjama `hr` i `en`.
-Isti `objava.json` i iste putanje koriste javna (Tandara) i privatna (PRIVAT) stranica.
-Prvo objavi zajednički kod u tandara-common, zatim konfiguraciju u Tandara.
+Gumb za zatvaranje i tipka Escape zatvaraju skočnu poruku. Zatvaranje se pamti za njezin `id` tijekom sesije kartice.
