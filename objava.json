@@ -30,5 +30,41 @@
     "de": ""
   },
   "imageOnly": true,
-  "allowMissingImage": false
+  "allowMissingImage": false,
+  "upcoming": [
+    {
+      "enabled": true,
+      "id": "bozic-ricice-20261225",
+      "startsAt": "2026-12-25T00:00:00+01:00",
+      "endsAt": "2027-01-01T00:00:00+01:00",
+      "title": {
+        "hr": "Sritan i blagoslovljen Božić!",
+        "en": "A joyful and blessed Christmas!",
+        "de": "Frohe und gesegnete Weihnachten!"
+      },
+      "message": {
+        "hr": "",
+        "en": "",
+        "de": ""
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/slike/common-foto/bozic-ricice-2026.webp",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/slike/common-foto/bozic-ricice-2026.webp",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/slike/common-foto/bozic-ricice-2026.webp"
+      },
+      "imageAlt": {
+        "hr": "Sritan i blagoslovljen Božić! Zvono zvoni iz Ričica, jezerom se širi glas. Rodilo se malo Dite, donilo je mir za nas. Jaslice iznad Zelenog jezera u Ričicama.",
+        "en": "A joyful and blessed Christmas! The bell of Ričice rings clear, across the lake its echoes fall. The little Child is born tonight and brings His peace to us all. The Nativity overlooking Green Lake in Ričice.",
+        "de": "Frohe und gesegnete Weihnachten! Die Glocke von Ričice klingt, ihr Ruf zieht über den See. Das Christkind ist geboren und bringt uns allen Frieden. Weihnachtskrippe über dem Grünen See in Ričice."
+      },
+      "link": "",
+      "linkLabel": {
+        "hr": "",
+        "en": "",
+        "de": ""
+      },
+      "imageOnly": true,
+      "allowMissingImage": false
+    }
+  ]
 }
