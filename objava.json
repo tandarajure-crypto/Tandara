@@ -1,12 +1,12 @@
 {
   "enabled": true,
-  "id": "materice-20261213-v3",
-  "startsAt": "2026-12-13T00:00:00+01:00",
+  "id": "ocici-20261220-jpg",
+  "startsAt": "2026-12-20T00:00:00+01:00",
   "endsAt": "2026-12-21T00:00:00+01:00",
   "title": {
-    "hr": "Sretne i blagoslovljene Materice!",
-    "en": "Happy and blessed Materice!",
-    "de": "Gesegnete und frohe Materice!"
+    "hr": "Sritni i blagoslovljeni Očići!",
+    "en": "Happy and blessed Očići – fathers' celebration!",
+    "de": "Frohe und gesegnete Očići – Fest der Väter!"
   },
   "message": {
     "hr": "",
@@ -14,14 +14,14 @@
     "de": ""
   },
   "image": {
-    "hr": "https://tandarajure-crypto.github.io/tandara-common/pregled/materice.webp",
-    "en": "https://tandarajure-crypto.github.io/tandara-common/pregled/materice.webp",
-    "de": "https://tandarajure-crypto.github.io/tandara-common/pregled/materice.webp"
+    "hr": "https://tandarajure-crypto.github.io/tandara-common/slike/common-foto/ocici.jpg",
+    "en": "https://tandarajure-crypto.github.io/tandara-common/slike/common-foto/ocici.jpg",
+    "de": "https://tandarajure-crypto.github.io/tandara-common/slike/common-foto/ocici.jpg"
   },
   "imageAlt": {
-    "hr": "Ilustracija običaja Materica: baka daruje unuku jabuku i orahe.",
-    "en": "Illustration of the Materice custom: a grandmother gives her grandson an apple and walnuts.",
-    "de": "Illustration des Materice-Brauchs: Eine Großmutter schenkt ihrem Enkel einen Apfel und Walnüsse."
+    "hr": "Sritni i blagoslovljeni Očići!",
+    "en": "Happy and blessed Očići – fathers' celebration!",
+    "de": "Frohe und gesegnete Očići – Fest der Väter!"
   },
   "link": "",
   "linkLabel": {
