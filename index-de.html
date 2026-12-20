@@ -99,6 +99,17 @@
     overflow-wrap: anywhere;
   }
   .tandara-arms-link > a { display: block; min-width: 0; }
+  @media (max-width: 900px) and (hover: none) and (pointer: coarse) {
+    .tandara-arms-link {
+      grid-template-columns: minmax(0, 1fr) min(48%, var(--shell-author-photo-size, 150px)) minmax(0, 1fr);
+      margin-top: .75rem;
+    }
+  }
+  @media (min-width: 901px) and (max-width: 1100px) and (hover: none) and (pointer: coarse) {
+    .tandara-arms-link {
+      grid-template-columns: minmax(0, 1fr) clamp(110px, var(--crest-width, 170px), 48%) minmax(0, 1fr);
+    }
+  }
   .tandara-principles {
     box-sizing: border-box;
     width: 100%;
@@ -185,6 +196,36 @@
 </main>
 
 
+<script>
+  (() => {
+    const mobileColumns = matchMedia('(min-width: 901px) and (max-width: 1100px) and (hover: none) and (pointer: coarse)');
+    const crest = document.querySelector('.tandara-arms-link');
+    let observer;
+    function align() {
+      const left = document.querySelector('.site-shell');
+      const counter = left && left.querySelector('.site-shell__flagbox');
+      const intro = document.querySelector('.tandara-principles');
+      if (!mobileColumns.matches || !counter || !intro) return;
+      const leftHeight = counter.getBoundingClientRect().bottom - left.getBoundingClientRect().top + left.scrollTop;
+      const rightHeight = intro.getBoundingClientRect().bottom - crest.parentElement.getBoundingClientRect().top;
+      const width = (leftHeight - rightHeight + crest.getBoundingClientRect().height) * 512 / 640;
+      crest.style.setProperty('--crest-width', Math.round(width) + 'px');
+    }
+    function setup() {
+      if (observer) observer.disconnect();
+      crest.style.removeProperty('--crest-width');
+      if (!mobileColumns.matches) return;
+      align();
+      if (!window.ResizeObserver) return;
+      observer = new ResizeObserver(align);
+      document.querySelectorAll('.site-shell > *, .home-tree, .tandara-principles').forEach(el => observer.observe(el));
+    }
+    window.addEventListener('tandara:site-shell-ready', setup);
+    if (mobileColumns.addEventListener) mobileColumns.addEventListener('change', setup);
+    else mobileColumns.addListener(setup);
+    setup();
+  })();
+</script>
 </body>
 
 </html>
