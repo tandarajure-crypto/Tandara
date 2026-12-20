@@ -8,6 +8,8 @@ fetch("poruke-arhiva.json", {cache: "no-store"})
     const now = Date.now();
     const current = document.getElementById("current-messages");
     const archive = document.getElementById("past-messages");
+    const upcoming = document.getElementById("upcoming-messages");
+    const holidays = [];
     current.replaceChildren();
     archive.replaceChildren();
     const years = new Map();
@@ -17,7 +19,10 @@ fetch("poruke-arhiva.json", {cache: "no-store"})
       (b.publishedAt || "").localeCompare(a.publishedAt || "")
     );
     for (const entry of entries) {
-      if (entry.publishedAt && Date.parse(entry.publishedAt) > now) continue;
+      if (entry.publishedAt && Date.parse(entry.publishedAt) > now) {
+        if (entry.category === "religious") holidays.push(entry);
+        continue;
+      }
       if (entry.permanent || !entry.validUntil || Date.parse(entry.validUntil) > now) {
         current.append(card(entry));
         continue;
@@ -28,6 +33,17 @@ fetch("poruke-arhiva.json", {cache: "no-store"})
       const category = entry.category || "announcement";
       if (!categories.has(category)) categories.set(category, []);
       categories.get(category).push(entry);
+    }
+    if (upcoming) {
+      upcoming.replaceChildren();
+      holidays.sort((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt));
+      for (const holiday of holidays) upcoming.append(card(holiday));
+      for (const id of ["section-upcoming", "upcoming-link"]) {
+        const element = document.getElementById(id);
+        element.hidden = !holidays.length;
+        if (element.hidden) element.style.display = "none";
+        else element.style.removeProperty("display");
+      }
     }
     if (!current.childElementCount) current.append(el("p", t.empty));
     if (!years.size) archive.append(el("p", t.empty));

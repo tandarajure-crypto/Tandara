@@ -77,7 +77,7 @@
     src="../tandara-common/js/site-shell.js?v=20261126-de-diagram-1"
   ></script>
 <style>.message-index{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}.message-index a{border:1px solid #c9b79b;border-radius:6px;padding:.4rem .7rem}.message-section{margin:2rem 0;scroll-margin-top:1rem}.message-entry{border:1px solid #c9b79b;border-radius:8px;padding:1rem;margin:1rem 0}.message-entry img{display:block;width:100%;max-width:760px;height:auto;margin:1rem auto}.message-entry h3{margin-top:0}.message-entry time{font-size:.9em}.message-section details{padding:.75rem;border-bottom:1px solid #c9b79b}.message-section summary{cursor:pointer;font-weight:bold}</style>
-<script defer src="js/poruke-arhiva.js?v=4"></script>
+<script defer src="js/poruke-arhiva.js?v=5"></script>
 </head>
 
 
@@ -85,7 +85,8 @@
 
   <main class="content-page" data-site-content>
 
-    <article class="content-card" data-message-archive><h1>Poruke, čestitke i obavijesti</h1><p>Ilustrirana kronika roda Tandara: aktualne i ranije objavljene poruke, čestitke i obavijesti.</p><nav class="message-index" aria-label="Poruke, čestitke i obavijesti"><a href="#section-current">Aktualne poruke i obavijesti</a><a href="#section-past">Arhiva objava po godinama</a></nav><section class="message-section" id="section-current"><h2>Aktualne poruke i obavijesti</h2><div id="current-messages" data-message-list><p>Trenutačno nema objava u ovoj cjelini.</p></div></section>
+    <article class="content-card" data-message-archive><h1>Poruke, čestitke i obavijesti</h1><p>Ilustrirana kronika roda Tandara: aktualne i ranije objavljene poruke, čestitke i obavijesti.</p><nav class="message-index" aria-label="Poruke, čestitke i obavijesti"><a href="#section-current">Aktualne poruke i obavijesti</a><a id="upcoming-link" href="#section-upcoming" hidden>Nadolazeći kršćanski blagdani</a><a href="#section-past">Arhiva objava po godinama</a></nav><section class="message-section" id="section-current"><h2>Aktualne poruke i obavijesti</h2><div id="current-messages" data-message-list><p>Trenutačno nema objava u ovoj cjelini.</p></div></section>
+<section class="message-section" id="section-upcoming" hidden><h2>Nadolazeći kršćanski blagdani</h2><div id="upcoming-messages" data-message-list></div></section>
 <section class="message-section" id="section-past"><h2>Arhiva objava po godinama</h2><div id="past-messages" data-message-list><p>Trenutačno nema objava u ovoj cjelini.</p></div></section><section class="message-section"><h2>Želite nam poslati poruku?</h2><p><a href="kontakti.html">Kontakt i suradnja</a></p><p>Osobne čestitke objavljuju se javno samo uz dopuštenje. Ostale se čuvaju u zaštićenom obiteljskom arhivu. <a href="privatnost.html">Politika privatnosti</a>.</p></section><script type="application/json" id="message-labels">{"empty":"Trenutačno nema objava u ovoj cjelini.","permanent":"Trajno aktualna poruka","unknown":"Godina nije utvrđena","error":"Objave trenutačno nije moguće učitati.","categories":{"religious":"Kršćanski blagdani","national":"Državni blagdani i spomendani Republike Hrvatske","birthday":"Rođendanske čestitke","family":"Obiteljske čestitke i obljetnice","memory":"Poruke sjećanja","announcement":"Obavijesti"}}</script></article>
 
   </main>
