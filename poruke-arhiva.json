@@ -132,12 +132,12 @@
       "validUntil": "2027-01-01T00:00:00+01:00",
       "permanent": false,
       "title": {
-        "hr": "Sritan i blagoslovljen Božić!",
+        "hr": "Sretan i blagoslovljen Božić!",
         "en": "A joyful and blessed Christmas!",
         "de": "Frohe und gesegnete Weihnachten!"
       },
       "message": {
-        "hr": "Zvono zvoni iz Ričica,\njezerom se širi glas.\nRodilo se malo Dite,\ndonilo je mir za nas.",
+        "hr": "Iz Ričica zvono zvoni,\njezerom se širi glas.\nRodilo se malo dijete\ni donijelo mir za nas.",
         "en": "The bell of Ričice rings clear,\nacross the lake its echoes fall.\nThe little Child is born tonight\nand brings His peace to us all.",
         "de": "Die Glocke von Ričice klingt,\nihr Ruf zieht über den See.\nDas Christkind ist geboren\nund bringt uns allen Frieden."
       },
