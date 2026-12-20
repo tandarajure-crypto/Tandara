@@ -25,532 +25,61 @@
 
 <link rel="stylesheet" href="../tandara-common/css/site-shell.css?v=20261215-mobile">
 <link rel="stylesheet" href="../tandara-common/css/subpages-content.css?v=20261023-3">
-<link rel="stylesheet" href="../tandara-common/css/migration-map.css?v=20260917-1">
 
-<link rel="stylesheet"
-href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-crossorigin="anonymous">
+
+
 
 <script defer src="../tandara-common/js/site-shell.js?v=20261126-de-diagram-1"></script>
-<link rel="stylesheet" href="css/migration-nav.css?v=1">
-<script defer src="js/migration-nav.js?v=1"></script>
+
+
+<style>
+.journey{max-width:48rem;margin:auto}
+.journey details{padding:0;margin:0;border:0;border-bottom:1px solid #94846870;background:transparent}
+.journey details>summary{display:list-item;list-style-position:inside;padding:.8rem .35rem;cursor:pointer;font-size:1.08rem;line-height:1.45;font-weight:650;text-align:left}
+.journey summary::marker{color:#986d3a}
+.journey summary:hover,.journey details[open]>summary{background:#bd94501a}
+.journey details>div{padding:.35rem .5rem .85rem}
+.journey details details{border:0}
+.journey details details summary{font-size:.96rem;text-decoration:underline;text-underline-offset:.2em}
+.journey p{line-height:1.55;text-align:left;margin:.7rem 0}
+.journey .scroll{overflow-x:auto;padding:0}
+.journey table{width:100%;margin:.5rem 0;border-collapse:collapse;font-size:.95rem;min-width:0}
+.journey table :is(th,td){text-align:left;padding:.48rem .55rem;border:0;border-bottom:1px solid #92836c45;vertical-align:top;line-height:1.4;white-space:normal}
+.journey th[scope=row]{background:transparent;color:inherit;font-weight:600}
+.journey figure img{width:100%;height:auto}
+.journey [id]{scroll-margin-top:6rem}
+.journey tr:target,.journey p:target{background:#bc914320}
+@media(max-width:540px){.journey details>div{padding-inline:0}.journey table :is(th,td){padding:.4rem .23rem;font-size:.85rem;overflow-wrap:anywhere}.journey details>summary{font-size:1rem}}
+</style>
 </head>
 
 <body translate="no" class="de notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="migracije-hr.html" data-page-en="migracije-en.html" data-page-de="migracije-de.html" data-page="migracije">
 <main class="content-page" data-site-content>
-<article class="content-card" data-root="#sadrzaj" data-home="Inhalt der Migrationen" data-local="Inhalt der Migrationen">
-
-<h1>Migration und Verbreitung der Familie Tandara</h1>
-
-<nav class="mig-index" id="sadrzaj" aria-label="Inhalt der Migrationen"><a href="#uvod">Einleitung</a><details><summary>1. Wanderungsgeschichte der Familie Tandara</summary><div><a href="#povijest">1. Wanderungsgeschichte der Familie Tandara</a><a href="#ricice">1.1. Ričice – Ursprung der Familie</a><a href="#imotska-krajina">1.2. Ausbreitung innerhalb der Region Imotski</a><a href="#zavelim">1.3. Ausbreitung in Richtung Zavelim, Tomislavgrad und Livno</a><a href="#duvno-livno">1.4. Ein möglicher Weg von Ričice über Kongora (Duvno) nach Lipa (Livno)</a><a href="#hrvatska">1.5. Weitere Regionen Kroatiens</a><a href="#europske-drzave">1.6. Auswanderung nach Europa</a><a href="#iseljavanje">1.7. Überseemigration</a></div></details><details><summary>2. Verbreitung in Kroatien</summary><div><a href="#hr">2. Verbreitung in Kroatien</a><details><summary>2.1. Region Imotski</summary><div><a href="#podrucje-imotska-krajina">Region Imotski</a><a href="#hr-ricice">Ričice</a><a href="#hr-imotski">Imotski</a></div></details><details><summary>2.2. Raum Zagreb</summary><div><a href="#podrucje-zagreb">Raum Zagreb</a><a href="#hr-zagreb-grad">Zagreb</a><a href="#hr-sesvete">Sesvete</a><a href="#hr-dugo-selo">Dugo Selo</a><a href="#hr-kozinscak">Kozinščak kod Dugog Sela</a></div></details><details><summary>2.3. Split und die Inseln</summary><div><a href="#podrucje-split">Split und die Inseln</a><a href="#hr-split-grad">Split</a><a href="#hr-stobrec">Stobreč</a><a href="#hr-kamen">Kamen kod Splita</a><a href="#hr-podstrana">Podstrana</a><a href="#hr-kastel-stari">Kaštel Stari</a></div></details><details><summary>2.4. Raum Bjelovar</summary><div><a href="#podrucje-bjelovar">Raum Bjelovar</a><a href="#hr-bjelovar-grad">Bjelovar</a><a href="#hr-predavac">Predavac</a><a href="#hr-klokocevac">Klokočevac</a><a href="#hr-prgomelj">Prgomelj kod Bjelovara</a><a href="#hr-martinec">Martinec kod Čazme</a></div></details><details><summary>2.5. Raum Đakovo</summary><div><a href="#podrucje-djakovo">Raum Đakovo</a><a href="#hr-djakovo-grad">Đakovo</a><a href="#hr-strizivojna">Strizivojna</a><a href="#hr-vrpolje">Vrpolje</a></div></details><details><summary>2.6. Raum Požega</summary><div><a href="#podrucje-pozega">Raum Požega</a><a href="#hr-kutjevo">Kutjevo</a><a href="#hr-bektez">Bektež kod Kutjeva</a></div></details><details><summary>2.7. Slawonien und Syrmien</summary><div><a href="#podrucje-slavonija">Slawonien und Syrmien</a><a href="#hr-slavonski-brod">Slavonski Brod</a><a href="#hr-slatina">Slatina</a><a href="#hr-vinkovci">Vinkovci</a><a href="#hr-vukovar">Vukovar</a><a href="#hr-nustar">Nuštar</a></div></details><details><summary>2.8. Podravina und Nordkroatien</summary><div><a href="#podrucje-podravina">Podravina und Nordkroatien</a><a href="#hr-drnje">Drnje</a><a href="#hr-krizevci">Križevci</a><a href="#hr-ivanec">Ivanec</a></div></details><details><summary>2.9. Banovina</summary><div><a href="#podrucje-banovina">Banovina</a><a href="#hr-sisak">Sisak</a></div></details><details><summary>2.10. Kvarner und Küstenland</summary><div><a href="#podrucje-primorje">Kvarner und Küstenland</a><a href="#hr-rijeka">Rijeka</a><a href="#hr-punat">Punat</a><a href="#hr-stinica">Stinica kod Senja</a></div></details><details><summary>2.11. Raum Zadar</summary><div><a href="#podrucje-zadar">Raum Zadar</a><a href="#hr-gornji-karin">Gornji Karin kod Obrovca</a></div></details></div></details><details><summary>3. Bosnien und Herzegowina</summary><div><a href="#bih">3. Bosnien und Herzegowina</a><a href="#ort-3-1">3.1. Zavelim</a><a href="#ort-3-2">3.2. Posušje</a><a href="#ort-3-3">3.3. Tomislavgrad</a><a href="#ort-3-4">3.4. Livno</a><a href="#ort-3-5">3.5. Sarajevo</a></div></details><details><summary>4. Weitere EU-Staaten</summary><div><a href="#eu">4. Weitere EU-Staaten</a><a href="#ort-4-1">4.1. Deutschland</a><a href="#ort-4-2">4.2. Österreich</a><a href="#ort-4-3">4.3. Slowenien</a><a href="#ort-4-4">4.4. Polen</a><a href="#ort-4-5">4.5. Ungarn</a></div></details><details><summary>5. Europa außerhalb der EU</summary><div><a href="#izvan-eu">5. Europa außerhalb der EU</a><a href="#ort-5-1">5.1. Schweiz</a><a href="#ort-5-2">5.2. Vereinigtes Königreich</a><a href="#ort-5-3">5.3. Serbien</a></div></details><details><summary>6. Andere Kontinente</summary><div><a href="#prekomorske-migracije">6. Andere Kontinente</a><a href="#tandare-kanada">6.1. Kanada</a><a href="#tandare-usa">6.2. USA</a><a href="#tandare-australija">6.3. Australien</a></div></details><details><summary>7. Entwicklung der Personenzahlen</summary><div><a href="#rasprostranjenost-kroz-vrijeme">7. Entwicklung der Personenzahlen</a><a href="#jahr-1725">1725</a><a href="#jahr-1806">1806 / 1819</a><a href="#jahr-1948">1948</a><a href="#jahr-2008">2008</a><a href="#jahr-2021">2021</a><a href="#jahr-2026">2026</a></div></details><details><summary>8. Verbreitungskarten</summary><div><a href="#karte">8. Verbreitungskarten</a><a href="#osm1-hr-title">8.1. Ričice – Zavelim</a><a href="#osm2-hr-title">8.2. Verbreitung in Kroatien</a><a href="#map-3">8.3. Bosnien und Herzegowina</a><a href="#map-4">8.4. Weitere EU-Staaten</a><a href="#map-5">8.5. Europa außerhalb der EU</a><a href="#map-6">8.6. Andere Kontinente</a><a href="#osm3-hr-title">8.7. Welt</a></div></details><a href="#provjera-migracija">9. Quellen und Zuverlässigkeit</a><a href="#zakljucak">10. Fazit</a></nav><section>
-<h2 id="uvod" data-mig="Einleitung">Einleitung</h2>
-<p>
-Dieses Kapitel verfolgt die Wanderungsbewegungen einzelner Zweige der Familie Tandara, nachdem sie sich im Stammgebiet herausgebildet hatten. Statt die Entstehungsgeschichte des Familiennamens zu wiederholen, stehen die Richtungen der Umsiedlung, die Zeiträume, in denen sie nachvollzogen werden können, und die Orte im Mittelpunkt, an denen neue familiäre Zentren entstanden.
-</p>
-
-<p>
-Ričice bilden den Ausgangspunkt dieser Darstellung. Jeder spätere Wohnort wird als Teil eines Migrationswegs betrachtet, der mit einem konkreten Familienzweig und den verfügbaren Quellen in Verbindung gebracht werden muss.
-</p>
-</section>
-
-<section><h2 id="povijest" data-mig="Wanderungsgeschichte der Familie Tandara">1. Wanderungsgeschichte der Familie Tandara</h2></section><section>
-<h3 id="ricice" data-mig="Ričice – Ursprung der Familie" data-parent="povijest">1.1. Ričice – Ursprung der Familie</h3>
-<p>
-Das älteste verlässlich bekannte Zentrum der Familie sind die Ričice in der Region Imotski. Hier lässt sich in der ersten Hälfte des 18. Jahrhunderts die Entwicklung der Familie verfolgen, aus der spätere Zweige hervorgingen.
-</p>
-
-<p>
-Ričice waren über Jahrhunderte mehr als ein Wohnort. Sie bilden den Ausgangspunkt, von dem aus einzelne Familienmitglieder allmählich in die umliegenden Gebiete zogen und zugleich das Bewusstsein ihrer gemeinsamen Herkunft bewahrten.
-</p>
-</section>
-
-<section class="migracije-ricice-media" aria-labelledby="ricice-prikazi-title">
-<h2 id="ricice-prikazi-title">Ričice zu verschiedenen Jahreszeiten und aus unterschiedlichen Perspektiven</h2>
-
-<div class="migracije-ricice-gallery">
-
-<figure class="migracije-ricice-item">
-<img src="../tandara-common/slike/ricice/ricice1.jpg" srcset="../tandara-common/pregled/dece4b6621f7516e8791.webp 1x" alt="Ričice und der Grüne See aus der Luft – Vice Tandara" loading="lazy" decoding="async">
-<figcaption>Ričice und der Grüne See aus der Luft – Vice Tandara</figcaption>
-</figure>
-
-<figure class="migracije-ricice-item">
-<img src="../tandara-common/slike/ricice/ricice5.jpg" srcset="../tandara-common/pregled/aea69b8f13d6a2ec6302.webp 1x" alt="Der Grüne See im Winter, Blick von einer Anhöhe" loading="lazy" decoding="async">
-<figcaption>Der Grüne See im Winter – Blick von einer Anhöhe</figcaption>
-</figure>
-
-<figure class="migracije-ricice-item">
-<img src="../tandara-common/slike/ricice/ricice6.jpg" alt="Ričice und der Grüne See in einer grünen Sommerlandschaft" loading="lazy" decoding="async">
-<figcaption>Ričice und der Grüne See in einer grünen Sommerlandschaft</figcaption>
-</figure>
-
-</div>
-</section>
-
-<section>
-<h3 id="imotska-krajina" data-mig="Ausbreitung innerhalb der Region Imotski" data-parent="povijest">1.2. Ausbreitung innerhalb der Region Imotski</h3>
-
-<p>
-Im 18. und 19. Jahrhundert wuchs die Familie allmählich. Mit der Entstehung neuer Haushalte zog ein Teil der Familie in nahegelegene Orte, um Ackerland, die Möglichkeit zur Gründung eines eigenen Haushalts oder bessere wirtschaftliche Bedingungen zu finden.
-</p>
-<h4>Netrub 1835 und die Entstehung des Weilers Tandare</h4><p>Auf der Katasterkarte von 1835 steht der Name Tandara. Damals lagen die Häuser noch verstreut in Netrub. Der heutige Weiler Tandare entstand allmählich. Drei Beispiele verbinden die eingetragenen Besitzer mit späteren Familienbeinamen.</p><div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;text-align:left"><thead><tr><th scope="col" style="padding:.45em">Hausnummer</th><th scope="col" style="padding:.45em">Eingetragener Besitzer</th><th scope="col" style="padding:.45em">Unter den Nachkommen</th></tr></thead><tbody><tr><td style="padding:.45em;border-top:1px solid currentColor">68</td><td style="padding:.45em;border-top:1px solid currentColor">Martin Filipov</td><td style="padding:.45em;border-top:1px solid currentColor">Rumići</td></tr><tr><td style="padding:.45em;border-top:1px solid currentColor">69</td><td style="padding:.45em;border-top:1px solid currentColor">Martin Petrov</td><td style="padding:.45em;border-top:1px solid currentColor">Tromići, Lovrići</td></tr><tr><td style="padding:.45em;border-top:1px solid currentColor">70</td><td style="padding:.45em;border-top:1px solid currentColor">Ivan Matin</td><td style="padding:.45em;border-top:1px solid currentColor">Cesarovići / Sesarovići</td></tr></tbody></table></div><p>Ein Besitzvermerk allein belegt keinen Wohnsitz. Die Karte zeigt das Haus von Ivan Matin vermutlich bereits am heutigen Standort der Cesarovići.</p><figure style="margin:1em auto;max-width:45rem"><a href="netrub-1835.webp" style="display:block;overflow:hidden;aspect-ratio:1.13"><img src="netrub-1835.webp" width="1536" height="2048" loading="lazy" style="display:block;width:100%;height:auto;max-height:none;transform:translateY(-10%)" alt="Netrub 1835 und die Entstehung des Weilers Tandare"></a><figcaption>Lage der Weiler in Netrub im Jahr 1835</figcaption></figure><p>Das Kataster von 1835 nennt in Ričice vier Häuser der Familie Tandara mit den Nummern 68–71. Ante Antin und Martin Petrov könnten nach dem Umzug nach Zavelim Besitz in Ričice behalten haben. Die Zuordnung der Nr. 71 zu Ante ist noch zu prüfen.</p><figure style="margin:1em auto;max-width:45rem"><a href="ricice-katastar-1835.webp" style="display:block;overflow:hidden;aspect-ratio:1.42"><img loading="lazy" src="ricice-katastar-1835.webp" alt="Katasterkarte von Ričice, 1835" style="display:block;width:100%;height:auto;max-height:none;transform:translateY(-32%)"></a><figcaption>Katasterkarte von Ričice, 1835</figcaption></figure>
-
-<p>
-Solche Wanderungsbewegungen waren für nahezu alle Familien der Region Imotski üblich und stellten eine natürliche Folge der Bevölkerungsentwicklung dar.
-</p>
-</section>
-
-<section>
-<h3 id="zavelim" data-mig="Ausbreitung in Richtung Zavelim, Tomislavgrad und Livno" data-parent="povijest">1.3. Ausbreitung in Richtung Zavelim, Tomislavgrad und Livno</h3>
-
-<p>
-Die erste verlässliche Ausbreitung des Familiennamens Tandara über Ričice hinaus ist mit dem Gebiet von Zavelim verbunden, einer weitläufigen Gegend mit etwa zehn Dörfern. Dazu gehört auch das Dorf Tandara, benannt nach den ersten Zuwanderern aus Ričice – Mitgliedern der Familie Tandara.
-</p><h3 id="duvno-livno" data-mig="Ein möglicher Weg von Ričice über Kongora (Duvno) nach Lipa (Livno)" data-parent="povijest">1.4. Ein möglicher Weg von Ričice über Kongora (Duvno) nach Lipa (Livno)</h3><p>1741 zählte Nikola Tandarićs Haushalt in Kongora sieben Personen, der von Grgo drei. 1768 fehlt der Name in Duvno, während in Lipa der achtköpfige Haushalt von Filip Tandarić erscheint. Filip Tandarić aus Lipa könnte ein Sohn Ivans aus Ričice gewesen sein. Da ein schriftlicher Beleg fehlt, wird die Linie aus Livno gesondert dargestellt.</p><p>Der Überlieferung nach heiratete ein Viehhändler eine Frau aus der Gegend von Livno und blieb dort. Seine Identität und der Weg über Kongora sind nicht belegt. Der seltene Name, die Nähe der Orte und wiederkehrende Vornamen sind Anhaltspunkte. Die Erhebungen von 1741–1743 und 1768 erfassten die Katholiken der östlichen Herzegowina im ehemaligen Bistum Trebinje, später Mrkan, nicht.</p><p><a href="filipovagrana-de.html#ricice-duvno-livno">Quellen und Hypothesen zu Filips Zweig</a></p>
-
-<p>Das Seelenregister der Pfarrei Ričice von 1806 verzeichnet 22 Personen in drei Haushalten der Familie Tandarić. Aus der Reihenfolge der benachbarten Familien lässt sich schließen, dass sie wahrscheinlich noch in Netrub lebten.</p><div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;text-align:left"><thead><tr><th scope="col" style="padding:.45em">Nr. im Register</th><th scope="col" style="padding:.45em">Haushaltsvorstand</th><th scope="col" style="padding:.45em">Personen</th></tr></thead><tbody><tr><td style="padding:.45em;border-top:1px solid currentColor">64</td><td style="padding:.45em;border-top:1px solid currentColor">Petar Tandarić</td><td style="padding:.45em;border-top:1px solid currentColor">9</td></tr><tr><td style="padding:.45em;border-top:1px solid currentColor">65</td><td style="padding:.45em;border-top:1px solid currentColor">Ante Tandarić</td><td style="padding:.45em;border-top:1px solid currentColor">7</td></tr><tr><td style="padding:.45em;border-top:1px solid currentColor">66</td><td style="padding:.45em;border-top:1px solid currentColor">Mate Tandarić</td><td style="padding:.45em;border-top:1px solid currentColor">6</td></tr></tbody></table></div><p>Martin Petrov und seine Frau Ruža lebten im Haushalt von Martins Vater Petar unter Nr. 64. Die Brüder Ante und Filip, Söhne von Ante, teilten mit ihren Familien den Haushalt Nr. 65.</p><p><strong>Zwischen den Erhebungen von 1806 und 1819 zogen die Familien von Ante Antin und Martin Petrov aus Ričice nach Zavelim.</strong> Das genaue Jahr ist unbekannt. In Ričice sind 1819 die Haushalte von Filip Antin und Ivan Matin verzeichnet.</p><p>1806 lebten in Ričice 785 Personen in 119 Familien. Auf die Familie Tandara entfielen rund 2,8 % der Bevölkerung.</p><p>Der Vermerk „Alle in der Türkei“ bei Ante und Martin bezieht sich auf das damals osmanische Zavelim. Die Nummern bezeichnen die Haushalte im Seelenregister von 1819.</p><ul><li>87 · Ričice · Filip Antin / Matija Parlov (7)</li><li>88 · Ričice · Ivan Matin / Pava Sičenica (3)</li><li>120 · Zavelim · Ante Antin / Matija Jukić (8)</li><li>121 · Zavelim · Martin Petrov / Ruža Lekić (9)</li></ul><p>Die Haushaltszahlen ergeben 10 Personen in Ričice und 17 in Zavelim. Die nachgetragenen Geburten von 1821 und 1823 sind darin nicht enthalten.</p><p>Die Lovrinovići, Križanovići und Tucići stammen von Ante Antin ab. Die Tromići und Lovrići stammen von Martin Petrov ab.</p>
-
-<p>
-Der Zavelim-Zweig spielte eine wichtige Rolle bei der Bewahrung des Familiennamens, der Familienidentität und der dauerhaften Verbindung zu den Wurzeln in Ričice. Mit der Umsiedlung dieser Familien entstand ein neues Zentrum der Familie, aus dem sich später weitere Familienlinien entwickelten.
-</p>
-
-<p>
-Die zweite Ausbreitung der Familie Tandara führte wahrscheinlich in Richtung Tomislavgrad. Von dort zogen einzelne Familien nach Livno, wo ihre Nachkommen bis heute leben. Die Tandara aus Livno werden in einem eigenen Kapitel mit dem Titel 
-<strong>Tandara aus Livno</strong>.
-</p>
-<figure class="migracije-ricice-item" style="max-width:760px;margin:1.4rem auto 2rem;text-align:center"><a href="https://tandarajure-crypto.github.io/tandara-common/slike/common-foto/zavelim.jpg" target="_blank" rel="noopener"><img src="https://tandarajure-crypto.github.io/tandara-common/slike/common-foto/zavelim.jpg" srcset="https://tandarajure-crypto.github.io/tandara-common/pregled/f7a3397aad74e66d442b.webp 1x" alt="Zavelim – das erste Migrationsziel der Familie Tandara aus Ričice" style="display:block;width:100%;height:auto;border-radius:4px" loading="lazy" decoding="async"></a><figcaption>Zavelim – das erste Migrationsziel der Familie Tandara aus Ričice</figcaption></figure>
-</section>
-
-<section><h3 id="hrvatska" data-mig="Weitere Regionen Kroatiens" data-parent="povijest">1.5. Weitere Regionen Kroatiens</h3><p>1948 erfasste die Übersicht 21 Familien an neun Orten in Kroatien.</p><a href="#hr">Verbreitung in Kroatien</a></section><section>
-<h3 id="europske-drzave" data-mig="Auswanderung nach Europa" data-parent="povijest">1.6. Auswanderung nach Europa</h3>
-
-<p>
-Die zweite Hälfte des 20. Jahrhunderts brachte eine neue Migrationswelle. Die wirtschaftlichen Bedingungen veranlassten zahlreiche Familien, vorübergehend oder dauerhaft zur Arbeit nach Westeuropa zu ziehen.
-</p>
-
-<p>Die meisten Auswanderer ließen sich in folgenden Ländern nieder:</p>
-
-<ul>
-<li>Deutschland</li>
-<li>Österreich</li>
-<li>der Schweiz</li>
-<li>dem Vereinigten Königreich</li>
-</ul>
-
-<p>
-Obwohl sie sich dort neue Wohnorte aufbauten, bewahrten die meisten eine enge Verbindung zu ihrer Heimatregion, besuchten regelmäßig Ričice und hielten die familiären Beziehungen aufrecht.
-</p>
-</section>
-
-<section><h3 id="iseljavanje" data-mig="Überseemigration" data-parent="povijest">1.7. Überseemigration</h3><p>Das Archiv unterscheidet Familienbelege in Kanada und den USA von der unbestätigten Spur in Australien.</p><a href="#prekomorske-migracije">Andere Kontinente</a></section><section><h2 id="hr" data-mig="Verbreitung in Kroatien">2. Verbreitung in Kroatien</h2><h3 id="podrucje-imotska-krajina" data-mig="Region Imotski" data-parent="hr">2.1. Region Imotski</h3><h4 id="hr-ricice" data-mig="Ričice" data-parent="podrucje-imotska-krajina">Ričice</h4><p>1948. — Familien 12, Mitglieder 69 · 2008. — Familien 8, Mitglieder 35</p><h4 id="hr-imotski" data-mig="Imotski" data-parent="podrucje-imotska-krajina">Imotski</h4><p>2008. — Familien 1, Mitglieder 3</p><h3 id="podrucje-zagreb" data-mig="Raum Zagreb" data-parent="hr">2.2. Raum Zagreb</h3><h4 id="hr-zagreb-grad" data-mig="Zagreb" data-parent="podrucje-zagreb">Zagreb</h4><p>1948. — Familien 3, Mitglieder 5 · 2008. — Familien 24, Mitglieder 73</p><h4 id="hr-sesvete" data-mig="Sesvete" data-parent="podrucje-zagreb">Sesvete</h4><p>2008. — Familien 1, Mitglieder 3</p><h4 id="hr-dugo-selo" data-mig="Dugo Selo" data-parent="podrucje-zagreb">Dugo Selo</h4><p>2008. — Familien 1, Mitglieder 2</p><h4 id="hr-kozinscak" data-mig="Kozinščak kod Dugog Sela" data-parent="podrucje-zagreb">Kozinščak kod Dugog Sela</h4><p>2008. — Familien 1, Mitglieder 5</p><h3 id="podrucje-split" data-mig="Split und die Inseln" data-parent="hr">2.3. Split und die Inseln</h3><h4 id="hr-split-grad" data-mig="Split" data-parent="podrucje-split">Split</h4><p>1948. — Familien 1, Mitglieder 1 · 2008. — Familien 11, Mitglieder 35</p><h4 id="hr-stobrec" data-mig="Stobreč" data-parent="podrucje-split">Stobreč</h4><p>2008. — Familien 5, Mitglieder 20</p><h4 id="hr-kamen" data-mig="Kamen kod Splita" data-parent="podrucje-split">Kamen kod Splita</h4><p>2008. — Familien 1, Mitglieder 3</p><h4 id="hr-podstrana" data-mig="Podstrana" data-parent="podrucje-split">Podstrana</h4><p>2008. — Familien 3, Mitglieder 11</p><h4 id="hr-kastel-stari" data-mig="Kaštel Stari" data-parent="podrucje-split">Kaštel Stari</h4><p>2008. — Familien 2, Mitglieder 5</p><h3 id="podrucje-bjelovar" data-mig="Raum Bjelovar" data-parent="hr">2.4. Raum Bjelovar</h3><h4 id="hr-bjelovar-grad" data-mig="Bjelovar" data-parent="podrucje-bjelovar">Bjelovar</h4><p>2008. — Familien 5, Mitglieder 13</p><h4 id="hr-predavac" data-mig="Predavac" data-parent="podrucje-bjelovar">Predavac</h4><p>2008. — Familien 9, Mitglieder 25</p><h4 id="hr-klokocevac" data-mig="Klokočevac" data-parent="podrucje-bjelovar">Klokočevac</h4><p>2008. — Familien 3, Mitglieder 11</p><h4 id="hr-prgomelj" data-mig="Prgomelj kod Bjelovara" data-parent="podrucje-bjelovar">Prgomelj kod Bjelovara</h4><p>1948. — Familien 1, Mitglieder 8</p><h4 id="hr-martinec" data-mig="Martinec kod Čazme" data-parent="podrucje-bjelovar">Martinec kod Čazme</h4><p>1948. — Familien —, Mitglieder 2</p><h3 id="podrucje-djakovo" data-mig="Raum Đakovo" data-parent="hr">2.5. Raum Đakovo</h3><h4 id="hr-djakovo-grad" data-mig="Đakovo" data-parent="podrucje-djakovo">Đakovo</h4><p>2008. — Familien 7, Mitglieder 22</p><h4 id="hr-strizivojna" data-mig="Strizivojna" data-parent="podrucje-djakovo">Strizivojna</h4><p>1948. — Familien 1, Mitglieder 5 · 2008. — Familien 2, Mitglieder 5</p><h4 id="hr-vrpolje" data-mig="Vrpolje" data-parent="podrucje-djakovo">Vrpolje</h4><p>2008. — Familien 1, Mitglieder 4</p><h3 id="podrucje-pozega" data-mig="Raum Požega" data-parent="hr">2.6. Raum Požega</h3><h4 id="hr-kutjevo" data-mig="Kutjevo" data-parent="podrucje-pozega">Kutjevo</h4><p>1948. — Familien 1, Mitglieder 4 · 2008. — Familien 2, Mitglieder 7</p><h4 id="hr-bektez" data-mig="Bektež kod Kutjeva" data-parent="podrucje-pozega">Bektež kod Kutjeva</h4><p>1948. — Familien 1, Mitglieder 5 · 2008. — Familien 2, Mitglieder 3</p><h3 id="podrucje-slavonija" data-mig="Slawonien und Syrmien" data-parent="hr">2.7. Slawonien und Syrmien</h3><h4 id="hr-slavonski-brod" data-mig="Slavonski Brod" data-parent="podrucje-slavonija">Slavonski Brod</h4><p>2008. — Familien 1, Mitglieder 1</p><h4 id="hr-slatina" data-mig="Slatina" data-parent="podrucje-slavonija">Slatina</h4><p>1948. — Familien 1, Mitglieder 8 · 2008. — Familien 1, Mitglieder 1</p><h4 id="hr-vinkovci" data-mig="Vinkovci" data-parent="podrucje-slavonija">Vinkovci</h4><p>2008. — Familien 1, Mitglieder 4</p><h4 id="hr-vukovar" data-mig="Vukovar" data-parent="podrucje-slavonija">Vukovar</h4><p>2008. — Familien 2, Mitglieder 5</p><h4 id="hr-nustar" data-mig="Nuštar" data-parent="podrucje-slavonija">Nuštar</h4><p>2008. — Familien 1, Mitglieder 1</p><h3 id="podrucje-podravina" data-mig="Podravina und Nordkroatien" data-parent="hr">2.8. Podravina und Nordkroatien</h3><h4 id="hr-drnje" data-mig="Drnje" data-parent="podrucje-podravina">Drnje</h4><p>2008. — Familien 1, Mitglieder 2</p><h4 id="hr-krizevci" data-mig="Križevci" data-parent="podrucje-podravina">Križevci</h4><p>2008. — Familien 1, Mitglieder 4</p><h4 id="hr-ivanec" data-mig="Ivanec" data-parent="podrucje-podravina">Ivanec</h4><p>2008. — Familien 1, Mitglieder 3</p><h3 id="podrucje-banovina" data-mig="Banovina" data-parent="hr">2.9. Banovina</h3><h4 id="hr-sisak" data-mig="Sisak" data-parent="podrucje-banovina">Sisak</h4><p>2008. — Familien 2, Mitglieder 5</p><h3 id="podrucje-primorje" data-mig="Kvarner und Küstenland" data-parent="hr">2.10. Kvarner und Küstenland</h3><h4 id="hr-rijeka" data-mig="Rijeka" data-parent="podrucje-primorje">Rijeka</h4><p>2008. — Familien 1, Mitglieder 1</p><h4 id="hr-punat" data-mig="Punat" data-parent="podrucje-primorje">Punat</h4><p>2008. — Familien 1, Mitglieder 2</p><h4 id="hr-stinica" data-mig="Stinica kod Senja" data-parent="podrucje-primorje">Stinica kod Senja</h4><p>2008. — Familien 1, Mitglieder 2</p><h3 id="podrucje-zadar" data-mig="Raum Zadar" data-parent="hr">2.11. Raum Zadar</h3><h4 id="hr-gornji-karin" data-mig="Gornji Karin kod Obrovca" data-parent="podrucje-zadar">Gornji Karin kod Obrovca</h4><p>2008. — Familien 1, Mitglieder 1</p></section><section><h2 id="bih" data-mig="Bosnien und Herzegowina">3. Bosnien und Herzegowina</h2><h3 id="ort-3-1" data-mig="Zavelim" data-parent="bih">3.1. Zavelim</h3><p>Bei der Auswertung früher Kirchenbücher sind der Weiler Tandare und Podzavelim zu unterscheiden.</p><h3 id="ort-3-2" data-mig="Posušje" data-parent="bih">3.2. Posušje</h3><p>Kirchenbücher aus Posušje und Vir lassen sich mit Familienüberlieferungen vergleichen.</p><h3 id="ort-3-3" data-mig="Tomislavgrad" data-parent="bih">3.3. Tomislavgrad</h3><p>Die Aufzeichnungen aus dem Raum Duvno umfassen auch Kongora.</p><h3 id="ort-3-4" data-mig="Livno" data-parent="bih">3.4. Livno</h3><p>Der Eintrag aus Lipa bei Livno belegt keine direkte Verbindung zu Ričice.</p><h3 id="ort-3-5" data-mig="Sarajevo" data-parent="bih">3.5. Sarajevo</h3><p>Historische Straßennamen allein belegen keine Verwandtschaft.</p></section><section><h2 id="eu" data-mig="Weitere EU-Staaten">4. Weitere EU-Staaten</h2><h3 id="ort-4-1" data-mig="Deutschland" data-parent="eu">4.1. Deutschland</h3><p>Familienaufzeichnungen erwähnen Arbeitsmigration nach Deutschland.</p><h3 id="ort-4-2" data-mig="Österreich" data-parent="eu">4.2. Österreich</h3><p>Bei Wien ist zwischen Wohnort und Arbeitsort zu unterscheiden.</p><h3 id="ort-4-3" data-mig="Slowenien" data-parent="eu">4.3. Slowenien</h3><p>Das Archiv enthält Angaben zu Velenje.</p><h3 id="ort-4-4" data-mig="Polen" data-parent="eu">4.4. Polen</h3><p>Die Verbindung zu Częstochowa benötigt weitere Belege.</p><h3 id="ort-4-5" data-mig="Ungarn" data-parent="eu">4.5. Ungarn</h3><p>Der Nachname allein belegt keine gemeinsame Abstammung.</p></section><section><h2 id="izvan-eu" data-mig="Europa außerhalb der EU">5. Europa außerhalb der EU</h2><h3 id="ort-5-1" data-mig="Schweiz" data-parent="izvan-eu">5.1. Schweiz</h3><p>Familienaufzeichnungen und Namenshäufigkeit sind getrennte Quellen.</p><h3 id="ort-5-2" data-mig="Vereinigtes Königreich" data-parent="izvan-eu">5.2. Vereinigtes Königreich</h3><p>Das Archiv verzeichnet eine familiäre Verbindung nach London.</p><h3 id="ort-5-3" data-mig="Serbien" data-parent="izvan-eu">5.3. Serbien</h3><p>Der Zusammenhang zwischen älteren Einträgen und neueren Familienberichten ist ungeklärt.</p></section><section aria-labelledby="prekomorske-migracije">
-
-<h2 id="prekomorske-migracije" data-mig="Andere Kontinente">6. Andere Kontinente</h2>
-
-<p>Die Auswanderung einzelner Familienmitglieder und Familienzweige führte die Familie Tandara auch über Europa hinaus. Kanada, die Vereinigten Staaten und Australien wurden zu neuen Orten, an denen ihre Nachkommen lebten, arbeiteten und aufwuchsen. Obwohl diese Zweige weit von Ričice und anderen Auswanderungsorten entfernt waren, bewahrten sie ihre Verbindung zur kroatischen Herkunft und zum Familienerbe.</p>
-
-<h3 id="tandare-kanada" data-mig="Kanada" data-parent="prekomorske-migracije">6.1. Kanada</h3><p><strong>3 Familien · 7 Mitglieder</strong></p>
-<h3 id="tandare-usa" data-mig="USA" data-parent="prekomorske-migracije">6.2. USA</h3>
-
-<p>Im US-Bundesstaat New Jersey leben ein Sohn und Enkelkinder des verstorbenen Mirko Tandara (Sohn von Ante) aus Ričice. Ihre Familie zählt <strong>vier Mitglieder</strong>.</p>
-
-<p>Unter den Mitgliedern der Familie Tandara in den Vereinigten Staaten ist besonders Ivica Tandara hervorzuheben, der aus Ričice stammt und im Bundesstaat New Jersey lebt und arbeitet. Nach seinem Studium an der St. John’s University baute er eine berufliche Laufbahn im Bereich Lüftungs-, Klima- und Gebäudetechnik auf und arbeitete bei Penguin Air Conditioning Corp. im Großraum New York und New Jersey. Im Zuge genealogischer Forschungen bestätigte er seine Herkunft aus Ričice und seine Verbindung zu den familiären Wurzeln. Sein Beispiel zeigt, wie sich Leben und Arbeit in einer neuen Umgebung mit dem Bewusstsein für die kroatische Herkunft verbinden lassen.</p>
-
-<h3 id="tandare-australija" data-mig="Australien" data-parent="prekomorske-migracije">6.3. Australien</h3>
-
-<h4>Eine Spur der Familie Tandara in Australien</h4>
-
-<p>Nach Familienangaben und früher gefundenen Internetaufzeichnungen zog eine Angehörige der Familie Tandara nach ihrer Heirat mit einem kroatischen Auswanderer nach Australien. Obwohl die ursprüngliche Veröffentlichung heute nicht mehr verfügbar ist, bleibt diese Angabe eine interessante Spur, die auf einen möglichen australischen Zweig der Familie Tandara hinweist. Künftige genealogische Forschungen könnten eine genauere Ermittlung ihrer Identität und Nachkommen ermöglichen.</p>
-
-</section>
-
-<section>
-<h2 id="rasprostranjenost-kroz-vrijeme" data-mig="Entwicklung der Personenzahlen">7. Entwicklung der Personenzahlen</h2>
-
-<p id="jahr-1725">
-Die Geschichte der Tandara in Ričice beginnt sehr bescheiden. Als im Jahr  <strong>1725</strong>  in Netruba die erste bekannte Familie Tandara beziehungsweise Tandarić verzeichnet wurde, bestand sie aus nur  <strong>drei Mitgliedern</strong>. Aus diesem kleinen Familienkern entwickelte sich in den folgenden drei Jahrhunderten eine Familie, deren Nachkommen sich nach und nach von Ričice in andere Teile Kroatiens, in benachbarte Gebiete und schließlich in Länder auf der ganzen Welt ausbreiteten.
-</p>
-
-<p id="jahr-1806">
-Bereits im Jahr  <strong>1806</strong>  lebten in Ričice 
-<strong>drei Familien Tandara mit insgesamt 22 Mitgliedern</strong>, und 1819 wurden in Ričice und Zavelim 
-<strong>vier Familien mit 27 Mitgliedern</strong> verzeichnet. Das Wachstum der Nachkommen ging mit der allmählichen Ausbreitung an neue Orte einher, meist auf der Suche nach Land, Arbeit und besseren Lebensbedingungen.
-</p>
-
-<p>
-Einen besonders wertvollen Überblick bietet der Stand von 
-<strong>1948</strong>. Damals wurden in Kroatien 
-<strong>21 Familien Tandara mit 107 Mitgliedern</strong> an neun Orten erfasst. Die meisten lebten noch immer in Ričice – 
-<strong>12 Familien und 69 Personen</strong>  –, während andere Familien bereits in Zagreb, Split, Kutjevo, Podravska Slatina, der Umgebung von Bjelovar, Đakovo und anderen Orten ansässig waren.
-</p>
-
-<h3 id="jahr-1948">Tabelle 1: Tandara in Kroatien 1948</h3>
-
-<table class="migration-table">
-<thead>
-<tr>
-<th scope="col">Ort</th>
-<th scope="col">Zahl der Familien</th>
-<th scope="col">Zahl der Mitglieder</th>
-</tr>
-</thead>
-
-<tbody>
-<tr><td>Bektež bei Kutjevo</td><td>1</td><td>5</td></tr>
-<tr><td>Kutjevo</td><td>1</td><td>4</td></tr>
-<tr><td>Martinec bei Čazma</td><td>—</td><td>2</td></tr>
-<tr><td>Podravska Slatina</td><td>1</td><td>8</td></tr>
-<tr><td>Prgomelj bei Bjelovar</td><td>1</td><td>8</td></tr>
-<tr><td>Ričice</td><td>12</td><td>69</td></tr>
-<tr><td>Split</td><td>1</td><td>1</td></tr>
-<tr><td>Strizivojna bei Đakovo</td><td>1</td><td>5</td></tr>
-<tr><td>Zagreb</td><td>3</td><td>5</td></tr>
-<tr><th scope="row">Gesamt</th><th>21</th><th>107</th></tr>
-</tbody>
-</table>
-
-<p>
-Sechzig Jahre später hatte sich das Bild stark verändert. Nach den Angaben für  <strong>2008</strong> wurden in Kroatien 
-<strong>104 Familien Tandara mit insgesamt 317 Mitgliedern</strong> an  <strong>32 Orten</strong> erfasst. In Zagreb lebten damals 24 Familien mit 73 Mitgliedern, in Ričice 8 Familien mit 35 Mitgliedern und in Split 11 Familien mit 35 Mitgliedern. Die Angaben zeigen, dass sich die einstige starke Konzentration der Familie im Stammgebiet im Laufe des 20. Jahrhunderts zu einer weiten Verbreitung in ganz Kroatien entwickelte.
-</p>
-
-<h3 id="jahr-2008">Tabelle 2: Tandara in Kroatien 2008</h3>
-
-<table class="migration-table">
-<thead>
-<tr>
-<th scope="col">Ort</th>
-<th scope="col">Zahl der Familien</th>
-<th scope="col">Zahl der Mitglieder</th>
-</tr>
-</thead>
-
-<tbody>
-<tr><td>Bektež bei Kutjevo</td><td>2</td><td>3</td></tr>
-<tr><td>Bjelovar</td><td>5</td><td>13</td></tr>
-<tr><td>Drnje</td><td>1</td><td>2</td></tr>
-<tr><td>Dugo Selo</td><td>1</td><td>2</td></tr>
-<tr><td>Đakovo</td><td>7</td><td>22</td></tr>
-<tr><td>Gornji Karin bei Obrovac</td><td>1</td><td>1</td></tr>
-<tr><td>Imotski</td><td>1</td><td>3</td></tr>
-<tr><td>Ivanec</td><td>1</td><td>3</td></tr>
-<tr><td>Kamen bei Split</td><td>1</td><td>3</td></tr>
-<tr><td>Kaštel Stari</td><td>2</td><td>5</td></tr>
-<tr><td>Klokočevac</td><td>3</td><td>11</td></tr>
-<tr><td>Kozinščak bei Dugo Selo</td><td>1</td><td>5</td></tr>
-<tr><td>Križevci</td><td>1</td><td>4</td></tr>
-<tr><td>Kutjevo</td><td>2</td><td>7</td></tr>
-<tr><td>Nuštar</td><td>1</td><td>1</td></tr>
-<tr><td>Podstrana</td><td>3</td><td>11</td></tr>
-<tr><td>Predavac</td><td>9</td><td>25</td></tr>
-<tr><td>Punat</td><td>1</td><td>2</td></tr>
-<tr><td>Ričice</td><td>8</td><td>35</td></tr>
-<tr><td>Rijeka</td><td>1</td><td>1</td></tr>
-<tr><td>Sesvete</td><td>1</td><td>3</td></tr>
-<tr><td>Sisak</td><td>2</td><td>5</td></tr>
-<tr><td>Slatina</td><td>1</td><td>1</td></tr>
-<tr><td>Slavonski Brod</td><td>1</td><td>1</td></tr>
-<tr><td>Split</td><td>11</td><td>35</td></tr>
-<tr><td>Stinica bei Senj</td><td>1</td><td>2</td></tr>
-<tr><td>Stobreč</td><td>5</td><td>20</td></tr>
-<tr><td>Strizivojna</td><td>2</td><td>5</td></tr>
-<tr><td>Vinkovci</td><td>1</td><td>4</td></tr>
-<tr><td>Vrpolje</td><td>1</td><td>4</td></tr>
-<tr><td>Vukovar</td><td>2</td><td>5</td></tr>
-<tr><td>Zagreb</td><td>24</td><td>73</td></tr>
-<tr><th scope="row">Gesamt</th><th>104</th><th>317</th></tr>
-</tbody>
-</table>
-
-<p id="jahr-2021">Die Familienübersicht von 2008 erfasste in Kroatien 317 Mitglieder der Familien Tandara. Bei der <a href="https://web.dzs.hr/app/imena21/default.aspx" target="_blank" rel="noopener" hreflang="hr">Volkszählung 2021</a> verzeichnete das kroatische Statistikamt 286 Personen mit dem Nachnamen Tandara. Das sind <strong>31 Personen weniger (9,78 %)</strong> als 2008.</p>
-<p>Die Übersicht von 2008 erfasste Familienmitglieder, die Volkszählung von 2021 dagegen Personen mit dem Nachnamen Tandara. Wie stark sich die Zahl der Namensträger verändert hat, lässt sich aus dieser Differenz daher nicht genau bestimmen.</p>
-<p id="jahr-2026">Für 2026 schätzt das Archiv die Zahl der Familien in Kroatien vorläufig auf mehr als 105 mit über 330 Mitgliedern. Im Ausland leben schätzungsweise ähnlich viele Familienmitglieder. Die Schätzung umfasst auch Nachkommen mit anderen Nachnamen. Die Daten sind je nach Land unterschiedlich vollständig.</p>
-
-<p>
-Diese Zahlen berichten nicht nur vom Bevölkerungswachstum. Sie zeigen auch den 
-<strong>Migrationsweg einer Familie über drei Jahrhunderte</strong>: von einer dreiköpfigen Familie in Netruba über die allmähliche Ausbreitung innerhalb Kroatiens bis zu heutigen Generationen, die in verschiedenen Ländern und auf unterschiedlichen Kontinenten leben. Jeder neue Ort auf dieser Karte steht für eine neue Familiengeschichte, einen neuen Zweig und die Fortsetzung gemeinsamer Wurzeln.
-</p>
-
-<p>
-<strong>
-Von drei Mitgliedern einer Familie im Jahr 1725 bis zu mehreren hundert Nachkommen drei Jahrhunderte später – diese Kontinuität und Verbreitung zeigen besonders deutlich, wie die Migrationen das heutige Bild der Familie Tandara geprägt haben.
-</strong>
-</p>
-
-<p>Die Tabellen enthalten historische Angaben für 1948 und 2008. Die Schätzung für 2026 beruht auf den im Projekt erhobenen Daten.</p>
-</section>
-
-<section><h2 id="karte" data-mig="Verbreitungskarten">8. Verbreitungskarten</h2><section class="migration-map-section" aria-labelledby="osm1-hr-title">
-<h3 id="osm1-hr-title" data-mig="Ričice – Zavelim" data-parent="karte">8.1. Ričice – Zavelim</h3>
-<div id="ricice-map" class="migration-map migration-map--ricice" role="region" aria-label="Karte von Ričice, Zavelim und Livno"></div>
-</section>
-
-<section class="migration-map-section" aria-labelledby="osm2-hr-title">
-<h3 id="osm2-hr-title" data-mig="Verbreitung in Kroatien" data-parent="karte">8.2. Verbreitung in Kroatien</h3>
-
-<p>
-Klicken Sie auf einen Ortsmarker. In Klammern stehen die Zahl der Familien und die Zahl der Mitglieder laut Tabelle von 2008.
-</p>
-
-<div id="tandara-croatia-map" class="migration-map" role="region" aria-label="Karte zur Verbreitung der Familie Tandara in Kroatien 2008"></div>
-</section>
-
-<section class="migration-map-section"><h3 id="map-3" data-mig="Bosnien und Herzegowina" data-parent="karte">8.3. Bosnien und Herzegowina</h3><div id="tandara-bih-map" class="migration-map" role="region" aria-label="Bosnien und Herzegowina"></div></section><section class="migration-map-section"><h3 id="map-4" data-mig="Weitere EU-Staaten" data-parent="karte">8.4. Weitere EU-Staaten</h3><div id="tandara-eu-map" class="migration-map" role="region" aria-label="Weitere EU-Staaten"></div></section><section class="migration-map-section"><h3 id="map-5" data-mig="Europa außerhalb der EU" data-parent="karte">8.5. Europa außerhalb der EU</h3><div id="tandara-izvan-eu-map" class="migration-map" role="region" aria-label="Europa außerhalb der EU"></div></section><section class="migration-map-section"><h3 id="map-6" data-mig="Andere Kontinente" data-parent="karte">8.6. Andere Kontinente</h3><div id="tandara-kontinenti-map" class="migration-map" role="region" aria-label="Andere Kontinente"></div></section><section class="migration-map-section" aria-labelledby="osm3-hr-title">
-<h3 id="osm3-hr-title" data-mig="Welt" data-parent="karte">8.7. Welt</h3>
-
-<p>
-Die Karte zeigt nur Orte und Länder, die in den derzeit verfügbaren genealogischen HTML-Angaben zum  <strong>kroatischen Familienzweig Tandara</strong> genannt werden. Wenn eine Stadt oder ein Dorf bekannt ist, wurde der Marker an diesem Ort gesetzt. Ist nur das Land bekannt, befindet sich der Marker ungefähr in dessen geografischem Zentrum.
-</p>
-<p>In London, England, lebt <strong>eine vierköpfige Familie</strong> aus Antes Zweig der Familie Tandara. Zu dieser Familie gehören der Sohn und die Enkelkinder des verstorbenen Milan Tandara, Sohn von Mirko.</p>
-<p>Der andere Sohn des verstorbenen Milan Tandara, Sohn von Mirko, lebt mit seiner <strong>vierköpfigen Familie</strong> in Sarajevo.</p>
-
-<p>
-Die Zahlen an den Markern sind keine amtliche Bevölkerungsstatistik, sondern ein  <strong>vorläufiger Stand auf Grundlage der derzeit gesammelten genealogischen Angaben</strong>. Wo sich aus den Angaben die Zahl der Familien oder Mitglieder nicht verlässlich ermitteln lässt, wird dies im Marker ausdrücklich angegeben, anstatt eine Zahl zu vermuten.
-</p>
-
-<p>
-<strong>Die Tandara in Rumänien und der Slowakei sind nicht in dieser Karte enthalten</strong>, weil die bisherigen Forschungen keine gemeinsame Herkunft und genealogische Abstammung mit der kroatischen Familie Tandara bestätigt haben. Ebenso gehören australische Ortsnamen, Hotels und andere Bezeichnungen „Tandara“ nicht zu dieser Karte; der Marker für Australien bezeichnet ausschließlich Australien als dokumentiertes Auswanderungsziel von Mitgliedern der kroatischen Familie.
-</p>
-
-<div id="tandara-world-map" class="migration-map" role="region" aria-label="Karte zur heutigen Verbreitung der kroatischen Familie Tandara außerhalb Kroatiens"></div>
-</section>
-
-</section><section>
-<h2 id="provjera-migracija" data-mig="Quellen und Zuverlässigkeit">9. Quellen und Zuverlässigkeit</h2>
-
-<p>
-Das bloße Vorkommen desselben Familiennamens an einem neuen Ort reicht nicht aus, um die Zugehörigkeit zu einem bestimmten Familienzweig nachzuweisen. Für eine verlässlichere Zuordnung werden familiäre Beziehungen, die Abfolge der Generationen, Geburts- und Heiratsorte, die Familienüberlieferung und weitere verfügbare Aufzeichnungen herangezogen.
-</p>
-
-<p>
-Daher unterscheidet die Karte und der Text zwischen dokumentierten Umsiedlungswegen und Richtungen, die noch eine Forschungshypothese darstellen.
-</p>
-</section>
-
-<section>
-<h2>Heutige Verbindung zwischen den verstreuten Zweigen</h2>
-
-<p>
-Die heutigen Kommunikationsmöglichkeiten erlauben es Nachkommen weit voneinander entfernter Zweige, wieder miteinander in Kontakt zu treten, Fotos und Dokumente auszutauschen und Familienangaben zu vergleichen. Solche Kontakte können helfen, Lücken zu schließen, die sich anhand älterer Archivquellen aus nur einem Ort nicht beheben lassen.
-</p>
-</section>
-
-<section>
-<h2 id="zakljucak" data-mig="Fazit">10. Fazit</h2>
-
-<p>
-Die Migrationen der Familie Tandara lassen sich als eine Reihe miteinander verbundener Wege betrachten, die in Ričice beginnen und in benachbarte Gebiete, andere Teile Kroatiens, Bosnien und Herzegowina, Westeuropa und überseeische Länder führen.
-</p>
-
-<p>
-Diese Seite ist daher kein zweiter Stammbaum, sondern eine geografische Ebene der Familiengeschichte: Sie zeigt, wohin einzelne Zweige zogen und welche Beziehungen noch durch weitere Dokumente bestätigt werden müssen.
-</p>
-</section>
-
-<nav class="mig-steps"><a href="#sadrzaj">Inhalt der Migrationen</a></nav></article>
-</main>
-
-<script
-src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-crossorigin="anonymous"></script>
-
-<script>
-window.TandaraMigrationConfig = {
-  maps: [
-    {
-      key: "ricice",
-      id: "ricice-map",
-      center: [43.51347, 17.11103],
-      zoom: 11,
-      markers: [
-        {
-          coordinates: [43.51347, 17.11103],
-          popup: "Ričice",
-          tooltip: {
-            content: "Ričice",
-            options: {
-              permanent: true,
-              direction: "bottom",
-              offset: [0, 10],
-              opacity: .95,
-              className: "ricice-label-no-arrow"
-            }
-          }
-        },
-        [43.543333, 17.125556, "Tandare, Zavelim"],
-        [43.8249858, 17.0076892, "Livno"]
-      ]
-    },
-
-    {
-      key: "croatia",
-      id: "tandara-croatia-map",
-      center: [45.25, 16.65],
-      zoom: 7,
-      fitBoundsPadding: .08,
-      markers: [
-        [45.39806,17.92583,"Bektež bei Kutjevo (2 Familien, 3 Mitglieder)"],
-        [45.89864,16.84892,"Bjelovar (5 Familien, 13 Mitglieder)"],
-        [46.20694,16.91694,"Drnje (1 Familie, 2 Mitglieder)"],
-        [45.80583,16.24417,"Dugo Selo (1 Familie, 2 Mitglieder)"],
-        [45.30833,18.41056,"Đakovo (7 Familien, 22 Mitglieder)"],
-        [44.13598,15.63423,"Gornji Karin bei Obrovac (1 Familie, 1 Mitglied)"],
-        [43.44667,17.21667,"Imotski (1 Familie, 3 Mitglieder)"],
-        [46.22306,16.12028,"Ivanec (1 Familie, 3 Mitglieder)"],
-        [43.51420,16.51470,"Kamen bei Split (1 Familie, 3 Mitglieder)"],
-        [43.55357,16.34831,"Kaštel Stari (2 Familien, 5 Mitglieder)"],
-        [45.91837,16.78667,"Klokočevac (3 Familien, 11 Mitglieder)"],
-        [45.81484,16.26053,"Kozinščak bei Dugo Selo (1 Familie, 5 Mitglieder)"],
-        [46.02194,16.54250,"Križevci (1 Familie, 4 Mitglieder)"],
-        [45.42611,17.88222,"Kutjevo (2 Familien, 7 Mitglieder)"],
-        [45.33250,18.84111,"Nuštar (1 Familie, 1 Mitglied)"],
-        [43.48668,16.55013,"Podstrana (3 Familien, 11 Mitglieder)"],
-        [45.93583,16.78333,"Predavac (9 Familien, 25 Mitglieder)"],
-        [45.02083,14.62889,"Punat (1 Familie, 2 Mitglieder)"],
-        [43.51347,17.11103,"Ričice (8 Familien, 35 Mitglieder)"],
-        [45.32706,14.44218,"Rijeka (1 Familie, 1 Mitglied)"],
-        [45.83111,16.11639,"Sesvete (1 Familie, 3 Mitglieder)"],
-        [45.48722,16.37611,"Sisak (2 Familien, 5 Mitglieder)"],
-        [45.70333,17.70278,"Slatina (1 Familie, 1 Mitglied)"],
-        [45.16028,18.01556,"Slavonski Brod (1 Familie, 1 Mitglied)"],
-        [43.50813,16.44019,"Split (11 Familien, 35 Mitglieder)"],
-        [44.71998,14.89672,"Stinica bei Senj (1 Familie, 2 Mitglieder)"],
-        [43.50250,16.52222,"Stobreč (5 Familien, 20 Mitglieder)"],
-        [45.22592,18.42881,"Strizivojna (2 Familien, 5 Mitglieder)"],
-        [45.28833,18.80472,"Vinkovci (1 Familie, 4 Mitglieder)"],
-        [45.21024,18.40528,"Vrpolje (1 Familie, 4 Mitglieder)"],
-        [45.35161,19.00225,"Vukovar (2 Familien, 5 Mitglieder)"],
-        [45.81501,15.98192,"Zagreb (24 Familien, 73 Mitglieder)"]
-      ]
-    },
-
-    {
-      key: "world",
-      id: "tandara-world-map",
-      center: [45, 12],
-      zoom: 3,
-      fitBoundsPadding: .10,
-      markers: [
-        [
-          43.543333,
-          17.125556,
-          "<b>Tandara, Zavelim — Bosnien und Herzegowina</b><br>" +
-          "2 erfasste Familieneinheiten; mindestens 5 " +
-          "ausdrücklich verortete Mitglieder."
-        ],
-        [
-          43.4728,
-          17.3262,
-          "<b>Posušje — Bosnien und Herzegowina</b><br>" +
-          "2 erfasste Familien + 1 separat verortetes Mitglied; " +
-          "mindestens 3 ausdrücklich verortete Personen. Die Gesamtzahl " +
-          "ist nicht ermittelt."
-        ],
-        [
-          43.8563,
-          18.4131,
-          "<b>Sarajevo — Bosnien und Herzegowina</b><br>1 Familie · 4 Mitglieder (der andere Sohn des verstorbenen Milan Tandara und seine Familie)"
-        ],
-        [
-          43.8249858,
-          17.0076892,
-          "<b>Livno — Bosnien und Herzegowina</b><br>" +
-          "Die Angaben bestätigen, dass Nachkommen der Familie heute " +
-          "im Raum Livno leben; die Zahl der Familien und Mitglieder ist " +
-          "utvrđen."
-        ],
-        [
-          46.3592,
-          15.1103,
-          "<b>Velenje — Slowenien</b><br>" +
-          "2 erfasste Familien; 8 namentlich genannte Mitglieder in " +
-          "den verfügbaren Aufzeichnungen."
-        ],
-        [
-          48.1351,
-          11.5820,
-          "<b>München — Deutschland</b><br>" +
-          "1 Familie; 2 Mitglieder ausdrücklich in München verortet."
-        ],
-        [
-          52.5200,
-          13.4050,
-          "<b>Berlin — Deutschland</b><br>" +
-          "1 ausdrücklich verortetes Familienmitglied."
-        ],
-        [
-          52.0302,
-          8.5325,
-          "<b>Bielefeld — Deutschland</b><br>" +
-          "2 evidentirane obitelji; 7 imenovanih članova u " +
-          "den verfügbaren Aufzeichnungen."
-        ],
-        [
-          51.1657,
-          10.4515,
-          "<b>Deutschland — genauer Ort nicht angegeben</b><br>" +
-          "6 erfasste Familien + 1 separat aufgeführtes Mitglied; " +
-          "25 namentlich genannte Personen. Im Text werden außerdem weitere " +
-          "Zweige in Deutschland erwähnt, zu denen keine ausreichenden Angaben für eine verlässliche " +
-          "Zählung vorliegen."
-        ],
-        [
-          48.2082,
-          16.3738,
-          "<b>Wien — Österreich</b><br>" +
-          "1 erfasste Familie + 1 separat verortetes Mitglied; " +
-          "insgesamt 5 namentlich genannte Personen."
-        ],
-        [
-          47.5162,
-          14.5501,
-          "<b>Österreich — weiterer Ort nicht angegeben</b><br>" +
-          "Im genealogischen Text wird mindestens ein weiterer " +
-          "grana u Austriji; broj članova ist nicht ermittelt."
-        ],
-        [
-          46.8182,
-          8.2275,
-          "<b>Schweiz — genauer Ort nicht angegeben</b><br>" +
-          "1 erfasste Familie; 4 namentlich genannte Mitglieder."
-        ],
-        [
-          51.9194,
-          19.1451,
-          "<b>Polen — genauer Ort nicht angegeben</b><br>" +
-          "1 ausdrücklich genanntes Familienmitglied (Nikola Tandara)."
-        ],
-        [
-          51.5074,
-          -0.1278,
-          "<b>London, England (Vereinigtes Königreich)</b><br>1 Familie · 4 Mitglieder"
-        ],
-        [
-          56,
-          -106,
-          "<b>Kanada</b><br>3 Familien · 7 Mitglieder"
-        ],
-        [
-          40.058324,
-          -74.405661,
-          "<b>New Jersey, USA</b><br>1 Familie · 4 Mitglieder<br>Ein Sohn und Enkelkinder des verstorbenen Mirko Tandara (Sohn von Ante) aus Ričice.<br>Die Markierung steht für den Bundesstaat."
-        ],
-        [
-          -25.2744,
-          133.7751,
-          "<b>Australien — genauer Ort nicht angegeben</b><br>" +
-          "Australien wird als Auswanderungsziel der " +
-          "kroatischen Familie Tandara genannt; die Zahl der Familien und Mitglieder in den verfügbaren HTML-Angaben " +
-          "dostupnim HTML podacima ist nicht ermittelt."
-        ]
-      ]
-    }
-  ]
-};
-</script>
-
-<script>window.TandaraMigrationConfig.maps.push(...[{"key": "chapter-03", "id": "tandara-bih-map", "center": [43.8, 17.4], "zoom": 8, "markers": [[43.54, 17.13, "<b>Zavelim — Bosnien und Herzegowina</b>"], [43.47, 17.33, "<b>Posušje — Bosnien und Herzegowina</b>"], [43.86, 18.41, "<b>Sarajevo — Bosnien und Herzegowina</b>"], [43.82, 17.01, "<b>Livno — Bosnien und Herzegowina</b>"]]}, {"key": "chapter-04", "id": "tandara-eu-map", "center": [49, 13], "zoom": 5, "markers": [[46.36, 15.11, "<b>Velenje — Slowenien</b>"], [48.14, 11.58, "<b>München — Deutschland</b>"], [52.52, 13.4, "<b>Berlin — Deutschland</b>"], [52.03, 8.53, "<b>Bielefeld — Deutschland</b>"], [51.2, 10.4, "<b>Deutschland — Staatsgebiet</b>"], [48.21, 16.37, "<b>Wien — Österreich</b>"], [47.6, 14.1, "<b>Österreich — Staatsgebiet</b>"], [50.8, 19.12, "<b>Częstochowa — Polen</b>"], [47.45, 19.14, "<b>Budapest — Ungarn</b>"]]}, {"key": "chapter-05", "id": "tandara-izvan-eu-map", "center": [48, 11], "zoom": 5, "markers": [[46.8, 8.2, "<b>Schweiz — Staatsgebiet</b>"], [51.51, -0.13, "<b>London, England (Vereinigtes Königreich)</b>"], [44.82, 20.46, "<b>Belgrad, Serbien (historischer Ort)</b>"]]}, {"key": "chapter-06", "id": "tandara-kontinenti-map", "center": [15, 0], "zoom": 2, "markers": [[56, -106, "<b>Kanada</b>"], [39, -98, "<b>USA</b>"], [-25, 134, "<b>Australien – unbestätigt</b>"]]}]);</script>
-<script src="../tandara-common/js/migration-map.js?v=20260917-1"></script>
-
-</body>
-</html>
+<article class="content-card"><h1>Migration und Verbreitung der Familie Tandara</h1><div class="journey"><details id="ricice" name="journey" open><summary>1. Ričice im Wandel der Jahrhunderte</summary><div><div class="scroll"><table><thead><tr><th scope="col">Jahr</th><th scope="col">Haushalte in Ričice</th><th scope="col">Mitglieder</th></tr></thead><tbody><tr id="r1725"><th scope="row">1725</th><td>Ivan Tandarić (Netrub)</td><td>3</td></tr><tr id="r1739"><th scope="row">1739</th><td>Ivan Tandara</td><td>9</td></tr><tr id="r1754"><th scope="row">1754</th><td>Ivan Tandara</td><td>9</td></tr><tr id="r1806"><th scope="row">1806</th><td>Petar Tandarić (9), Ante Tandarić (7), Mate Tandarić (6)</td><td>22</td></tr><tr id="r1819"><th scope="row">1819</th><td>Filip Antin (7), Ivan Matin (3)</td><td>10</td></tr><tr id="r1948"><th scope="row">1948</th><td>12 Familien</td><td>69</td></tr><tr id="r2008"><th scope="row">2008</th><td>8 Familien</td><td>35</td></tr></tbody></table></div><details id="ricice-prikazi-title"><summary>Fotos und Kataster von 1835</summary><figure><img loading="lazy" src="https://tandarajure-crypto.github.io/tandara-common/slike/ricice/ricice1.jpg" alt="Ričice und der Zeleno-See"><figcaption>Ričice und der Zeleno-See</figcaption></figure><figure><img loading="lazy" src="https://tandarajure-crypto.github.io/tandara-common/slike/ricice/ricice5.jpg" alt="Winter"><figcaption>Winter</figcaption></figure><figure><img loading="lazy" src="https://tandarajure-crypto.github.io/tandara-common/slike/ricice/ricice6.jpg" alt="Sommer"><figcaption>Sommer</figcaption></figure><figure><img loading="lazy" src="netrub-1835.webp" alt="Netrub, 1835."><figcaption>Netrub, 1835.</figcaption></figure><figure><img loading="lazy" src="ricice-katastar-1835-karta.webp" alt="Ričice, 1835."><figcaption>Ričice, 1835.</figcaption></figure></details></div></details>
+<details id="hrvatska" name="journey"><summary>2. Verbreitung in Kroatien</summary><div><div class="scroll"><table><thead><tr><th scope="col">Jahr</th><th scope="col">Orte</th><th scope="col">Familien</th><th scope="col">Mitglieder</th></tr></thead><tbody><tr id="hr1948"><th scope="row">1948</th><td>9</td><td>21</td><td>107</td></tr><tr id="hr2008"><th scope="row">2008</th><td>32</td><td>104</td><td>317</td></tr></tbody></table></div><p>Die kroatische Volkszählung 2021 erfasste 286 Personen mit dem Nachnamen Tandara. Die Familienübersichten umfassen auch Angehörige mit anderen Nachnamen.</p><p>Das Familienarchiv schätzt die Zahl für Kroatien 2026 vorläufig auf über 105 Familien und über 330 Personen.</p><details id="mjesta"><summary>Weitere Orte nach Jahr</summary><p>Familien / mitglieder · Ein Strich bedeutet fehlende Angaben.</p><div class="scroll"><table><thead><tr><th scope="col">Ort</th><th scope="col">1948</th><th scope="col">2008</th></tr></thead><tbody><tr id="hr-bektez"><th scope="row">Bektež kod Kutjeva</th><td>1 / 5</td><td>2 / 3</td></tr><tr id="hr-bjelovar-grad"><th scope="row">Bjelovar</th><td>—</td><td>5 / 13</td></tr><tr id="hr-drnje"><th scope="row">Drnje</th><td>—</td><td>1 / 2</td></tr><tr id="hr-dugo-selo"><th scope="row">Dugo Selo</th><td>—</td><td>1 / 2</td></tr><tr id="hr-djakovo-grad"><th scope="row">Đakovo</th><td>—</td><td>7 / 22</td></tr><tr id="hr-gornji-karin"><th scope="row">Gornji Karin kod Obrovca</th><td>—</td><td>1 / 1</td></tr><tr id="hr-imotski"><th scope="row">Imotski</th><td>—</td><td>1 / 3</td></tr><tr id="hr-ivanec"><th scope="row">Ivanec</th><td>—</td><td>1 / 3</td></tr><tr id="hr-kamen"><th scope="row">Kamen kod Splita</th><td>—</td><td>1 / 3</td></tr><tr id="hr-kastel-stari"><th scope="row">Kaštel Stari</th><td>—</td><td>2 / 5</td></tr><tr id="hr-klokocevac"><th scope="row">Klokočevac</th><td>—</td><td>3 / 11</td></tr><tr id="hr-kozinscak"><th scope="row">Kozinščak kod Dugog Sela</th><td>—</td><td>1 / 5</td></tr><tr id="hr-krizevci"><th scope="row">Križevci</th><td>—</td><td>1 / 4</td></tr><tr id="hr-kutjevo"><th scope="row">Kutjevo</th><td>1 / 4</td><td>2 / 7</td></tr><tr id="hr-martinec"><th scope="row">Martinec kod Čazme</th><td>— / 2</td><td>—</td></tr><tr id="hr-nustar"><th scope="row">Nuštar</th><td>—</td><td>1 / 1</td></tr><tr id="hr-podstrana"><th scope="row">Podstrana</th><td>—</td><td>3 / 11</td></tr><tr id="hr-predavac"><th scope="row">Predavac</th><td>—</td><td>9 / 25</td></tr><tr id="hr-prgomelj"><th scope="row">Prgomelj kod Bjelovara</th><td>1 / 8</td><td>—</td></tr><tr id="hr-punat"><th scope="row">Punat</th><td>—</td><td>1 / 2</td></tr><tr id="hr-rijeka"><th scope="row">Rijeka</th><td>—</td><td>1 / 1</td></tr><tr id="hr-sesvete"><th scope="row">Sesvete</th><td>—</td><td>1 / 3</td></tr><tr id="hr-sisak"><th scope="row">Sisak</th><td>—</td><td>2 / 5</td></tr><tr id="hr-slatina"><th scope="row">Slatina</th><td>1 / 8</td><td>1 / 1</td></tr><tr id="hr-slavonski-brod"><th scope="row">Slavonski Brod</th><td>—</td><td>1 / 1</td></tr><tr id="hr-split-grad"><th scope="row">Split</th><td>1 / 1</td><td>11 / 35</td></tr><tr id="hr-stinica"><th scope="row">Stinica kod Senja</th><td>—</td><td>1 / 2</td></tr><tr id="hr-stobrec"><th scope="row">Stobreč</th><td>—</td><td>5 / 20</td></tr><tr id="hr-strizivojna"><th scope="row">Strizivojna</th><td>1 / 5</td><td>2 / 5</td></tr><tr id="hr-vinkovci"><th scope="row">Vinkovci</th><td>—</td><td>1 / 4</td></tr><tr id="hr-vrpolje"><th scope="row">Vrpolje</th><td>—</td><td>1 / 4</td></tr><tr id="hr-vukovar"><th scope="row">Vukovar</th><td>—</td><td>2 / 5</td></tr><tr id="hr-zagreb-grad"><th scope="row">Zagreb</th><td>3 / 5</td><td>24 / 73</td></tr></tbody></table></div></details></div></details>
+<details id="zavelim" name="journey"><summary>3. Zavelim – zwei Familien im Jahr 1819</summary><div><p>Zwischen den Pfarrverzeichnissen von 1806 und 1819 zogen zwei Familien aus Ričice nach Zavelim. 1819 zählten beide Haushalte zusammen 17 Personen. Bei beiden steht „Alle in der Türkei“, ein Hinweis auf die osmanische Herrschaft.</p><p id="k120"><strong>120. Ante Antin und Matija geb. Jukić</strong> · 8 Personen, die Eltern und sechs Kinder.</p><p>Der Stammbaum verzeichnet bis 1819 sieben Geburten. Welche sechs Kinder im Verzeichnis gezählt wurden, ist ungeklärt.</p><p>Pera (1802), Ruža (1804), Antica I. (1807), Iva (1808), Lovro (1811), Antica II. (1814), Mijo (1818).</p><p id="k121"><strong>121. Martin Petrov und Ruža geb. Lekić</strong> · 9 Personen. Mit dem Ehepaar lebten die Söhne Ivan (1807), Jure (1811), Mijo (1814) und Grgo (1818), Martins Mutter Jela sowie Iva und Šimun, die Kinder seines verstorbenen Bruders Grgo.</p><details id="foto-zavelim"><summary>Foto des Weilers</summary><figure><img loading="lazy" src="https://tandarajure-crypto.github.io/tandara-common/slike/common-foto/zavelim.jpg" alt="Tandare, Zavelim"><figcaption>Tandare, Zavelim</figcaption></figure></details></div></details>
+<details id="bih" name="journey"><summary>4. Weitere Orte in Bosnien und Herzegowina</summary><div><p id="duvno-livno"><strong>Duvno · Kongora</strong> · Das bischöfliche Verzeichnis von 1741–1743 zählt sieben Personen im Haushalt von Nikola Tandarić und drei bei Grgo Tandarić. Die Verbindung zum Zweig aus Ričice ist ungeklärt.</p><p id="bih-livno"><strong>Livno · Lipa · Čuklić</strong> · 1768 zählte der Haushalt von Filip Tandarić in Lipa acht Personen. Sein Sohn Jakov Filipov wurde 1754 in Čuklić geboren. Eine direkte Verbindung der Zweige aus Livno und Ričice ist nicht belegt.</p><p id="bih-sarajevo"><strong>Sarajevo</strong> · Eine vierköpfige Familie.</p><p id="bih-posusje"><strong>Posušje</strong> · In Antes Zweig sind zwei Familien und eine weitere Person verzeichnet.</p></div></details>
+<details id="europske-drzave" name="journey"><summary>5. Weitere europäische Länder</summary><div><div class="scroll"><table><thead><tr><th scope="col">Land</th><th scope="col">Familienaufzeichnungen</th></tr></thead><tbody><tr id="eu-njemacka"><th scope="row">Deutschland</th><td>München – 1 Familie, 2 Personen. Bielefeld – 2 Familien, 7 Personen. Bei 25 Einträgen fehlt der Ortsname.</td></tr><tr id="eu-austrija"><th scope="row">Österreich</th><td>Wien – 5 Personen, eine Familie und eine einzeln erfasste Person.</td></tr><tr id="eu-slovenija"><th scope="row">Slowenien</th><td>Velenje – 2 Familien, 8 Personen.</td></tr><tr id="eu-poljska"><th scope="row">Polen</th><td>Częstochowa – 1 Familienmitglied.</td></tr><tr id="eu-budimpesta"><th scope="row">Ungarn</th><td>Budapest – 1 Familienmitglied.</td></tr><tr id="izvan-eu-svicarska"><th scope="row">Schweiz</th><td>1 Familie aus Antes Zweig.</td></tr><tr id="izvan-eu-uk"><th scope="row">Vereinigtes Königreich</th><td>London – 1 Familie, 4 Personen.</td></tr><tr id="izvan-eu-srbija"><th scope="row">Serbien</th><td>Nach dem Ersten Weltkrieg zog ein Angehöriger von Antes Zweig hierher.</td></tr></tbody></table></div></div></details>
+<details id="kontinenti" name="journey"><summary>6. Nordamerika</summary><div><p id="kontinenti-kanada"><strong>Kanada</strong> · Drei Haushalte mit sieben Personen im Jahr 2026.</p><p id="kontinenti-sad"><strong>USA · New Jersey</strong> · Eine vierköpfige Familie.</p></div></details>
+</div></article></main>
+<script>(() => {
+ const root = document.querySelector('.journey');
+ const aliases = {"hr-ricice": "ricice", "bih-zavelim": "zavelim", "bih-tandare": "zavelim", "bih-duvno": "duvno-livno", "bih-kongora": "duvno-livno", "bih-lipa": "bih-livno", "bih-brojnost": "bih", "tandare-kanada": "kontinenti-kanada", "tandare-usa": "kontinenti-sad", "prekomorske-migracije": "kontinenti", "prekomorska-odredista": "kontinenti", "rasprostranjenost-kroz-vrijeme": "hrvatska", "tablica-1948": "mjesta", "tablica-2008": "mjesta", "brojnost-hr": "hrvatska", "usporedba": "hrvatska", "osm1-hr-title": "ricice-prikazi-title", "osm2-hr-title": "mjesta", "izvan-eu-london": "izvan-eu-uk", "imotska-krajina": "hr-imotski", "eu-munchen": "eu-njemacka", "eu-bielefeld": "eu-njemacka", "eu-bec": "eu-austrija", "eu-velenje": "eu-slovenija", "eu-czestochowa": "eu-poljska", "eu": "europske-drzave", "izvan-eu": "europske-drzave", "hr": "hrvatska", "podrucje-imotska-krajina": "hr-imotski", "podrucje-zagreb": "hr-zagreb-grad", "podrucje-split": "hr-split-grad", "podrucje-bjelovar": "hr-bjelovar-grad", "podrucje-djakovo": "hr-djakovo-grad", "podrucje-pozega": "hr-kutjevo", "podrucje-slavonija": "hr-slavonski-brod", "podrucje-podravina": "hr-drnje", "podrucje-banovina": "hr-sisak", "podrucje-primorje": "hr-rijeka", "podrucje-zadar": "hr-gornji-karin"};
+ function openTarget(){
+  const key=location.hash.slice(1);
+  if (!key) return;
+  const target=document.getElementById(aliases[key] || key);
+  if (!target || !root.contains(target)) return;
+  for(let n=target;n!==root;n=n.parentElement) if(n.tagName==='DETAILS') n.open=true;
+  requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));
+ }
+ root.addEventListener('toggle',event=>{
+  const selected=event.target;
+  if(selected.parentElement!==root || !selected.open) return;
+  for(const node of root.children) if(node!==selected && node.open) node.open=false;
+  if (selected.getBoundingClientRect().top<60) selected.scrollIntoView({block:'start'});
+ },true);
+ window.addEventListener('hashchange',openTarget);
+ openTarget();
+})();</script>
+</body></html>

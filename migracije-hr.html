@@ -25,12 +25,9 @@
 
 <link rel="stylesheet" href="../tandara-common/css/site-shell.css?v=20261215-mobile">
 <link rel="stylesheet" href="../tandara-common/css/subpages-content.css?v=20261023-3">
-<link rel="stylesheet" href="../tandara-common/css/migration-map.css?v=20260917-1">
 
-<link rel="stylesheet"
-href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-crossorigin="anonymous">
+
+
 
 <script defer src="../tandara-common/js/site-shell.js?v=20261126-de-diagram-1"></script>
 <style id="migration-chapters-style">
@@ -45,127 +42,55 @@ h2,h3,h4,[id]{scroll-margin-top:1rem}
 .migration-photo-slot figcaption{font-size:.92em;line-height:1.35;margin-top:.4rem;font-style:italic}
 .migration-table-wrap{overflow-x:auto;max-width:100%}
 </style>
-<link rel="stylesheet" href="css/reading-guide-hr.css">
-<link rel="stylesheet" href="css/migration-nav.css?v=1">
-<script defer src="js/migration-nav.js?v=1"></script>
+
+
+
+<style>
+.journey{max-width:48rem;margin:auto}
+.journey details{padding:0;margin:0;border:0;border-bottom:1px solid #94846870;background:transparent}
+.journey details>summary{display:list-item;list-style-position:inside;padding:.8rem .35rem;cursor:pointer;font-size:1.08rem;line-height:1.45;font-weight:650;text-align:left}
+.journey summary::marker{color:#986d3a}
+.journey summary:hover,.journey details[open]>summary{background:#bd94501a}
+.journey details>div{padding:.35rem .5rem .85rem}
+.journey details details{border:0}
+.journey details details summary{font-size:.96rem;text-decoration:underline;text-underline-offset:.2em}
+.journey p{line-height:1.55;text-align:left;margin:.7rem 0}
+.journey .scroll{overflow-x:auto;padding:0}
+.journey table{width:100%;margin:.5rem 0;border-collapse:collapse;font-size:.95rem;min-width:0}
+.journey table :is(th,td){text-align:left;padding:.48rem .55rem;border:0;border-bottom:1px solid #92836c45;vertical-align:top;line-height:1.4;white-space:normal}
+.journey th[scope=row]{background:transparent;color:inherit;font-weight:600}
+.journey figure img{width:100%;height:auto}
+.journey [id]{scroll-margin-top:6rem}
+.journey tr:target,.journey p:target{background:#bc914320}
+@media(max-width:540px){.journey details>div{padding-inline:0}.journey table :is(th,td){padding:.4rem .23rem;font-size:.85rem;overflow-wrap:anywhere}.journey details>summary{font-size:1rem}}
+</style>
 </head><body translate="no" class="hr notranslate" data-site-root="./" data-author-image="slike/common-foto/jure.webp" data-page-hr="migracije-hr.html" data-page-en="migracije-en.html" data-page-de="migracije-de.html" data-page="migracije">
 <main class="content-page" data-site-content>
-<article class="content-card" data-root="#sadrzaj" data-home="Sadržaj migracija" data-local="Sadržaj migracija">
-<h1>Migracije i rasprostranjenost roda Tandara</h1>
-<p>Odaberite poglavlje. Strelica otkriva područja i mjesta. Za čitanje redom krenite od uvoda.</p><nav class="mig-index" id="sadrzaj" aria-label="Sadržaj migracija"><a href="migracije-00-hr.html">Uvod</a><details><summary>1. Povijesne migracije roda Tandara</summary><div><a href="migracije-01-hr.html">Otvori poglavlje – Povijesne migracije roda Tandara</a><a href="migracije-01-hr.html#ricice" id="ricice" data-alias="migracije-01-hr.html#ricice">1.1. Ričice – ishodište roda Tandara</a><a href="migracije-01-hr.html#imotska-krajina" id="imotska-krajina" data-alias="migracije-01-hr.html#imotska-krajina">1.2. Širenje u Imotskoj krajini</a><a href="migracije-01-hr.html#zavelim" id="zavelim" data-alias="migracije-01-hr.html#zavelim">1.3. Preseljenje iz Ričica u Zavelim</a><a href="migracije-01-hr.html#duvno-livno" id="duvno-livno" data-alias="migracije-01-hr.html#duvno-livno">1.4. Duvno i Livno</a><a href="migracije-01-hr.html#hrvatska" id="hrvatska" data-alias="migracije-01-hr.html#hrvatska">1.5. Drugi krajevi Hrvatske</a><a href="migracije-01-hr.html#europske-drzave" id="europske-drzave" data-alias="migracije-01-hr.html#europske-drzave">1.6. Iseljavanje u europske države</a><a href="migracije-01-hr.html#prekomorske-migracije" id="prekomorske-migracije" data-alias="migracije-01-hr.html#prekomorske-migracije">1.7. Iseljavanje na druge kontinente</a><a href="migracije-01-hr.html#ricice-prikazi-title" id="ricice-prikazi-title" data-alias="migracije-01-hr.html#ricice-prikazi-title">Katastarska karta Ričica iz 1835.</a></div></details><details><summary>2. Rasprostranjenost u Hrvatskoj</summary><div><a href="migracije-02-hr.html">Otvori poglavlje – Rasprostranjenost u Hrvatskoj</a><details><summary>2.1. Imotska krajina</summary><div><a href="migracije-02-hr.html#podrucje-imotska-krajina">Pregled – Imotska krajina</a><a href="migracije-02-hr.html#hr-ricice">2.1.1. Ričice</a><a href="migracije-02-hr.html#hr-imotski">2.1.2. Imotski</a></div></details><details><summary>2.2. Zagreb i okolica</summary><div><a href="migracije-02-hr.html#podrucje-zagreb">Pregled – Zagreb i okolica</a><a href="migracije-02-hr.html#hr-zagreb-grad">2.2.1. Zagreb</a><a href="migracije-02-hr.html#hr-sesvete">2.2.2. Sesvete</a><a href="migracije-02-hr.html#hr-dugo-selo">2.2.3. Dugo Selo</a><a href="migracije-02-hr.html#hr-kozinscak">2.2.4. Kozinščak kod Dugog Sela</a></div></details><details><summary>2.3. Split, okolica i otoci</summary><div><a href="migracije-02-hr.html#podrucje-split">Pregled – Split, okolica i otoci</a><a href="migracije-02-hr.html#hr-split-grad">2.3.1. Split</a><a href="migracije-02-hr.html#hr-stobrec">2.3.2. Stobreč</a><a href="migracije-02-hr.html#hr-kamen">2.3.3. Kamen kod Splita</a><a href="migracije-02-hr.html#hr-podstrana">2.3.4. Podstrana</a><a href="migracije-02-hr.html#hr-kastel-stari">2.3.5. Kaštel Stari</a></div></details><details><summary>2.4. Bjelovar i okolica</summary><div><a href="migracije-02-hr.html#podrucje-bjelovar">Pregled – Bjelovar i okolica</a><a href="migracije-02-hr.html#hr-bjelovar-grad">2.4.1. Bjelovar</a><a href="migracije-02-hr.html#hr-predavac">2.4.2. Predavac</a><a href="migracije-02-hr.html#hr-klokocevac">2.4.3. Klokočevac</a><a href="migracije-02-hr.html#hr-prgomelj">2.4.4. Prgomelj kod Bjelovara</a><a href="migracije-02-hr.html#hr-martinec">2.4.5. Martinec kod Čazme</a></div></details><details><summary>2.5. Đakovo i okolica</summary><div><a href="migracije-02-hr.html#podrucje-djakovo">Pregled – Đakovo i okolica</a><a href="migracije-02-hr.html#hr-djakovo-grad">2.5.1. Đakovo</a><a href="migracije-02-hr.html#hr-strizivojna">2.5.2. Strizivojna</a><a href="migracije-02-hr.html#hr-vrpolje">2.5.3. Vrpolje</a></div></details><details><summary>2.6. Požeški kraj</summary><div><a href="migracije-02-hr.html#podrucje-pozega">Pregled – Požeški kraj</a><a href="migracije-02-hr.html#hr-kutjevo">2.6.1. Kutjevo</a><a href="migracije-02-hr.html#hr-bektez">2.6.2. Bektež kod Kutjeva</a></div></details><details><summary>2.7. Slavonija i Srijem</summary><div><a href="migracije-02-hr.html#podrucje-slavonija">Pregled – Slavonija i Srijem</a><a href="migracije-02-hr.html#hr-slavonski-brod">2.7.1. Slavonski Brod</a><a href="migracije-02-hr.html#hr-slatina">2.7.2. Slatina</a><a href="migracije-02-hr.html#hr-vinkovci">2.7.3. Vinkovci</a><a href="migracije-02-hr.html#hr-vukovar">2.7.4. Vukovar</a><a href="migracije-02-hr.html#hr-nustar">2.7.6. Nuštar</a></div></details><details><summary>2.8. Podravina i sjeverna Hrvatska</summary><div><a href="migracije-02-hr.html#podrucje-podravina">Pregled – Podravina i sjeverna Hrvatska</a><a href="migracije-02-hr.html#hr-drnje">2.8.1. Drnje</a><a href="migracije-02-hr.html#hr-krizevci">2.8.2. Križevci</a><a href="migracije-02-hr.html#hr-ivanec">2.8.3. Ivanec</a></div></details><details><summary>2.9. Banovina</summary><div><a href="migracije-02-hr.html#podrucje-banovina">Pregled – Banovina</a><a href="migracije-02-hr.html#hr-sisak">2.9.1. Sisak</a></div></details><details><summary>2.10. Kvarner i Primorje</summary><div><a href="migracije-02-hr.html#podrucje-primorje">Pregled – Kvarner i Primorje</a><a href="migracije-02-hr.html#hr-rijeka">2.10.1. Rijeka</a><a href="migracije-02-hr.html#hr-punat">2.10.2. Punat</a><a href="migracije-02-hr.html#hr-stinica">2.10.3. Stinica kod Senja</a></div></details><details><summary>2.11. Zadarsko područje</summary><div><a href="migracije-02-hr.html#podrucje-zadar">Pregled – Zadarsko područje</a><a href="migracije-02-hr.html#hr-gornji-karin">2.11.1. Gornji Karin kod Obrovca</a></div></details><a href="migracije-02-hr.html#brojnost-hr">2.12. Brojnost i karta rasprostranjenosti</a></div></details><details><summary>3. Bosna i Hercegovina</summary><div><a href="migracije-03-hr.html">Otvori poglavlje – Bosna i Hercegovina</a><a href="migracije-03-hr.html#bih-zavelim">3.1. Zavelim i zaselak Tandare</a><a href="migracije-03-hr.html#bih-posusje">3.2. Posušje i okolica</a><a href="migracije-03-hr.html#bih-duvno">3.3. Tomislavgrad i Duvanjski kraj</a><a href="migracije-03-hr.html#bih-livno">3.4. Livno i Livanjski kraj</a><a href="migracije-03-hr.html#bih-sarajevo">3.5. Sarajevo</a><a href="migracije-03-hr.html#bih-ostalo">3.6. Ostala mjesta u Bosni i Hercegovini</a><a href="migracije-03-hr.html#bih-brojnost">3.7. Brojnost i karta rasprostranjenosti</a></div></details><details><summary>4. Ostale države Europske unije</summary><div><a href="migracije-04-hr.html">Otvori poglavlje – Ostale države Europske unije</a><a href="migracije-04-hr.html#eu-njemacka">4.1. Njemačka</a><a href="migracije-04-hr.html#eu-austrija">4.2. Austrija</a><a href="migracije-04-hr.html#eu-slovenija">4.3. Slovenija</a><a href="migracije-04-hr.html#eu-poljska">4.4. Poljska</a><a href="migracije-04-hr.html#eu-ostalo">4.5. Ostale države Europske unije</a><a href="migracije-04-hr.html#eu-brojnost">4.6. Brojnost i karta rasprostranjenosti</a></div></details><details><summary>5. Europa izvan Europske unije</summary><div><a href="migracije-05-hr.html">Otvori poglavlje – Europa izvan Europske unije</a><a href="migracije-05-hr.html#izvan-eu-svicarska">5.1. Švicarska</a><a href="migracije-05-hr.html#izvan-eu-uk">5.2. Ujedinjeno Kraljevstvo</a><a href="migracije-05-hr.html#izvan-eu-srbija">5.3. Srbija</a><a href="migracije-05-hr.html#izvan-eu-ostalo">5.4. Ostale europske države izvan EU</a><a href="migracije-05-hr.html#izvan-eu-brojnost">5.5. Brojnost i karta rasprostranjenosti</a></div></details><details><summary>6. Ostali kontinenti</summary><div><a href="migracije-06-hr.html" id="prekomorska-odredista" data-alias="migracije-06-hr.html">Otvori poglavlje – Ostali kontinenti</a><details><summary>6.1. Sjeverna Amerika</summary><div><a href="migracije-06-hr.html#kontinenti-sjeverna-amerika">Pregled – Sjeverna Amerika</a><a href="migracije-06-hr.html#kontinenti-kanada" id="tandare-kanada" data-alias="migracije-06-hr.html#kontinenti-kanada">6.1.1. Kanada</a><a href="migracije-06-hr.html#kontinenti-sad" id="tandare-usa" data-alias="migracije-06-hr.html#kontinenti-sad">6.1.2. Sjedinjene Američke Države</a></div></details><a href="migracije-06-hr.html#kontinenti-juzna-amerika">6.2. Južna Amerika</a><a href="migracije-06-hr.html#kontinenti-australija" id="tandare-australija" data-alias="migracije-06-hr.html#kontinenti-australija">6.3. Australija i Oceanija</a><a href="migracije-06-hr.html#kontinenti-afrika">6.4. Afrika</a><a href="migracije-06-hr.html#kontinenti-azija">6.5. Azija</a><a href="migracije-06-hr.html#kontinenti-brojnost">6.6. Brojnost i karta rasprostranjenosti</a></div></details><a href="#rasprostranjenost-kroz-vrijeme">7. Brojnost i promjene kroz povijest</a><a href="#karte">8. Zemljopisne karte rasprostranjenosti</a><a href="#provjera-migracija">9. Izvori i pouzdanost podataka</a><a href="#zakljucak">10. Zaključak</a></nav><section class="reading-guide">
-<h2 id="rasprostranjenost-kroz-vrijeme" data-mig="Brojnost i promjene kroz povijest">7. Brojnost i promjene kroz povijest</h2>
-<p>Za usporedbu treba razlikovati kućanstva, članove obitelji i nositelje prezimena. Podaci iz različitih izvora ne mogu se izravno oduzimati.</p>
-<div class="guide-scroll"><table><thead><tr><th>Godina</th><th>Što pregled obuhvaća</th><th>Više</th></tr></thead><tbody>
-<tr><td>1725.</td><td>Najstariji poznati zapis kućanstva u Netrubu.</td><td><a href="migracije-01-hr.html#ricice">Netrub i Ričice</a></td></tr>
-<tr><td>1806. i 1819.</td><td>Župni popisi i kućanstva u Ričicama i Zavelimu.</td><td><a href="migracije-01-hr.html#zavelim">Ričice i Zavelim</a></td></tr>
-<tr><td>1948.</td><td>Arhivski pregled obitelji i članova u Hrvatskoj.</td><td><a href="migracije-01-hr.html#tablica-1948">Tablica po mjestima 1948.</a></td></tr>
-<tr><td>2008.</td><td>Pregled članova obitelji u Hrvatskoj.</td><td><a href="migracije-02-hr.html#tablica-2008">Tablica po mjestima 2008.</a></td></tr>
-<tr><td>2021.</td><td>Popis stanovništva broji nositelje prezimena.</td><td><a href="https://web.dzs.hr/app/imena21/default.aspx">DZS</a> · <a href="migracije-02-hr.html#usporedba">Popis 2021. i usporedba</a></td></tr>
-<tr><td>2026.</td><td>Radna procjena Digitalnog arhiva, uz napomenu o obuhvatu.</td><td><a href="migracije-02-hr.html#usporedba">Procjena za 2026.</a></td></tr></tbody></table></div>
-<p class="guide-note">Novije procjene arhiva imaju drukčiji obuhvat. Njihovu metodologiju i datum treba navesti uz svaku procjenu.</p>
-</section>
-<section class="reading-guide" aria-labelledby="osm3-hr-title">
-<h2 id="karte" data-mig="Zemljopisne karte rasprostranjenosti">8. Zemljopisne karte rasprostranjenosti</h2><nav class="mig-index" id="popis-karata" aria-label="Sadržaj migracija"><a href="migracije-01-hr.html#osm1-hr-title" id="osm1-hr-title" data-alias="migracije-01-hr.html#osm1-hr-title">Ričice i Zavelim</a><a href="migracije-02-hr.html#osm2-hr-title">Hrvatska</a><a href="migracije-03-hr.html#osm-bih-title">Bosna i Hercegovina</a><a href="migracije-04-hr.html#osm-eu-title">Ostale države EU-a</a><a href="migracije-05-hr.html#osm-izvan-eu-title">Europa izvan EU-a</a><a href="migracije-06-hr.html#osm-kontinenti-title">Ostali kontinenti</a><a href="#osm3-hr-title">Svijet</a></nav><h3 id="osm3-hr-title">OpenStreetMap – svjetski pregled</h3>
-<p>Oznake su približna središta država. Ne prikazuju adrese ni broj članova pojedinih obitelji.</p>
-<div id="tandara-world-map" class="migration-map" role="region" aria-label="Pregled država"></div>
-</section>
-<section class="reading-guide"><h2 id="provjera-migracija" data-mig="Izvori i pouzdanost podataka">9. Izvori i pouzdanost podataka</h2>
-<p>Uspoređuju se matične knjige, popisi, katastarski zapisi i obiteljska predaja. Nepotvrđenu vezu potrebno je dodatno istražiti.</p>
-<h2 id="povezanost">Povezane teme</h2><p><a href="podrijetlo-hr.html">Podrijetlo prezimena</a> · <a href="rodoslovlje-hr.html">Rodoslovlje</a> · <a href="zivot-09-hr.html#odlazak-sa-zemlje-i-trazenje-novih-izvora-prihoda">Život i pritisak na zemlju</a></p>
-<h2 id="zakljucak" data-mig="Zaključak">10. Zaključak</h2><p>Za pojedinosti pratite poveznicu uz razdoblje ili područje.</p></section>
-<nav class="mig-steps"><a href="#sadrzaj">Sadržaj migracija</a></nav></article>
-</main>
-
-<script
-src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-crossorigin="anonymous"></script>
-
-<script>
-window.TandaraMigrationConfig = {
-  "maps": [
-    {
-      "key": "world",
-      "id": "tandara-world-map",
-      "center": [
-        43,
-        16
-      ],
-      "zoom": 3,
-      "fitBoundsPadding": 0.1,
-      "markers": [
-        [
-          45.1,
-          15.2,
-          "<b>Hrvatska</b><br>Pregled područja u arhivu."
-        ],
-        [
-          44.2,
-          17.8,
-          "<b>Bosna i Hercegovina</b><br>Pregled područja u arhivu."
-        ],
-        [
-          51.2,
-          10.4,
-          "<b>Njemačka</b><br>Pregled područja u arhivu."
-        ],
-        [
-          47.6,
-          14.1,
-          "<b>Austrija</b><br>Pregled područja u arhivu."
-        ],
-        [
-          54.5,
-          -2.5,
-          "<b>Ujedinjeno Kraljevstvo</b><br>Pregled područja u arhivu."
-        ],
-        [
-          56,
-          -106,
-          "<b>Kanada</b><br>3 obitelji · 7 članova"
-        ],
-        [
-          39,
-          -98,
-          "<b>Sjedinjene Američke Države</b><br>Pregled područja u arhivu."
-        ],
-        [
-          46.1,
-          14.8,
-          "<b>Slovenija</b><br>Pregled područja u arhivu."
-        ],
-        [
-          46.8,
-          8.2,
-          "<b>Švicarska</b><br>Pregled područja u arhivu."
-        ],
-        [
-          52.1,
-          19.1,
-          "<b>Poljska</b><br>Pregled područja u arhivu."
-        ],
-        [
-          47.2,
-          19.5,
-          "<b>Mađarska</b><br>Pregled područja u arhivu."
-        ],
-        [
-          44.0,
-          21.0,
-          "<b>Srbija</b><br>Povijesni tragovi u arhivu."
-        ],
-        [
-          -25,
-          134,
-          "<b>Australija</b><br>Nepotvrđen obiteljski trag."
-        ]
-      ]
-    }
-  ]
-};
-</script>
-
-<script src="../tandara-common/js/migration-map.js?v=20260917-1"></script>
-
-</body>
-</html>
+<article class="content-card"><h1>Migracije i rasprostranjenost roda Tandara</h1><div class="journey"><details id="ricice" name="journey" open><summary>1. Ričice kroz stoljeća</summary><div><div class="scroll"><table><thead><tr><th scope="col">Godina</th><th scope="col">Kućanstva u Ričicama</th><th scope="col">Članovi</th></tr></thead><tbody><tr id="r1725"><th scope="row">1725.</th><td>Ivan Tandarić (Netrub)</td><td>3</td></tr><tr id="r1739"><th scope="row">1739.</th><td>Ivan Tandara</td><td>9</td></tr><tr id="r1754"><th scope="row">1754.</th><td>Ivan Tandara</td><td>9</td></tr><tr id="r1806"><th scope="row">1806.</th><td>Petar Tandarić (9), Ante Tandarić (7), Mate Tandarić (6)</td><td>22</td></tr><tr id="r1819"><th scope="row">1819.</th><td>Filip Antin (7), Ivan Matin (3)</td><td>10</td></tr><tr id="r1948"><th scope="row">1948.</th><td>12 obitelji</td><td>69</td></tr><tr id="r2008"><th scope="row">2008.</th><td>8 obitelji</td><td>35</td></tr></tbody></table></div><details id="ricice-prikazi-title"><summary>Fotografije i katastar iz 1835.</summary><figure><img loading="lazy" src="https://tandarajure-crypto.github.io/tandara-common/slike/ricice/ricice1.jpg" alt="Ričice i Zeleno jezero"><figcaption>Ričice i Zeleno jezero</figcaption></figure><figure><img loading="lazy" src="https://tandarajure-crypto.github.io/tandara-common/slike/ricice/ricice5.jpg" alt="Zima"><figcaption>Zima</figcaption></figure><figure><img loading="lazy" src="https://tandarajure-crypto.github.io/tandara-common/slike/ricice/ricice6.jpg" alt="Ljeto"><figcaption>Ljeto</figcaption></figure><figure><img loading="lazy" src="netrub-1835.webp" alt="Netrub, 1835."><figcaption>Netrub, 1835.</figcaption></figure><figure><img loading="lazy" src="ricice-katastar-1835-karta.webp" alt="Ričice, 1835."><figcaption>Ričice, 1835.</figcaption></figure></details></div></details>
+<details id="hrvatska" name="journey"><summary>2. Rasprostranjenost u Hrvatskoj</summary><div><div class="scroll"><table><thead><tr><th scope="col">Godina</th><th scope="col">Naselja</th><th scope="col">Obitelji</th><th scope="col">Članovi</th></tr></thead><tbody><tr id="hr1948"><th scope="row">1948.</th><td>9</td><td>21</td><td>107</td></tr><tr id="hr2008"><th scope="row">2008.</th><td>32</td><td>104</td><td>317</td></tr></tbody></table></div><p>Prema popisu Državnog zavoda za statistiku iz 2021. u Hrvatskoj je živjelo 286 osoba s prezimenom Tandara. Obiteljski pregledi uključuju i članove s drugim prezimenima.</p><p>Radna procjena obiteljskog arhiva za 2026. obuhvaća više od 105 obitelji i više od 330 osoba u Hrvatskoj.</p><details id="mjesta"><summary>Ostala naselja po godinama</summary><p>Obitelji / članovi · Crtica označava da nema podatka.</p><div class="scroll"><table><thead><tr><th scope="col">Mjesto</th><th scope="col">1948</th><th scope="col">2008</th></tr></thead><tbody><tr id="hr-bektez"><th scope="row">Bektež kod Kutjeva</th><td>1 / 5</td><td>2 / 3</td></tr><tr id="hr-bjelovar-grad"><th scope="row">Bjelovar</th><td>—</td><td>5 / 13</td></tr><tr id="hr-drnje"><th scope="row">Drnje</th><td>—</td><td>1 / 2</td></tr><tr id="hr-dugo-selo"><th scope="row">Dugo Selo</th><td>—</td><td>1 / 2</td></tr><tr id="hr-djakovo-grad"><th scope="row">Đakovo</th><td>—</td><td>7 / 22</td></tr><tr id="hr-gornji-karin"><th scope="row">Gornji Karin kod Obrovca</th><td>—</td><td>1 / 1</td></tr><tr id="hr-imotski"><th scope="row">Imotski</th><td>—</td><td>1 / 3</td></tr><tr id="hr-ivanec"><th scope="row">Ivanec</th><td>—</td><td>1 / 3</td></tr><tr id="hr-kamen"><th scope="row">Kamen kod Splita</th><td>—</td><td>1 / 3</td></tr><tr id="hr-kastel-stari"><th scope="row">Kaštel Stari</th><td>—</td><td>2 / 5</td></tr><tr id="hr-klokocevac"><th scope="row">Klokočevac</th><td>—</td><td>3 / 11</td></tr><tr id="hr-kozinscak"><th scope="row">Kozinščak kod Dugog Sela</th><td>—</td><td>1 / 5</td></tr><tr id="hr-krizevci"><th scope="row">Križevci</th><td>—</td><td>1 / 4</td></tr><tr id="hr-kutjevo"><th scope="row">Kutjevo</th><td>1 / 4</td><td>2 / 7</td></tr><tr id="hr-martinec"><th scope="row">Martinec kod Čazme</th><td>— / 2</td><td>—</td></tr><tr id="hr-nustar"><th scope="row">Nuštar</th><td>—</td><td>1 / 1</td></tr><tr id="hr-podstrana"><th scope="row">Podstrana</th><td>—</td><td>3 / 11</td></tr><tr id="hr-predavac"><th scope="row">Predavac</th><td>—</td><td>9 / 25</td></tr><tr id="hr-prgomelj"><th scope="row">Prgomelj kod Bjelovara</th><td>1 / 8</td><td>—</td></tr><tr id="hr-punat"><th scope="row">Punat</th><td>—</td><td>1 / 2</td></tr><tr id="hr-rijeka"><th scope="row">Rijeka</th><td>—</td><td>1 / 1</td></tr><tr id="hr-sesvete"><th scope="row">Sesvete</th><td>—</td><td>1 / 3</td></tr><tr id="hr-sisak"><th scope="row">Sisak</th><td>—</td><td>2 / 5</td></tr><tr id="hr-slatina"><th scope="row">Slatina</th><td>1 / 8</td><td>1 / 1</td></tr><tr id="hr-slavonski-brod"><th scope="row">Slavonski Brod</th><td>—</td><td>1 / 1</td></tr><tr id="hr-split-grad"><th scope="row">Split</th><td>1 / 1</td><td>11 / 35</td></tr><tr id="hr-stinica"><th scope="row">Stinica kod Senja</th><td>—</td><td>1 / 2</td></tr><tr id="hr-stobrec"><th scope="row">Stobreč</th><td>—</td><td>5 / 20</td></tr><tr id="hr-strizivojna"><th scope="row">Strizivojna</th><td>1 / 5</td><td>2 / 5</td></tr><tr id="hr-vinkovci"><th scope="row">Vinkovci</th><td>—</td><td>1 / 4</td></tr><tr id="hr-vrpolje"><th scope="row">Vrpolje</th><td>—</td><td>1 / 4</td></tr><tr id="hr-vukovar"><th scope="row">Vukovar</th><td>—</td><td>2 / 5</td></tr><tr id="hr-zagreb-grad"><th scope="row">Zagreb</th><td>3 / 5</td><td>24 / 73</td></tr></tbody></table></div></details></div></details>
+<details id="zavelim" name="journey"><summary>3. Zavelim – dvije obitelji 1819.</summary><div><p>Između župnih popisa 1806. i 1819. dvije su se obitelji iz Ričica preselile u Zavelim. Godine 1819. imale su ukupno 17 ukućana. Uz obje je zapisano „Svi u Turskoj”.</p><p id="k120"><strong>120. Ante Antin i Matija rođ. Jukić</strong> · 8 ukućana, roditelji i šestero djece.</p><p>Rodoslovlje bilježi sedmero djece rođene do 1819. Nije utvrđeno kojih je šestero bilo u popisu.</p><p>Pera (1802.), Ruža (1804.), Antica I. (1807.), Iva (1808.), Lovro (1811.), Antica II. (1814.), Mijo (1818.).</p><p id="k121"><strong>121. Martin Petrov i Ruža rođ. Lekić</strong> · 9 ukućana. Uz roditelje su živjeli njihovi sinovi Ivan (1807.), Jure (1811.), Mijo (1814.) i Grgo (1818.), Martinova majka Jela te Iva i Šimun, djeca njegova pokojnog brata Grge.</p><details id="foto-zavelim"><summary>Fotografija zaseoka</summary><figure><img loading="lazy" src="https://tandarajure-crypto.github.io/tandara-common/slike/common-foto/zavelim.jpg" alt="Tandare, Zavelim"><figcaption>Tandare, Zavelim</figcaption></figure></details></div></details>
+<details id="bih" name="journey"><summary>4. Ostala mjesta u Bosni i Hercegovini</summary><div><p id="duvno-livno"><strong>Duvno · Kongora</strong> · U biskupskom popisu iz 1741.–1743. kućanstvo Nikole Tandarića brojilo je sedam članova, a kućanstvo Grge Tandarića tri. Veza tih obitelji s ričičkom granom nije potvrđena.</p><p id="bih-livno"><strong>Livno · Lipa · Čuklić</strong> · U Lipi je 1768. zabilježena obitelj Filipa Tandarića s osam članova. Njegov sin Jakov Filipov rođen je 1754. u Čukliću. Izravna veza livanjske i ričičke grane nije dokazana.</p><p id="bih-sarajevo"><strong>Sarajevo</strong> · Jedna obitelj s četiri člana.</p><p id="bih-posusje"><strong>Posušje</strong> · U Antinoj grani zabilježene su dvije obitelji i još jedan član roda.</p></div></details>
+<details id="europske-drzave" name="journey"><summary>5. Ostale europske zemlje</summary><div><div class="scroll"><table><thead><tr><th scope="col">Država</th><th scope="col">Obiteljski zapisi</th></tr></thead><tbody><tr id="eu-njemacka"><th scope="row">Njemačka</th><td>München – 1 obitelj, 2 člana. Bielefeld – 2 obitelji, 7 članova. Za 25 osoba grad nije naveden.</td></tr><tr id="eu-austrija"><th scope="row">Austrija</th><td>Beč – 5 osoba, od toga jedna obitelj i jedan zasebno evidentiran član.</td></tr><tr id="eu-slovenija"><th scope="row">Slovenija</th><td>Velenje – 2 obitelji, 8 članova.</td></tr><tr id="eu-poljska"><th scope="row">Poljska</th><td>Częstochowa – 1 član roda.</td></tr><tr id="eu-budimpesta"><th scope="row">Mađarska</th><td>Budimpešta – 1 član roda.</td></tr><tr id="izvan-eu-svicarska"><th scope="row">Švicarska</th><td>1 obitelj iz Antine grane.</td></tr><tr id="izvan-eu-uk"><th scope="row">Ujedinjeno Kraljevstvo</th><td>London – 1 obitelj, 4 člana.</td></tr><tr id="izvan-eu-srbija"><th scope="row">Srbija</th><td>Nakon Prvoga svjetskog rata doselio se jedan član Antine grane.</td></tr></tbody></table></div></div></details>
+<details id="kontinenti" name="journey"><summary>6. Sjeverna Amerika</summary><div><p id="kontinenti-kanada"><strong>Kanada</strong> · Tri kućanstva sa sedam članova 2026. godine.</p><p id="kontinenti-sad"><strong>SAD · New Jersey</strong> · Jedna obitelj s četiri člana.</p></div></details>
+</div></article></main>
+<script>(() => {
+ const root = document.querySelector('.journey');
+ const aliases = {"hr-ricice": "ricice", "bih-zavelim": "zavelim", "bih-tandare": "zavelim", "bih-duvno": "duvno-livno", "bih-kongora": "duvno-livno", "bih-lipa": "bih-livno", "bih-brojnost": "bih", "tandare-kanada": "kontinenti-kanada", "tandare-usa": "kontinenti-sad", "prekomorske-migracije": "kontinenti", "prekomorska-odredista": "kontinenti", "rasprostranjenost-kroz-vrijeme": "hrvatska", "tablica-1948": "mjesta", "tablica-2008": "mjesta", "brojnost-hr": "hrvatska", "usporedba": "hrvatska", "osm1-hr-title": "ricice-prikazi-title", "osm2-hr-title": "mjesta", "izvan-eu-london": "izvan-eu-uk", "imotska-krajina": "hr-imotski", "eu-munchen": "eu-njemacka", "eu-bielefeld": "eu-njemacka", "eu-bec": "eu-austrija", "eu-velenje": "eu-slovenija", "eu-czestochowa": "eu-poljska", "eu": "europske-drzave", "izvan-eu": "europske-drzave", "hr": "hrvatska", "podrucje-imotska-krajina": "hr-imotski", "podrucje-zagreb": "hr-zagreb-grad", "podrucje-split": "hr-split-grad", "podrucje-bjelovar": "hr-bjelovar-grad", "podrucje-djakovo": "hr-djakovo-grad", "podrucje-pozega": "hr-kutjevo", "podrucje-slavonija": "hr-slavonski-brod", "podrucje-podravina": "hr-drnje", "podrucje-banovina": "hr-sisak", "podrucje-primorje": "hr-rijeka", "podrucje-zadar": "hr-gornji-karin"};
+ function openTarget(){
+  const key=location.hash.slice(1);
+  if (!key) return;
+  const target=document.getElementById(aliases[key] || key);
+  if (!target || !root.contains(target)) return;
+  for(let n=target;n!==root;n=n.parentElement) if(n.tagName==='DETAILS') n.open=true;
+  requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));
+ }
+ root.addEventListener('toggle',event=>{
+  const selected=event.target;
+  if(selected.parentElement!==root || !selected.open) return;
+  for(const node of root.children) if(node!==selected && node.open) node.open=false;
+  if (selected.getBoundingClientRect().top<60) selected.scrollIntoView({block:'start'});
+ },true);
+ window.addEventListener('hashchange',openTarget);
+ openTarget();
+})();</script>
+</body></html>
