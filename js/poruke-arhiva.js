@@ -1,1 +1,48 @@
-(()=>{"use strict";const root=document.querySelector("[data-message-archive]");if(!root)return;const lang=document.documentElement.lang;const t=JSON.parse(document.getElementById("message-labels").textContent);const pick=v=>typeof v==="string"?v:v?.[lang]||v?.hr||"";const el=(tag,txt)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;return e};function card(x){const a=el("article");a.className="message-entry";a.append(el("h3",pick(x.title)));if(x.publishedAt){const d=el("time",new Intl.DateTimeFormat(lang,{dateStyle:"long",timeZone:"Europe/Zagreb"}).format(new Date(x.publishedAt)));d.dateTime=x.publishedAt;a.append(d)}if(x.permanent)a.append(el("p",t.permanent));if(x.publishedAt&&Date.parse(x.publishedAt)>Date.now())a.append(el("p",({hr:"Nadolazeći blagdan",en:"Upcoming celebration",de:"Bevorstehender Feiertag"})[lang]));const src=pick(x.image);if(src){const u=new URL(src,location.href);if(u.protocol==="https:"&&u.hostname==="tandarajure-crypto.github.io"){const link=el("a");link.href=u.href;link.target="_blank";link.rel="noopener";const img=el("img");img.src=u.href;img.alt=pick(x.imageAlt)||pick(x.title);img.loading="lazy";link.append(img);a.append(link)}}if(pick(x.message))a.append(el("p",pick(x.message)));if(x.author)a.append(el("p",x.author));return a}fetch("poruke-arhiva.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{const now=Date.now();const all=data.entries.slice().sort((a,b)=>(b.publishedAt||"").localeCompare(a.publishedAt||""));const list=all.filter(x=>x.publishedAt==null||Date.parse(x.publishedAt)<=now);const active=x=>x.permanent||(!x.validUntil||Date.parse(x.validUntil)>now);const fill=(id,items)=>{const target=document.getElementById(id);target.replaceChildren();if(!items.length)target.append(el("p",t.empty));else items.forEach(x=>target.append(card(x)))};fill("current-messages",list.filter(x=>active(x)&&x.showInCurrent!==false));for(const cat of ["religious","national","birthday","family","memory"])fill("category-"+cat,(cat==="religious"?all:list).filter(x=>x.category===cat));const archive=document.getElementById("past-messages");archive.replaceChildren();const past=list.filter(x=>!active(x));if(!past.length)archive.append(el("p",t.empty));const groups=new Map();for(const x of past){const y=x.publishedAt?new Intl.DateTimeFormat("en",{year:"numeric",timeZone:"Europe/Zagreb"}).format(new Date(x.publishedAt)):t.unknown;if(!groups.has(y))groups.set(y,[]);groups.get(y).push(x)}for(const [year,items] of groups){const d=el("details");d.open=true;d.append(el("summary",year));items.forEach(x=>d.append(card(x)));archive.append(d)}}).catch(()=>{root.querySelectorAll("[data-message-list]").forEach(e=>e.textContent=t.error)})})();
+(()=>{"use strict";const root=document.querySelector("[data-message-archive]");if(!root)return;const lang=document.documentElement.lang;const t=JSON.parse(document.getElementById("message-labels").textContent);const pick=v=>typeof v==="string"?v:v?.[lang]||v?.hr||"";const el=(tag,txt)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;return e};function card(x,level="h3"){const a=el("article");a.className="message-entry";a.append(el(level,pick(x.title)));if(x.publishedAt){const d=el("time",new Intl.DateTimeFormat(lang,{dateStyle:"long",timeZone:"Europe/Zagreb"}).format(new Date(x.publishedAt)));d.dateTime=x.publishedAt;a.append(d)}if(x.permanent)a.append(el("p",t.permanent));const src=pick(x.image);if(src){const u=new URL(src,location.href);if(u.protocol==="https:"&&u.hostname==="tandarajure-crypto.github.io"){const link=el("a");link.href=u.href;link.target="_blank";link.rel="noopener";const img=el("img");img.src=u.href;img.alt=pick(x.imageAlt)||pick(x.title);img.loading="lazy";link.append(img);a.append(link)}}if(pick(x.message))a.append(el("p",pick(x.message)));if(x.author)a.append(el("p",x.author));return a}
+fetch("poruke-arhiva.json", {cache: "no-store"})
+  .then(response => {
+    if (!response.ok) throw Error();
+    return response.json();
+  })
+  .then(data => {
+    const now = Date.now();
+    const current = document.getElementById("current-messages");
+    const archive = document.getElementById("past-messages");
+    current.replaceChildren();
+    archive.replaceChildren();
+    const years = new Map();
+    const yearFormat = new Intl.DateTimeFormat("en", {year: "numeric", timeZone: "Europe/Zagreb"});
+    const entries = data.entries.slice().sort((a, b) =>
+      Number(!!b.permanent) - Number(!!a.permanent) ||
+      (b.publishedAt || "").localeCompare(a.publishedAt || "")
+    );
+    for (const entry of entries) {
+      if (entry.publishedAt && Date.parse(entry.publishedAt) > now) continue;
+      if (entry.permanent || !entry.validUntil || Date.parse(entry.validUntil) > now) {
+        current.append(card(entry));
+        continue;
+      }
+      const year = entry.publishedAt ? yearFormat.format(new Date(entry.publishedAt)) : t.unknown;
+      if (!years.has(year)) years.set(year, new Map());
+      const categories = years.get(year);
+      const category = entry.category || "announcement";
+      if (!categories.has(category)) categories.set(category, []);
+      categories.get(category).push(entry);
+    }
+    if (!current.childElementCount) current.append(el("p", t.empty));
+    if (!years.size) archive.append(el("p", t.empty));
+    for (const [year, categories] of years) {
+      const group = el("details");
+      group.append(el("summary", year));
+      for (const [category, items] of categories) {
+        const heading = t.categories[category];
+        if (heading) group.append(el("h3", heading));
+        for (const item of items) group.append(card(item, heading ? "h4" : "h3"));
+      }
+      archive.append(group);
+    }
+  })
+  .catch(() => {
+    root.querySelectorAll("[data-message-list]").forEach(e => e.textContent = t.error);
+  });
+})();
