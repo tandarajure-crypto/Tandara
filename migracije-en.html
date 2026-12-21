@@ -144,9 +144,8 @@ crossorigin="anonymous"></script>
    if(cfg.key==='ricice'){
      L.polyline(cfg.markers.map(m=>m.slice(0,2)),{color:'#8b3825',weight:3,dashArray:'6 7',interactive:false}).addTo(map);
    }
-   if(['ricice','world'].includes(cfg.key))map.eachLayer(layer=>{
+   if(cfg.key==='world')map.eachLayer(layer=>{
      if(!(layer instanceof L.Marker))return;
-     if(cfg.key==='ricice' && !layer.getLatLng().equals(cfg.markers[0].slice(0,2)))return;
      layer.bindTooltip(layer.getPopup().getContent(),{permanent:true,direction:'bottom',offset:[0,1]});
    });
    map.eachLayer(layer=>{
