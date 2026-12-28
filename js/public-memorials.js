@@ -656,7 +656,7 @@
     "branch": "antinagrana",
     "photos": [
       {
-        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/marijamilanova.png",
+        "src": "https://tandarajure-crypto.github.io/tandara-common/slike/antinagrana/marijamilanova2.jpg",
         "caption": "Marija Milanova – rođ. Pušić",
         "captionEn": "Marija Milanova – née Pušić"
       },
