@@ -272,17 +272,45 @@
     max-width: 520px;
     margin-inline: auto;
   }
+  /* Keep the signature together below the larger portrait. */
+  body[data-page="index"] .site-shell__author-row {
+    --shell-author-photo-size: min(64vw, 270px);
+    grid-template-columns: auto minmax(0, max-content);
+    justify-content: center;
+    justify-items: center;
+    gap: 12px;
+  }
+  body[data-page="index"] .site-shell__author-photo {
+    grid-area: 1 / 1 / 2 / 3;
+  }
+  body[data-page="index"] .site-shell__author-label,
+  body[data-page="index"] .site-shell__author-name {
+    transform: none;
+    padding: 0;
+    font-size: clamp(24px, 7vw, 34px);
+  }
+  body[data-page="index"] .site-shell__author-name {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .22em;
+  }
+  body[data-page="index"] .site-shell__author-name span:last-child {
+    font-size: inherit;
+  }
   /* Give the main navigation prominence; the visitor counter is secondary. */
   body[data-page="index"] .site-shell__title {
-    font-size: clamp(30px, 8vw, 36px);
+    font-size: clamp(36px, 10.5vw, 46px);
     line-height: 1.18;
     overflow-wrap: anywhere;
     text-wrap: balance;
     margin-bottom: 14px;
   }
   body[data-page="index"] .site-shell__menu a {
-    font-size: clamp(22px, 5.6vw, 25px);
-    line-height: 1.25;
+    font-size: clamp(27px, 7.4vw, 33px);
+    line-height: 1.2;
+    font-weight: 600;
+    text-wrap: pretty;
   }
   body[data-page="index"] .site-shell__menu li {
     padding-block: 8px;
