@@ -247,3 +247,48 @@
   transform:
     scale(1.04);
 }
+
+/* Public home only: keep navigation and content in separate, full-width
+   sections on phones, including wide/landscape mobile layout viewports.
+   The shared desktop shell and author signature remain unchanged. */
+@media (max-width: 900px), (max-width: 1100px) and (hover: none) and (pointer: coarse) {
+  body[data-page="index"] .site-layout {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+  body[data-page="index"] .site-shell {
+    position: relative;
+    top: auto;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    overflow-x: clip;
+    border-right: 0;
+    border-bottom: 4px solid var(--shell-border, #7a7a7a);
+  }
+  body[data-page="index"] .site-shell__menu {
+    max-width: 520px;
+    margin-inline: auto;
+  }
+  body[data-page="index"] .site-content {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+  }
+  body[data-page="index"] .home-tree,
+  body[data-page="index"] .tandara-arms-link,
+  body[data-page="index"] .tandara-principles {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 0;
+  }
+  body[data-page="index"] .home-tree__image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+}
