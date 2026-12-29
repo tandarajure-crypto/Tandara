@@ -269,12 +269,13 @@
     border-bottom: 4px solid var(--shell-border, #7a7a7a);
   }
   body[data-page="index"] .site-shell__menu {
-    max-width: 520px;
+    max-width: 100%;
     margin-inline: auto;
   }
   /* Keep the signature together below the larger portrait. */
   body[data-page="index"] .site-shell__author-row {
-    --shell-author-photo-size: min(64vw, 270px);
+    --shell-author-photo-size: min(100vw, 810px);
+    padding-inline: 0;
     grid-template-columns: auto minmax(0, max-content);
     justify-content: center;
     justify-items: center;
@@ -298,17 +299,19 @@
   body[data-page="index"] .site-shell__author-name span:last-child {
     font-size: inherit;
   }
-  /* Give the main navigation prominence; the visitor counter is secondary. */
+  /* Triple heading sizes on mobile. Allow long words to wrap. */
   body[data-page="index"] .site-shell__title {
-    font-size: clamp(36px, 10.5vw, 46px);
-    line-height: 1.18;
+    font-size: clamp(108px, 31.5vw, 138px);
+    line-height: 1.04;
+    hyphens: auto;
     overflow-wrap: anywhere;
     text-wrap: balance;
     margin-bottom: 14px;
   }
   body[data-page="index"] .site-shell__menu a {
-    font-size: clamp(27px, 7.4vw, 33px);
-    line-height: 1.2;
+    font-size: clamp(81px, 22.2vw, 99px);
+    line-height: 1.08;
+    hyphens: auto;
     font-weight: 600;
     text-wrap: pretty;
   }
@@ -321,25 +324,38 @@
     height: 28px;
   }
   body[data-page="index"] .site-shell__flagbox {
-    width: min(56%, 220px);
+    width: min(100%, 660px);
     margin: 8px auto 4px;
   }
   body[data-page="index"] .site-shell__flag-title {
     min-width: 0;
-    height: 16px;
-    font-size: 11px;
-    line-height: 16px;
+    position: static;
+    justify-content: center;
+    height: auto;
+    font-size: 33px;
+    line-height: 1.2;
+    white-space: normal;
+    overflow-wrap: anywhere;
     padding: 0 3px 0 1px;
   }
   body[data-page="index"] .tandara-arms-link {
-    grid-template-columns: minmax(0, 1fr) min(50%, 200px) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: .5rem;
     margin-top: 1rem;
   }
   body[data-page="index"] .tandara-arms-link figcaption {
-    font-size: 19px;
+    font-size: 57px;
+    padding: 0 12px;
+    text-align: center;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  body[data-page="index"] .tandara-arms-link > a {
+    width: min(100%, 600px);
   }
   body[data-page="index"] .tandara-principles h2 {
-    font-size: clamp(24px, 6vw, 30px);
+    font-size: clamp(72px, 18vw, 90px);
   }
   body[data-page="index"] .site-content {
     display: block;
@@ -362,20 +378,7 @@
   }
 }
 
-/* On narrow phones the motto sits above the larger, centered coat of arms. */
 @media (max-width: 600px) {
-  body[data-page="index"] .tandara-arms-link {
-    grid-template-columns: minmax(0, 1fr);
-    justify-items: center;
-    gap: .5rem;
-  }
-  body[data-page="index"] .tandara-arms-link figcaption {
-    padding: 0 12px;
-    text-align: center;
-  }
-  body[data-page="index"] .tandara-arms-link > a {
-    width: min(62%, 200px);
-  }
   body[data-page="index"] .site-shell__top {
     --shell-top-control-size: clamp(42px, 13vw, 56px);
   }
