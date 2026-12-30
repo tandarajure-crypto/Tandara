@@ -130,10 +130,14 @@ Berichtigungen oder Ergänzungen bereits veröffentlichter Angaben.
 <p id="residence-total" hidden></p>
 </section>
 <style>
-.residence-country-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.6rem;margin:1rem 0}
-.residence-country-item{display:flex;align-items:center;gap:.55rem;border:1px solid #aeb8c2;border-radius:6px;padding:.6rem .7rem}
-.residence-country-item img{width:32px;height:24px;object-fit:contain;flex-shrink:0}
-.residence-country-item strong{margin-inline-start:auto}
+#residence-country-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:.6rem;margin:1rem 0}
+#residence-country-list .residence-country-item{display:flex;flex-flow:row nowrap;align-items:center;gap:.5rem;min-width:0;border:1px solid #aeb8c2;border-radius:6px;padding:.6rem;container-type:inline-size}
+#residence-country-list img{flex:none;width:32px;height:24px;object-fit:contain;margin:0}
+#residence-country-list span,#residence-country-list strong{white-space:nowrap;overflow-wrap:normal;word-break:normal;line-height:1.35}
+#residence-country-list .residence-country-item>span{min-width:0;overflow-x:auto;text-align:left}
+#residence-country-list strong{flex:none;max-width:none;margin-inline-start:auto;font-variant-numeric:tabular-nums}
+@container (max-width:21rem){#residence-country-list span{font-size:clamp(.875rem,5cqi,1rem)}#residence-country-list img{width:24px;height:18px}}
+@container (max-width:19rem){#residence-country-list .country-code{display:none}}
 </style>
 <script>
 (async()=>{const list=document.getElementById('residence-country-list'),summary=document.getElementById('residence-total');try{
@@ -144,7 +148,14 @@ const names=new Intl.DisplayNames(["de"],{type:'region'});
 const rows=data.countries.filter(x=>/^[A-Z]{2}$/.test(x.country)&&Number.isSafeInteger(x.total)&&x.total>0);
 list.replaceChildren();if(!rows.length){list.textContent="Noch keine bestätigten Zugriffe.";return;}
 for(const row of rows){const item=document.createElement('div');item.className='residence-country-item';if(row.country!=='XX'){const img=document.createElement('img');img.src='https://flagcdn.com/w80/'+row.country.toLowerCase()+'.png';img.alt='';img.referrerPolicy='no-referrer';img.loading='lazy';item.append(img);}
-const label=document.createElement('span');label.textContent=row.country==='XX'?"Unbekanntes Land":names.of(row.country)+' ('+row.country+')';const count=document.createElement('strong');count.textContent=row.total;item.append(label,count);list.append(item);}
+const label=document.createElement('span');label.textContent=row.country==='XX'?"Unbekanntes Land":names.of(row.country);
+if(row.country!=='XX'){
+  const code=document.createElement('span');
+  code.className='country-code';
+  code.textContent=' ('+row.country+')';
+  label.append(code);
+}
+const count=document.createElement('strong');count.textContent=row.total;item.append(label,count);list.append(item);}
 summary.textContent="Bestätigte Benutzerkonten insgesamt"+': '+rows.reduce((n,x)=>n+x.total,0);summary.hidden=false;
 }catch(e){list.textContent="Die Statistik ist vorübergehend nicht verfügbar.";}})();
 </script>
