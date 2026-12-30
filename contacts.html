@@ -84,7 +84,7 @@
 
   <script
     defer
-    src="js/public-contact.js?v=20261215-1"
+    src="js/public-contact.js?v=20261230-quick1"
   ></script>
 <style>
 .contact-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.25rem 0 2rem}
@@ -96,9 +96,8 @@
 .contact-paths a.contact-path:hover,.contact-paths a.contact-path:focus-visible{box-shadow:0 0 0 3px currentColor;outline:2px solid transparent}
 @media(max-width:650px){.contact-paths{grid-template-columns:1fr}}
 </style>
-<style>
-#contact-attach:hover,#contact-attach:focus-visible{background:#e86800!important}
-</style>
+
+<link rel="stylesheet" href="css/quick-message.css?v=1">
 </head>
 
 
@@ -109,9 +108,8 @@
     <article class="content-card">
 
       <h1>Contact and Collaboration</h1>
-<p>Choose one of the two options. You do not need to complete both forms for the same request.</p>
 <div class="contact-paths">
-<a class="contact-path contact-path-message" href="#contact-form"><span class="path-title">Send a message to the author →</span><span class="path-description">For questions, suggestions, genealogy additions and corrections. Your message is sent to the author by email and is not an access request.</span></a>
+<a class="contact-path contact-path-message" href="#contact-form" aria-haspopup="dialog" aria-controls="message-box"><span class="path-title">Message the author →</span><span class="path-description">Ask about ancestors, family branches or history. You can also send a correction, photo or document.</span></a>
 <a class="contact-path contact-path-access" href="https://privat-tvz.pages.dev/__access-request?lang=en"><span class="path-title">Request access to the private archive →</span><span class="path-description">For new users who wish to view the private family archive. Your request is recorded for the owner’s approval.</span></a>
 </div>
 
@@ -138,496 +136,7 @@
       </section>
 
 
-      <section id="contact-form">
-
-        <h2>Contact Form</h2>
-
-        <p>
-          You can send a message directly through the form.
-          Please provide enough information for your request
-          to be linked to the appropriate person, family or
-          family branch.
-        </p>
-
-        <div class="form-required-notice" role="note">Your name, city, country, email, privacy confirmation and message are required. Other fields are optional.</div>
-
-
-
-        <div
-          id="form-success"
-          class="form-success"
-          hidden
-          role="status"
-          aria-live="polite"
-        ></div>
-
-
-        <form
-          class="archive-contact-form"
-          action="https://privat-tvz.pages.dev/__public-contact"
-          method="POST"
-          accept-charset="UTF-8"
-         enctype="multipart/form-data">
-<input
-            class="contact-honeypot"
-            type="text"
-            name="_honey"
-            tabindex="-1"
-            autocomplete="off"
-            aria-hidden="true"
-          >
-
-
-          <div class="form-row">
-
-            <div>
-              <label for="name">
-                Full name *
-              </label>
-
-              <input
-                id="name"
-                name="Full name"
-                type="text"
-                maxlength="80"
-                required
-              >
-            </div>
-
-
-            <div><label for="contact-city">City / town *</label><input id="contact-city" name="City / town" type="text" maxlength="100" required autocomplete="address-level2"></div>
-<div><label for="contact-country">Country *</label><select id="contact-country" name="Country" required autocomplete="country-name"><option value="">Select your country</option><option value="Croatia">Croatia</option>
-<option value="Bosnia &amp; Herzegovina">Bosnia &amp; Herzegovina</option>
-<option value="Germany">Germany</option>
-<option value="Austria">Austria</option>
-<option value="Switzerland">Switzerland</option>
-<option value="Slovenia">Slovenia</option>
-<option value="Serbia">Serbia</option>
-<option value="Montenegro">Montenegro</option>
-<option value="United States">United States</option>
-<option value="Canada">Canada</option>
-<option value="Australia">Australia</option>
-<option value="United Kingdom">United Kingdom</option>
-<option value="Italy">Italy</option>
-<option value="Sweden">Sweden</option>
-<option value="France">France</option>
-<option value="Netherlands">Netherlands</option>
-<option value="New Zealand">New Zealand</option>
-<option value="Afghanistan">Afghanistan</option>
-<option value="Åland Islands">Åland Islands</option>
-<option value="Albania">Albania</option>
-<option value="Algeria">Algeria</option>
-<option value="American Samoa">American Samoa</option>
-<option value="Andorra">Andorra</option>
-<option value="Angola">Angola</option>
-<option value="Anguilla">Anguilla</option>
-<option value="Antarctica">Antarctica</option>
-<option value="Antigua &amp; Barbuda">Antigua &amp; Barbuda</option>
-<option value="Argentina">Argentina</option>
-<option value="Armenia">Armenia</option>
-<option value="Aruba">Aruba</option>
-<option value="Azerbaijan">Azerbaijan</option>
-<option value="Bahamas">Bahamas</option>
-<option value="Bahrain">Bahrain</option>
-<option value="Bangladesh">Bangladesh</option>
-<option value="Barbados">Barbados</option>
-<option value="Belarus">Belarus</option>
-<option value="Belgium">Belgium</option>
-<option value="Belize">Belize</option>
-<option value="Benin">Benin</option>
-<option value="Bermuda">Bermuda</option>
-<option value="Bhutan">Bhutan</option>
-<option value="Bolivia">Bolivia</option>
-<option value="Botswana">Botswana</option>
-<option value="Bouvet Island">Bouvet Island</option>
-<option value="Brazil">Brazil</option>
-<option value="British Indian Ocean Territory">British Indian Ocean Territory</option>
-<option value="British Virgin Islands">British Virgin Islands</option>
-<option value="Brunei">Brunei</option>
-<option value="Bulgaria">Bulgaria</option>
-<option value="Burkina Faso">Burkina Faso</option>
-<option value="Burundi">Burundi</option>
-<option value="Cambodia">Cambodia</option>
-<option value="Cameroon">Cameroon</option>
-<option value="Cape Verde">Cape Verde</option>
-<option value="Caribbean Netherlands">Caribbean Netherlands</option>
-<option value="Cayman Islands">Cayman Islands</option>
-<option value="Central African Republic">Central African Republic</option>
-<option value="Chad">Chad</option>
-<option value="Chile">Chile</option>
-<option value="China">China</option>
-<option value="Christmas Island">Christmas Island</option>
-<option value="Cocos (Keeling) Islands">Cocos (Keeling) Islands</option>
-<option value="Colombia">Colombia</option>
-<option value="Comoros">Comoros</option>
-<option value="Congo - Brazzaville">Congo - Brazzaville</option>
-<option value="Congo - Kinshasa">Congo - Kinshasa</option>
-<option value="Cook Islands">Cook Islands</option>
-<option value="Costa Rica">Costa Rica</option>
-<option value="Côte d’Ivoire">Côte d’Ivoire</option>
-<option value="Cuba">Cuba</option>
-<option value="Curaçao">Curaçao</option>
-<option value="Cyprus">Cyprus</option>
-<option value="Czechia">Czechia</option>
-<option value="Denmark">Denmark</option>
-<option value="Djibouti">Djibouti</option>
-<option value="Dominica">Dominica</option>
-<option value="Dominican Republic">Dominican Republic</option>
-<option value="Ecuador">Ecuador</option>
-<option value="Egypt">Egypt</option>
-<option value="El Salvador">El Salvador</option>
-<option value="Equatorial Guinea">Equatorial Guinea</option>
-<option value="Eritrea">Eritrea</option>
-<option value="Estonia">Estonia</option>
-<option value="Eswatini">Eswatini</option>
-<option value="Ethiopia">Ethiopia</option>
-<option value="Falkland Islands (Islas Malvinas)">Falkland Islands (Islas Malvinas)</option>
-<option value="Faroe Islands">Faroe Islands</option>
-<option value="Fiji">Fiji</option>
-<option value="Finland">Finland</option>
-<option value="French Guiana">French Guiana</option>
-<option value="French Polynesia">French Polynesia</option>
-<option value="French Southern Territories">French Southern Territories</option>
-<option value="Gabon">Gabon</option>
-<option value="Gambia">Gambia</option>
-<option value="Georgia">Georgia</option>
-<option value="Ghana">Ghana</option>
-<option value="Gibraltar">Gibraltar</option>
-<option value="Greece">Greece</option>
-<option value="Greenland">Greenland</option>
-<option value="Grenada">Grenada</option>
-<option value="Guadeloupe">Guadeloupe</option>
-<option value="Guam">Guam</option>
-<option value="Guatemala">Guatemala</option>
-<option value="Guernsey">Guernsey</option>
-<option value="Guinea">Guinea</option>
-<option value="Guinea-Bissau">Guinea-Bissau</option>
-<option value="Guyana">Guyana</option>
-<option value="Haiti">Haiti</option>
-<option value="Heard &amp; McDonald Islands">Heard &amp; McDonald Islands</option>
-<option value="Honduras">Honduras</option>
-<option value="Hong Kong">Hong Kong</option>
-<option value="Hungary">Hungary</option>
-<option value="Iceland">Iceland</option>
-<option value="India">India</option>
-<option value="Indonesia">Indonesia</option>
-<option value="Iran">Iran</option>
-<option value="Iraq">Iraq</option>
-<option value="Ireland">Ireland</option>
-<option value="Isle of Man">Isle of Man</option>
-<option value="Israel">Israel</option>
-<option value="Jamaica">Jamaica</option>
-<option value="Japan">Japan</option>
-<option value="Jersey">Jersey</option>
-<option value="Jordan">Jordan</option>
-<option value="Kazakhstan">Kazakhstan</option>
-<option value="Kenya">Kenya</option>
-<option value="Kiribati">Kiribati</option>
-<option value="Kosovo">Kosovo</option>
-<option value="Kuwait">Kuwait</option>
-<option value="Kyrgyzstan">Kyrgyzstan</option>
-<option value="Laos">Laos</option>
-<option value="Latvia">Latvia</option>
-<option value="Lebanon">Lebanon</option>
-<option value="Lesotho">Lesotho</option>
-<option value="Liberia">Liberia</option>
-<option value="Libya">Libya</option>
-<option value="Liechtenstein">Liechtenstein</option>
-<option value="Lithuania">Lithuania</option>
-<option value="Luxembourg">Luxembourg</option>
-<option value="Macao">Macao</option>
-<option value="Madagascar">Madagascar</option>
-<option value="Malawi">Malawi</option>
-<option value="Malaysia">Malaysia</option>
-<option value="Maldives">Maldives</option>
-<option value="Mali">Mali</option>
-<option value="Malta">Malta</option>
-<option value="Marshall Islands">Marshall Islands</option>
-<option value="Martinique">Martinique</option>
-<option value="Mauritania">Mauritania</option>
-<option value="Mauritius">Mauritius</option>
-<option value="Mayotte">Mayotte</option>
-<option value="Mexico">Mexico</option>
-<option value="Micronesia">Micronesia</option>
-<option value="Moldova">Moldova</option>
-<option value="Monaco">Monaco</option>
-<option value="Mongolia">Mongolia</option>
-<option value="Montserrat">Montserrat</option>
-<option value="Morocco">Morocco</option>
-<option value="Mozambique">Mozambique</option>
-<option value="Myanmar (Burma)">Myanmar (Burma)</option>
-<option value="Namibia">Namibia</option>
-<option value="Nauru">Nauru</option>
-<option value="Nepal">Nepal</option>
-<option value="New Caledonia">New Caledonia</option>
-<option value="Nicaragua">Nicaragua</option>
-<option value="Niger">Niger</option>
-<option value="Nigeria">Nigeria</option>
-<option value="Niue">Niue</option>
-<option value="Norfolk Island">Norfolk Island</option>
-<option value="North Korea">North Korea</option>
-<option value="North Macedonia">North Macedonia</option>
-<option value="Northern Mariana Islands">Northern Mariana Islands</option>
-<option value="Norway">Norway</option>
-<option value="Oman">Oman</option>
-<option value="Pakistan">Pakistan</option>
-<option value="Palau">Palau</option>
-<option value="Palestine">Palestine</option>
-<option value="Panama">Panama</option>
-<option value="Papua New Guinea">Papua New Guinea</option>
-<option value="Paraguay">Paraguay</option>
-<option value="Peru">Peru</option>
-<option value="Philippines">Philippines</option>
-<option value="Pitcairn Islands">Pitcairn Islands</option>
-<option value="Poland">Poland</option>
-<option value="Portugal">Portugal</option>
-<option value="Puerto Rico">Puerto Rico</option>
-<option value="Qatar">Qatar</option>
-<option value="Réunion">Réunion</option>
-<option value="Romania">Romania</option>
-<option value="Russia">Russia</option>
-<option value="Rwanda">Rwanda</option>
-<option value="Samoa">Samoa</option>
-<option value="San Marino">San Marino</option>
-<option value="São Tomé &amp; Príncipe">São Tomé &amp; Príncipe</option>
-<option value="Saudi Arabia">Saudi Arabia</option>
-<option value="Senegal">Senegal</option>
-<option value="Seychelles">Seychelles</option>
-<option value="Sierra Leone">Sierra Leone</option>
-<option value="Singapore">Singapore</option>
-<option value="Sint Maarten">Sint Maarten</option>
-<option value="Slovakia">Slovakia</option>
-<option value="Solomon Islands">Solomon Islands</option>
-<option value="Somalia">Somalia</option>
-<option value="South Africa">South Africa</option>
-<option value="South Georgia &amp; South Sandwich Islands">South Georgia &amp; South Sandwich Islands</option>
-<option value="South Korea">South Korea</option>
-<option value="South Sudan">South Sudan</option>
-<option value="Spain">Spain</option>
-<option value="Sri Lanka">Sri Lanka</option>
-<option value="St. Barthélemy">St. Barthélemy</option>
-<option value="St. Helena">St. Helena</option>
-<option value="St. Kitts &amp; Nevis">St. Kitts &amp; Nevis</option>
-<option value="St. Lucia">St. Lucia</option>
-<option value="St. Martin">St. Martin</option>
-<option value="St. Pierre &amp; Miquelon">St. Pierre &amp; Miquelon</option>
-<option value="St. Vincent &amp; Grenadines">St. Vincent &amp; Grenadines</option>
-<option value="Sudan">Sudan</option>
-<option value="Suriname">Suriname</option>
-<option value="Svalbard &amp; Jan Mayen">Svalbard &amp; Jan Mayen</option>
-<option value="Syria">Syria</option>
-<option value="Taiwan">Taiwan</option>
-<option value="Tajikistan">Tajikistan</option>
-<option value="Tanzania">Tanzania</option>
-<option value="Thailand">Thailand</option>
-<option value="Timor-Leste">Timor-Leste</option>
-<option value="Togo">Togo</option>
-<option value="Tokelau">Tokelau</option>
-<option value="Tonga">Tonga</option>
-<option value="Trinidad &amp; Tobago">Trinidad &amp; Tobago</option>
-<option value="Tunisia">Tunisia</option>
-<option value="Türkiye">Türkiye</option>
-<option value="Turkmenistan">Turkmenistan</option>
-<option value="Turks &amp; Caicos Islands">Turks &amp; Caicos Islands</option>
-<option value="Tuvalu">Tuvalu</option>
-<option value="U.S. Outlying Islands">U.S. Outlying Islands</option>
-<option value="U.S. Virgin Islands">U.S. Virgin Islands</option>
-<option value="Uganda">Uganda</option>
-<option value="Ukraine">Ukraine</option>
-<option value="United Arab Emirates">United Arab Emirates</option>
-<option value="Uruguay">Uruguay</option>
-<option value="Uzbekistan">Uzbekistan</option>
-<option value="Vanuatu">Vanuatu</option>
-<option value="Vatican City">Vatican City</option>
-<option value="Venezuela">Venezuela</option>
-<option value="Vietnam">Vietnam</option>
-<option value="Wallis &amp; Futuna">Wallis &amp; Futuna</option>
-<option value="Western Sahara">Western Sahara</option>
-<option value="Yemen">Yemen</option>
-<option value="Zambia">Zambia</option>
-<option value="Zimbabwe">Zimbabwe</option></select></div>
-
-          </div>
-
-
-          <div class="form-row">
-
-            <div>
-              <label for="sender-email">
-                E-mail for reply *
-              </label>
-
-              <input
-                id="sender-email"
-                name="email"
-                type="email"
-                maxlength="120"
-                required
-              >
-            </div>
-
-
-            <div>
-              <label for="branch">
-                Family branch, if known
-              </label>
-
-              <select
-                id="branch"
-                name="Family branch"
-              >
-                <option value="">Not known / skip</option>
-
-                <option value="Jure branch">
-                  Jure branch
-                </option>
-
-                <option value="Petar branch">
-                  Petar branch
-                </option>
-
-                <option value="Ante branch">
-                  Ante branch
-                </option>
-
-                <option value="Mate branch">
-                  Mate branch
-                </option>
-
-                <option value="Other / requires verification">
-                  Other / requires verification
-                </option>
-              </select>
-            </div>
-
-          </div>
-
-
-          <div>
-
-            <label for="request-type">
-              Type of request
-            </label>
-
-            <select
-              id="request-type"
-              name="Type of enquiry"
-             required>
-<option value="" disabled>Select the type of enquiry</option>
-<option value="__private_access__" disabled>Request access to the private archive – open separate form</option>
-              <option value="General message or collaboration" selected>
-                General message or collaboration
-              </option>
-
-              <option value="Genealogy addition or correction">
-                Genealogy addition or correction
-              </option>
-
-              <option value="Photograph or document">
-                Photograph or document
-              </option>
-
-              
-
-              <option value="Request to remove or change information">
-                Request to remove or change information
-              </option>
-
-              <option value="Other">
-                Other
-              </option>
-              </select>
-<p class="form-note">For private archive access, use the separate form; a contact message is not an approval request. <a class="button-link" href="https://privat-tvz.pages.dev/__access-request?lang=en">Open access request form →</a></p>
-<script>
-(() => {
-  const select = document.getElementById("request-type");
-  const form = select.form;
-  const accessOption = select.querySelector('option[value="__private_access__"]');
-  const openAccess = () => window.location.assign("https://privat-tvz.pages.dev/__access-request?lang=en");
-  accessOption.disabled = false;
-  select.addEventListener("change", () => {
-    if (select.value === "__private_access__") {
-      select.value = "";
-      openAccess();
-    }
-  });
-  form.addEventListener("submit", (event) => {
-    if (select.value === "__private_access__") {
-      event.preventDefault();
-      event.stopImmediatePropagation();
-      openAccess();
-    } else if (!select.value) {
-      event.preventDefault();
-      event.stopImmediatePropagation();
-      select.reportValidity();
-    }
-  }, true);
-})();
-</script>
-              
-
-          </div>
-
-
-          
-
-
-          
-
-
-          <label class="checkbox-line">
-
-            <input
-              type="checkbox"
-              name="Privacy policy consent"
-              value="YES"
-              required
-            >
-
-            <span>I have read the <a href="privacy.html">Privacy Policy</a>.</span>
-
-          </label>
-
-<div>
-
-            <label for="message">
-              Message *
-            </label>
-
-            <textarea
-              id="message"
-              name="Message"
-              maxlength="3000"
-              required
-            ></textarea>
-
-          </div>
-
-
-          
-
-
-          
-
-
-          
-
-
-          <div class="contact-attachments" style="border:1px solid #75899c;border-radius:8px;padding:1rem;margin:1rem 0">
-<p style="margin:0 0 .75rem">Click the paperclip to choose the photos, documents or short video clips you wish to send. Up to 10 files, 8 MB in total.</p>
-<button type="button" id="contact-attach" style="display:inline-flex;align-items:center;gap:.55rem;min-height:44px;padding:.65rem 1rem;border:1px solid #d95f00;border-radius:8px;background:#ff7a00;color:#ffffff;font:inherit;font-weight:700;cursor:pointer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.4 11.6l-9.2 9.2a6 6 0 0 1-8.5-8.5l10-10a4 4 0 0 1 5.7 5.7l-10 10a2 2 0 0 1-2.8-2.8l9.2-9.2"/></svg>Attach file</button>
-<div id="contact-file-inputs"></div><ul id="contact-file-list" aria-live="polite"></ul><p id="contact-file-error" role="alert" style="color:#a12020"></p>
-</div>
-
-
-          <noscript><p>Please enable JavaScript to send your message.</p></noscript>
-<button type="submit" disabled>
-            Send Message
-          </button>
-
-        </form>
-
-      </section>
+      <noscript><p>Please enable JavaScript to send your message.</p></noscript>
 
 
       <section id="how-to-help">
@@ -677,8 +186,7 @@
 
       <section id="what-to-send">
 <h2>What to include in your message</h2>
-<p>Briefly explain why you are contacting us. If you wish to add to or correct the genealogy, identify the person or record concerned, if known. You do not need to repeat your name, city, country or email address in the message, as these are already entered in the form.</p>
-<p>You may skip the family branch if you do not know it. Use the paperclip below the message to attach photographs and documents.</p>
+<p>If you know the person’s name, place or family branch, mention it in your message to help the author find the record.</p>
 </section>
 
 
@@ -724,6 +232,20 @@ summary.textContent="Total verified accounts"+': '+rows.reduce((n,x)=>n+x.total,
 </article>
 
   </main>
+<dialog id="message-box" aria-labelledby="message-title">
+<header><h2 id="message-title">Message the author</h2><button class="close-message" type="button" aria-label="Close">×</button></header>
+<form id="quick-message" action="https://privat-tvz.pages.dev/__public-contact" method="POST" enctype="multipart/form-data">
+<input class="contact-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label>Your message<textarea name="message" maxlength="3000" placeholder="What would you like to know or share about the Tandara family?" required autofocus></textarea></label>
+<label class="reply-option"><input id="want-reply" type="checkbox" aria-controls="reply-field">I would like a reply by email</label>
+<label id="reply-field" hidden>Email address for replies<input id="reply-address" type="email" name="email" autocomplete="email" maxlength="254" disabled></label>
+<div class="attach-line"><button type="button" id="contact-attach"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.4 11.6l-9.2 9.2a6 6 0 0 1-8.5-8.5l10-10a4 4 0 0 1 5.7 5.7l-10 10a2 2 0 0 1-2.8-2.8l9.2-9.2"/></svg>Attach a file</button><small>Up to 10 files, 8 MB in total.</small></div>
+<div id="contact-file-inputs"></div><ul id="contact-file-list" aria-live="polite"></ul><div id="contact-file-error" role="alert"></div>
+<small>Only the author receives your message. Without an email address, the author cannot reply. <a href="privacy.html" target="_blank" rel="noopener">Privacy</a></small>
+<button type="submit" disabled>Send message</button>
+<div id="form-success" role="status" aria-live="polite" hidden></div>
+</form>
+</dialog>
 
 <script>
 (()=>{const root=document.getElementById('contact-file-inputs'),button=document.getElementById('contact-attach'),list=document.getElementById('contact-file-list'),error=document.getElementById('contact-file-error');if(!root||!button)return;let seq=0;const limit=8*1000*1000,accept='.jpg,.jpeg,.png,.gif,.webp,.bmp,.tif,.tiff,.heic,.heif,.pdf,.doc,.docx,.odt,.rtf,.txt,.xls,.xlsx,.ppt,.pptx,.mp4,.mov,.webm,.m4v,.avi,.csv';const allowed=/\.(jpe?g|png|gif|webp|bmp|tiff?|heic|heif|pdf|docx?|odt|rtf|txt|xlsx?|pptx?|mp4|mov|webm|m4v|avi|csv)$/i;function render(){list.replaceChildren();for(const input of root.querySelectorAll('input')){if(!input.files.length)continue;const li=document.createElement('li'),b=document.createElement('button');li.append(document.createTextNode(input.files[0].name+' ('+Math.max(1,Math.round(input.files[0].size/1024))+' KB) '));b.type='button';b.textContent="Remove";b.addEventListener('click',()=>{input.remove();error.textContent='';render();});li.append(b);list.append(li);}}
