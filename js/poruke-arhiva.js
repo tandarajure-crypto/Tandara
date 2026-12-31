@@ -12,6 +12,16 @@ fetch("poruke-arhiva.json", {cache: "no-store"})
     const current = document.getElementById("current-messages");
     const archive = document.getElementById("past-messages");
     const upcoming = document.getElementById("upcoming-messages");
+    const birthdayList = document.querySelector("#section-category-birthday > details");
+    if (birthdayList) {
+      birthdayList.addEventListener("toggle", () => {
+        if (!birthdayList.open) {
+          birthdayList.querySelectorAll("details[open]").forEach(card => { card.open = false; });
+        }
+      });
+      const link = document.querySelector('a[href="#section-category-birthday"]');
+      if (link) link.addEventListener("click", () => { birthdayList.open = true; });
+    }
     const holidays = [];
     const sections = new Map();
     for (const category of ["national", "birthday"]) {

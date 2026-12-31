@@ -184,9 +184,9 @@
       "category": "birthday",
       "permanent": false,
       "title": {
-        "hr": "Sretan 57. rođendan, Alene!",
-        "en": "Happy 57th birthday, Alen!",
-        "de": "Alles Gute zum 57. Geburtstag, Alen!"
+        "hr": "Alen",
+        "en": "Alen",
+        "de": "Alen"
       },
       "message": {
         "hr": "",
@@ -209,9 +209,9 @@
       "category": "birthday",
       "permanent": false,
       "title": {
-        "hr": "Sretan rođendan!",
-        "en": "Happy birthday!",
-        "de": "Alles Gute zum Geburtstag!"
+        "hr": "Opća čestitka",
+        "en": "General greeting",
+        "de": "Allgemeiner Geburtstagsgruß"
       },
       "image": {
         "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-grb-tandara.webp",
@@ -229,9 +229,9 @@
       "category": "birthday",
       "permanent": false,
       "title": {
-        "hr": "Sretan rođendan, Matija!",
-        "en": "Happy birthday, Matija!",
-        "de": "Alles Gute zum Geburtstag, Matija!"
+        "hr": "Matija",
+        "en": "Matija",
+        "de": "Matija"
       },
       "image": {
         "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-matija.webp?v=1798754926229",
@@ -249,9 +249,9 @@
       "category": "birthday",
       "permanent": false,
       "title": {
-        "hr": "Sretan rođendan, Ivice! – Grb Tandara",
-        "en": "Happy birthday, Ivica! – Tandara coat of arms",
-        "de": "Alles Gute zum Geburtstag, Ivica! – Wappen der Familie Tandara"
+        "hr": "Ivica New Jersey",
+        "en": "Ivica New Jersey",
+        "de": "Ivica New Jersey"
       },
       "image": {
         "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivica.webp?v=1798754926229",
@@ -269,9 +269,9 @@
       "category": "birthday",
       "permanent": false,
       "title": {
-        "hr": "Sretan rođendan, Ivice! – Motociklist",
-        "en": "Happy birthday, Ivica! – Motorcyclist",
-        "de": "Alles Gute zum Geburtstag, Ivica! – Motorradfahrer"
+        "hr": "Ivica Mijin",
+        "en": "Ivica Mijin",
+        "de": "Ivica Mijin"
       },
       "image": {
         "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivica-motociklist.webp?v=1798754926229",
@@ -289,9 +289,9 @@
       "category": "birthday",
       "permanent": false,
       "title": {
-        "hr": "Sretan rođendan, Ivane!",
-        "en": "Happy birthday, Ivan!",
-        "de": "Alles Gute zum Geburtstag, Ivan!"
+        "hr": "Ivan Vanja",
+        "en": "Ivan Vanja",
+        "de": "Ivan Vanja"
       },
       "image": {
         "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivan-zdravica.webp?v=1798754926229",
@@ -309,9 +309,9 @@
       "category": "birthday",
       "permanent": false,
       "title": {
-        "hr": "Dragi naš Vice, sretan rođendan!",
-        "en": "Happy birthday, dear Vice!",
-        "de": "Lieber Vice, alles Gute zum Geburtstag!"
+        "hr": "Vice",
+        "en": "Vice",
+        "de": "Vice"
       },
       "image": {
         "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-vice-tandara.webp?v=1798754926229",
@@ -329,9 +329,9 @@
       "category": "birthday",
       "permanent": false,
       "title": {
-        "hr": "Draga Christa, sretan rođendan!",
-        "en": "Happy Birthday, Dear Christa!",
-        "de": "Liebe Christa, alles Gute zum Geburtstag!"
+        "hr": "Christa",
+        "en": "Christa",
+        "de": "Christa"
       },
       "image": {
         "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-christa.webp?v=1798755156",
@@ -349,9 +349,9 @@
       "category": "birthday",
       "permanent": false,
       "title": {
-        "hr": "Sretan 66. rođendan, Svetko!",
-        "en": "Happy 66th birthday, Svetko!",
-        "de": "Alles Gute zum 66. Geburtstag, Svetko!"
+        "hr": "Svetko",
+        "en": "Svetko",
+        "de": "Svetko"
       },
       "image": {
         "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-svetko-66.webp?v=1798755347",
