@@ -343,6 +343,26 @@
         "en": "Birthday wishes for Christa from Croatia to Canada, with views of Zagreb and Toronto.",
         "de": "Geburtstagsgrüße für Christa aus Kroatien nach Kanada mit Ansichten von Zagreb und Toronto."
       }
+    },
+    {
+      "id": "rodendan-svetko-66",
+      "category": "birthday",
+      "permanent": false,
+      "title": {
+        "hr": "Sretan 66. rođendan, Svetko!",
+        "en": "Happy 66th birthday, Svetko!",
+        "de": "Alles Gute zum 66. Geburtstag, Svetko!"
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-svetko-66.webp?v=1798755347",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-svetko-66.webp?v=1798755347",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-svetko-66.webp?v=1798755347"
+      },
+      "imageAlt": {
+        "hr": "Zdravica za Svetkov 66. rođendan uz tortu i posvetu „Od srca za mog prezimenjaka”.",
+        "en": "A toast and a cake for Svetko’s 66th birthday.",
+        "de": "Ein Geburtstagsgruß mit Torte und einem Glas Wein zu Svetkos 66. Geburtstag."
+      }
     }
   ]
 }
