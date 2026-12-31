@@ -223,6 +223,106 @@
         "en": "Birthday card with the Tandara coat of arms and the motto Radices manent.",
         "de": "Geburtstagskarte mit dem Wappen der Familie Tandara und dem Wahlspruch Radices manent."
       }
+    },
+    {
+      "id": "rodendan-matija",
+      "category": "birthday",
+      "permanent": false,
+      "title": {
+        "hr": "Sretan rođendan, Matija!",
+        "en": "Happy birthday, Matija!",
+        "de": "Alles Gute zum Geburtstag, Matija!"
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-matija.webp?v=1798754926229",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-matija.webp?v=1798754926229",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-matija.webp?v=1798754926229"
+      },
+      "imageAlt": {
+        "hr": "Od hrvatske obale do američkih snova.",
+        "en": "From the Croatian coast to American dreams.",
+        "de": "Von der kroatischen Küste zu amerikanischen Träumen."
+      }
+    },
+    {
+      "id": "rodendan-ivica-grb",
+      "category": "birthday",
+      "permanent": false,
+      "title": {
+        "hr": "Sretan rođendan, Ivice! – Grb Tandara",
+        "en": "Happy birthday, Ivica! – Tandara coat of arms",
+        "de": "Alles Gute zum Geburtstag, Ivica! – Wappen der Familie Tandara"
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivica.webp?v=1798754926229",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivica.webp?v=1798754926229",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivica.webp?v=1798754926229"
+      },
+      "imageAlt": {
+        "hr": "Grb Tandara između Ričica i New Yorka.",
+        "en": "The Tandara coat of arms between Ričice and New York.",
+        "de": "Das Wappen der Familie Tandara zwischen Ričice und New York."
+      }
+    },
+    {
+      "id": "rodendan-ivica-motociklist",
+      "category": "birthday",
+      "permanent": false,
+      "title": {
+        "hr": "Sretan rođendan, Ivice! – Motociklist",
+        "en": "Happy birthday, Ivica! – Motorcyclist",
+        "de": "Alles Gute zum Geburtstag, Ivica! – Motorradfahrer"
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivica-motociklist.webp?v=1798754926229",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivica-motociklist.webp?v=1798754926229",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivica-motociklist.webp?v=1798754926229"
+      },
+      "imageAlt": {
+        "hr": "Motociklist na obalnoj cesti u zalazak sunca.",
+        "en": "A motorcyclist on a coastal road at sunset.",
+        "de": "Motorradfahrer auf der Küstenstraße bei Sonnenuntergang."
+      }
+    },
+    {
+      "id": "rodendan-ivan-zdravica",
+      "category": "birthday",
+      "permanent": false,
+      "title": {
+        "hr": "Sretan rođendan, Ivane!",
+        "en": "Happy birthday, Ivan!",
+        "de": "Alles Gute zum Geburtstag, Ivan!"
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivan-zdravica.webp?v=1798754926229",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivan-zdravica.webp?v=1798754926229",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-ivan-zdravica.webp?v=1798754926229"
+      },
+      "imageAlt": {
+        "hr": "Rođendanska zdravica uz grb Tandara.",
+        "en": "A birthday toast with the Tandara coat of arms.",
+        "de": "Ein Geburtstagsgruß mit Sekt und dem Wappen der Familie Tandara."
+      }
+    },
+    {
+      "id": "rodendan-vice-tandara",
+      "category": "birthday",
+      "permanent": false,
+      "title": {
+        "hr": "Dragi naš Vice, sretan rođendan!",
+        "en": "Happy birthday, dear Vice!",
+        "de": "Lieber Vice, alles Gute zum Geburtstag!"
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-vice-tandara.webp?v=1798754926229",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-vice-tandara.webp?v=1798754926229",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-vice-tandara.webp?v=1798754926229"
+      },
+      "imageAlt": {
+        "hr": "Šaljiva rođendanska čestitka za Vicu Tandaru uz čašu vina.",
+        "en": "A humorous birthday toast to Vice Tandara with a glass of wine.",
+        "de": "Ein humorvoller Geburtstagsgruß für Vice Tandara mit einem Glas Wein."
+      }
     }
   ]
 }
