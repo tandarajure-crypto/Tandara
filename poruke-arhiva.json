@@ -203,6 +203,26 @@
         "en": "A toast to Alen on his 57th birthday, from someone who shares his surname.",
         "de": "Ein herzlicher Geburtstagsgruß zum 57. Geburtstag von Alen, der denselben Nachnamen trägt."
       }
+    },
+    {
+      "id": "rodendan-grb-tandara",
+      "category": "birthday",
+      "permanent": false,
+      "title": {
+        "hr": "Sretan rođendan!",
+        "en": "Happy birthday!",
+        "de": "Alles Gute zum Geburtstag!"
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-grb-tandara.webp",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-grb-tandara.webp",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-grb-tandara.webp"
+      },
+      "imageAlt": {
+        "hr": "Rođendanska čestitka s grbom Tandara i geslom Radices manent.",
+        "en": "Birthday card with the Tandara coat of arms and the motto Radices manent.",
+        "de": "Geburtstagskarte mit dem Wappen der Familie Tandara und dem Wahlspruch Radices manent."
+      }
     }
   ]
 }
