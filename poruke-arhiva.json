@@ -178,6 +178,31 @@
         "en": "Christmas and New Year greetings from Tandara with red baubles and a golden star.",
         "de": "Weihnachts- und Neujahrsgrüße von Tandara mit roten Kugeln und einem goldenen Stern."
       }
+    },
+    {
+      "id": "alen-57",
+      "category": "birthday",
+      "permanent": false,
+      "title": {
+        "hr": "Sretan 57. rođendan, Alene!",
+        "en": "Happy 57th birthday, Alen!",
+        "de": "Alles Gute zum 57. Geburtstag, Alen!"
+      },
+      "message": {
+        "hr": "",
+        "en": "",
+        "de": ""
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/cestitka-alen-57-v3.webp?v=1798754152408",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/cestitka-alen-57-v3.webp?v=1798754152408",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/cestitka-alen-57-v3.webp?v=1798754152408"
+      },
+      "imageAlt": {
+        "hr": "Sretan rođendan, Alen! Od srca za mog prezimenjaka. Zdravica uz tortu s brojem 57.",
+        "en": "A toast to Alen on his 57th birthday, from someone who shares his surname.",
+        "de": "Ein herzlicher Geburtstagsgruß zum 57. Geburtstag von Alen, der denselben Nachnamen trägt."
+      }
     }
   ]
 }
