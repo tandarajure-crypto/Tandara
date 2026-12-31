@@ -126,6 +126,33 @@
       }
     },
     {
+      "id": "bozic-ricice-jaslice-20261225",
+      "category": "religious",
+      "publishedAt": "2026-12-25T00:00:00+01:00",
+      "validUntil": "2026-12-31T22:33:11+01:00",
+      "permanent": false,
+      "title": {
+        "hr": "Sritan i blagoslovljen Božić!",
+        "en": "Christmas blessings from Ričice",
+        "de": "Weihnachtsgrüße aus Ričice"
+      },
+      "message": {
+        "hr": "",
+        "en": "",
+        "de": ""
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/bozic-ricice-jaslice-2026.webp",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/bozic-ricice-jaslice-2026.webp",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/bozic-ricice-jaslice-2026.webp"
+      },
+      "imageAlt": {
+        "hr": "Božićne jaslice s pogledom na Ričice i Zeleno jezero.",
+        "en": "A Nativity scene overlooking Ričice and Green Lake.",
+        "de": "Weihnachtskrippe mit Blick auf Ričice und den Grünen See."
+      }
+    },
+    {
       "id": "bozic-ricice-20261225",
       "category": "religious",
       "publishedAt": "2026-12-25T00:00:00+01:00",
@@ -147,9 +174,9 @@
         "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/bozic-ricice-2026.webp"
       },
       "imageAlt": {
-        "hr": "Božićne jaslice s pogledom na Ričice i Zeleno jezero.",
-        "en": "A Nativity scene overlooking Ričice and Green Lake.",
-        "de": "Weihnachtskrippe mit Blick auf Ričice und den Grünen See."
+        "hr": "Božićna i novogodišnja čestitka stranice Tandara s crvenim kuglicama i zlatnom zvijezdom.",
+        "en": "Christmas and New Year greetings from Tandara with red baubles and a golden star.",
+        "de": "Weihnachts- und Neujahrsgrüße von Tandara mit roten Kugeln und einem goldenen Stern."
       }
     }
   ]
