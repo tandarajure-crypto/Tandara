@@ -323,6 +323,26 @@
         "en": "A humorous birthday toast to Vice Tandara with a glass of wine.",
         "de": "Ein humorvoller Geburtstagsgruß für Vice Tandara mit einem Glas Wein."
       }
+    },
+    {
+      "id": "rodendan-christa",
+      "category": "birthday",
+      "permanent": false,
+      "title": {
+        "hr": "Draga Christa, sretan rođendan!",
+        "en": "Happy Birthday, Dear Christa!",
+        "de": "Liebe Christa, alles Gute zum Geburtstag!"
+      },
+      "image": {
+        "hr": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-christa.webp?v=1798755156",
+        "en": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-christa.webp?v=1798755156",
+        "de": "https://tandarajure-crypto.github.io/tandara-common/poruke/rodendan-christa.webp?v=1798755156"
+      },
+      "imageAlt": {
+        "hr": "Rođendanska čestitka iz Hrvatske za Christu u Kanadi s motivima Zagreba i Toronta.",
+        "en": "Birthday wishes for Christa from Croatia to Canada, with views of Zagreb and Toronto.",
+        "de": "Geburtstagsgrüße für Christa aus Kroatien nach Kanada mit Ansichten von Zagreb und Toronto."
+      }
     }
   ]
 }
